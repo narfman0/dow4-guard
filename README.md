@@ -6,7 +6,8 @@ skirmish lobby, built on the Adeptus Mechanicus rules. Single-player skirmish on
 The game ships Cadians, Scout Sentinels and the Rogal Dorn for its campaign, with models, weapons, animations and voices, but no
 Guard faction to play. This pack puts them into one. What the game does not have comes from Ultimate Apocalypse.
 
-**Status:** in development. See "State" below.
+**Status:** playable, in development. All 36 borrowed models convert and 33 of them were photographed in the game (2026-12-29); the AI
+plays it in matches. Not balanced and not played by hand yet.
 
 ## Commanders
 
