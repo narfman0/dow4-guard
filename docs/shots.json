@@ -1,0 +1,112 @@
+{
+  "pack": "gua",
+  "run": "s01",
+  "base": {
+    "run": "g05",
+    "shot": "group",
+    "crop": [
+      230,
+      170,
+      1380,
+      560
+    ]
+  },
+  "match": {
+    "run": "g01",
+    "shot": 11,
+    "crop": [
+      500,
+      190,
+      960,
+      540
+    ]
+  },
+  "units": [
+    [
+      "leman_russ",
+      "Leman Russ"
+    ],
+    [
+      "hydra",
+      "Hydra"
+    ],
+    [
+      "basilisk",
+      "Basilisk"
+    ],
+    [
+      "kasrkin",
+      "Kasrkin"
+    ],
+    [
+      "kasrkin_plasma",
+      "Kasrkin (plasma gun)"
+    ],
+    [
+      "ogryn",
+      "Ogryns"
+    ],
+    [
+      "heavy_bolter_team",
+      "Heavy Weapons Team (heavy bolter)"
+    ],
+    [
+      "lascannon_team",
+      "Heavy Weapons Team (lascannon)"
+    ],
+    [
+      "rough_rider_sergeant",
+      "Rough Riders"
+    ],
+    [
+      "enginseer",
+      "Techpriest Enginseer"
+    ]
+  ],
+  "buildings": [
+    [
+      "bld_hq",
+      "Regimental Command"
+    ],
+    [
+      "bld_barracks",
+      "Infantry Barracks"
+    ],
+    [
+      "bld_motor_pool",
+      "Motor Pool"
+    ],
+    [
+      "bld_mars_pattern",
+      "Mars Pattern Command"
+    ],
+    [
+      "bld_listening_post",
+      "Listening Post"
+    ],
+    [
+      "bld_listening_post_2",
+      "Listening Post, armed"
+    ],
+    [
+      "bld_generator",
+      "Plasma Generator"
+    ],
+    [
+      "bld_turret_lascannon",
+      "Lascannon Emplacement"
+    ],
+    [
+      "bld_tactica",
+      "Tactica Control"
+    ]
+  ],
+  "missing": [
+    "Primaris Psyker",
+    "Lord General",
+    "Leman Russ Vanquisher",
+    "Void Shield Generators",
+    "Plasma Emplacement",
+    "Valkyrie Transport"
+  ]
+}
