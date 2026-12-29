@@ -220,12 +220,156 @@
   },
   "words": [
     [
-      "Adeptus Mechanicus",
-      "Imperial Guard"
+      "Corpuscarii Electro-priests",
+      "Ogryns"
+    ],
+    [
+      "Fulgurite Electro-priests",
+      "Ogryns"
+    ],
+    [
+      "Electro-priests",
+      "Ogryns"
+    ],
+    [
+      "Electro-Priests",
+      "Ogryns"
+    ],
+    [
+      "Ironstrider Ballistarius",
+      "Scout Sentinel"
+    ],
+    [
+      "Ironstrider",
+      "Scout Sentinel"
+    ],
+    [
+      "Kastelan Robot Maniple",
+      "Armoured Sentinels"
+    ],
+    [
+      "Kastelan Robots",
+      "Armoured Sentinels"
+    ],
+    [
+      "Kastelan Robot",
+      "Armoured Sentinel"
+    ],
+    [
+      "Kastelan",
+      "Armoured Sentinel"
+    ],
+    [
+      "Skorpius Disintegrator",
+      "Rogal Dorn Battle Tank"
+    ],
+    [
+      "Skorpius",
+      "Rogal Dorn"
+    ],
+    [
+      "Onager Dunecrawler",
+      "Leman Russ"
+    ],
+    [
+      "Dunecrawler",
+      "Leman Russ"
+    ],
+    [
+      "Knight Castellan",
+      "Baneblade"
+    ],
+    [
+      "Kataphron Breachers",
+      "Heavy Weapons Teams"
+    ],
+    [
+      "Kataphron Destroyers",
+      "Kasrkin"
+    ],
+    [
+      "Kataphron",
+      "Heavy Weapons and Kasrkin"
+    ],
+    [
+      "Sicarian Ruststalkers",
+      "Rough Riders"
+    ],
+    [
+      "Sicarian Infiltrators",
+      "Rough Riders"
+    ],
+    [
+      "Sicarian",
+      "Rough Rider"
+    ],
+    [
+      "Skitarii Rangers",
+      "Cadian Infantry Platoon"
+    ],
+    [
+      "Skitarii Vanguards",
+      "Cadian Shock Troops"
+    ],
+    [
+      "Skitarii Vanguard",
+      "Cadian Shock Troops"
+    ],
+    [
+      "Skitarii Marshal",
+      "Lord General"
     ],
     [
       "Skitarii",
       "Cadian"
+    ],
+    [
+      "Technoarcheologist",
+      "Primaris Psyker"
+    ],
+    [
+      "Cybernetica Datasmith",
+      "Techpriest Enginseer"
+    ],
+    [
+      "Datasmith",
+      "Enginseer"
+    ],
+    [
+      "Cult Mechanicus",
+      "regimental support"
+    ],
+    [
+      "War Cohort Altar",
+      "Infantry Barracks"
+    ],
+    [
+      "War Cohort Armoury",
+      "Motor Pool"
+    ],
+    [
+      "Omnissian Cult",
+      "Tactica Control"
+    ],
+    [
+      "Dominus Forgeshrine",
+      "Regimental Command"
+    ],
+    [
+      "Cogitator Relay",
+      "Vox Relay"
+    ],
+    [
+      "Cognis Weapon Platform",
+      "Heavy Bolter Emplacement"
+    ],
+    [
+      "Thermic Plasma Regulator",
+      "Plasma Generator"
+    ],
+    [
+      "Sensorium",
+      "Listening Post"
     ],
     [
       "Noosphere Network",
@@ -236,20 +380,8 @@
       "Vox Network"
     ],
     [
-      "Datasmith",
-      "Enginseer"
-    ],
-    [
-      "Skorpius",
-      "Rogal Dorn"
-    ],
-    [
-      "Kastelan",
-      "Sentinel"
-    ],
-    [
-      "Kataphron",
-      "Heavy Weapons"
+      "Adeptus Mechanicus",
+      "Imperial Guard"
     ]
   ]
 }
