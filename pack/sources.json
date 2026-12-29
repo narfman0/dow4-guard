@@ -1,0 +1,1434 @@
+{
+  "race": "guard",
+  "teamcolour": "guard_race/cadian8.teamcolour",
+  "models": {
+    "rough_rider": {
+      "source": "guardsmen_rider",
+      "donor": [
+        "sicarian"
+      ],
+      "show": [
+        "Steel_Legion_Torso",
+        "Steel_Legion_googles_close",
+        "Horse",
+        "connect",
+        "Backpack",
+        "Energie_lance"
+      ],
+      "mapping": {
+        "height": 3.4,
+        "idle": [
+          "IDLE_1",
+          "IDLE_2",
+          "IDLE_3"
+        ],
+        "move": [
+          "RUN_1",
+          "RUN_2"
+        ],
+        "melee": [
+          "MELEE_1",
+          "MELEE_2",
+          "MELEE_3"
+        ],
+        "fire": [
+          "FIRE_PISTOLE_LASER"
+        ],
+        "die": [
+          "DIE_1",
+          "DIE_2",
+          "DIE_3"
+        ]
+      }
+    },
+    "rough_rider_sergeant": {
+      "source": "guardsmen_rider",
+      "donor": [
+        "sicarianalpha"
+      ],
+      "show": [
+        "Steel_Legion_Torso",
+        "Steel_Legion_googles_open",
+        "Horse",
+        "connect",
+        "Energie_lance",
+        "segeant_pack",
+        "robe"
+      ],
+      "mapping": {
+        "height": 3.45,
+        "idle": [
+          "IDLE_1",
+          "IDLE_4",
+          "IDLE_5"
+        ],
+        "move": [
+          "RUN_1",
+          "RUN_2"
+        ],
+        "melee": [
+          "MELEE_1",
+          "MELEE_2",
+          "MELEE_3"
+        ],
+        "fire": [
+          "FIRE_PISTOLE_LASER"
+        ],
+        "die": [
+          "DIE_1",
+          "DIE_2",
+          "DIE_3"
+        ]
+      }
+    },
+    "ogryn": {
+      "source": "ogryn",
+      "donor": [
+        "electropriest"
+      ],
+      "show": [
+        "l_hand",
+        "ogryn_main_body",
+        "r_hand",
+        "head_01",
+        "ripper_gun",
+        "l_arm_1",
+        "r_arm_1",
+        "l_shoulder_pad",
+        "r_shoulder_pad",
+        "torso_ammo"
+      ],
+      "mapping": {
+        "height": 2.75,
+        "idle": [
+          "idle_1",
+          "idle_2",
+          "idle_3"
+        ],
+        "move": [
+          "move_run_1"
+        ],
+        "melee": [
+          "melee_attack_1",
+          "melee_attack_2",
+          "melee_attack_3"
+        ],
+        "fire": [
+          "idle_firing",
+          "idle_firing_2"
+        ],
+        "die": [
+          "die_normal_1",
+          "die_normal_2"
+        ]
+      }
+    },
+    "kasrkin": {
+      "source": "kasrkin_codex",
+      "donor": [
+        "katadestroy"
+      ],
+      "show": [
+        "inner_pad_l",
+        "inner_pad_r",
+        "karskin_grenade_belt",
+        "karskin_body",
+        "karskin_hellgun"
+      ],
+      "mapping": {
+        "height": 1.95,
+        "idle": [
+          "idle_1",
+          "idle_2",
+          "idle_3"
+        ],
+        "move": [
+          "move_run_1"
+        ],
+        "melee": [
+          "knife_melee_attack_1",
+          "knife_melee_attack_2",
+          "knife_melee_attack_3"
+        ],
+        "fire": [
+          "idle_firing"
+        ],
+        "die": [
+          "die_normal_1",
+          "die_normal_2"
+        ]
+      }
+    },
+    "kasrkin_plasma": {
+      "source": "kasrkin_codex",
+      "donor": [
+        "katadestroy_kataplasculv"
+      ],
+      "show": [
+        "inner_pad_l",
+        "inner_pad_r",
+        "karskin_grenade_belt",
+        "karskin_body",
+        "karskin_plasmagun"
+      ],
+      "mapping": {
+        "height": 1.95,
+        "idle": [
+          "idle_1",
+          "idle_2"
+        ],
+        "move": [
+          "move_run_1"
+        ],
+        "melee": [
+          "knife_melee_attack_1",
+          "knife_melee_attack_2",
+          "knife_melee_attack_3"
+        ],
+        "fire": [
+          "idle_firing"
+        ],
+        "die": [
+          "die_normal_1",
+          "die_normal_2"
+        ]
+      }
+    },
+    "kasrkin_flamer": {
+      "source": "kasrkin_codex",
+      "donor": [
+        "katadestroy_flame"
+      ],
+      "show": [
+        "inner_pad_l",
+        "inner_pad_r",
+        "karskin_grenade_belt",
+        "karskin_body",
+        "karskin_flamer"
+      ],
+      "mapping": {
+        "height": 1.95,
+        "idle": [
+          "flamer_idle_1",
+          "flamer_idle_2",
+          "flamer_idle_3"
+        ],
+        "move": [
+          "move_run_1"
+        ],
+        "melee": [
+          "knife_melee_attack_1",
+          "knife_melee_attack_2",
+          "knife_melee_attack_3"
+        ],
+        "fire": [
+          "flamer_idle_firing"
+        ],
+        "die": [
+          "die_normal_1",
+          "die_normal_2"
+        ]
+      }
+    },
+    "heavy_bolter_team": {
+      "source": "imperial_hwt",
+      "donor": [
+        "katabreach"
+      ],
+      "show": [
+        "bolter",
+        "tripod_leg_1",
+        "tripod_leg_2",
+        "bolter_pivot",
+        "guardsmen_body01",
+        "heavy_weapons_backpack01",
+        "ammo_heavy_bolter",
+        "guardsmen_body",
+        "guardsmen_head01",
+        "guardsmen_head06",
+        "guardsmen_grenade_belt",
+        "guardsmen_grenade_belt01",
+        "guardsmen_l_shoulder",
+        "guardsmen_l_shoulder01",
+        "guardsmen_r_shoulder_1",
+        "guardsmen_r_shoulder_03",
+        "guardsmen_chest01",
+        "guardsmen_chest05"
+      ],
+      "mapping": {
+        "height": 2.0,
+        "idle": [
+          "hwt_idle_1",
+          "hwt_idle_2"
+        ],
+        "move": [
+          "hwt_move_run_heavy_bolter"
+        ],
+        "melee": [
+          "hwt_idle_firing_heavy_bolter"
+        ],
+        "fire": [
+          "hwt_idle_firing_heavy_bolter"
+        ],
+        "die": [
+          "hwt_die"
+        ]
+      }
+    },
+    "lascannon_team": {
+      "source": "hwt_anti_tank",
+      "donor": [
+        "katabreach_torsioncannon"
+      ],
+      "show": [
+        "heavy_weapons_backpack01",
+        "guardsmen_body",
+        "guardsmen_body01",
+        "guardsmen_l_shoulder",
+        "guardsmen_l_shoulder01",
+        "lascannon",
+        "tripod_leg_1",
+        "tripod_leg_2",
+        "bolter_pivot",
+        "binoculars",
+        "guardsmen_head03",
+        "guardsmen_head06",
+        "goggles",
+        "guardsmen_chest08",
+        "guardsmen_r_shoulder_1",
+        "guardsmen_chest01",
+        "guardsmen_r_shoulder_03"
+      ],
+      "mapping": {
+        "height": 1.9,
+        "idle": [
+          "idle_1",
+          "idle_2"
+        ],
+        "move": [
+          "move_run_lascannon"
+        ],
+        "melee": [
+          "melee_1",
+          "melee_2",
+          "melee_3"
+        ],
+        "fire": [
+          "idle_firing_lascannon"
+        ],
+        "die": [
+          "die"
+        ]
+      }
+    },
+    "enginseer": {
+      "source": "techpriest_enginseer",
+      "donor": [
+        "datasmith",
+        "tchpriestuniq"
+      ],
+      "show": [
+        "techpriest_backpack_arm_1",
+        "techpriest_backpack_arm_2",
+        "techpriest_backpack_arm_3",
+        "techpriest_drill",
+        "techpriest_claw",
+        "techpriest_claw_lower",
+        "techpriest_claw_upper",
+        "techpriest_light",
+        "techpriest_body",
+        "techpriest_holster",
+        "techpriest_poweraxe"
+      ],
+      "mapping": {
+        "height": 2.15,
+        "idle": [
+          "idle_1",
+          "idle_2",
+          "idle_3"
+        ],
+        "move": [
+          "move_run_1"
+        ],
+        "melee": [
+          "melee_attack_1",
+          "melee_attack_2",
+          "melee_attack_3"
+        ],
+        "fire": [
+          "idle_firing_1"
+        ],
+        "die": [
+          "die_1"
+        ]
+      }
+    },
+    "commissar": {
+      "source": "commissar",
+      "donor": [],
+      "show": [
+        "ig_commissar",
+        "sword",
+        "laspistol"
+      ],
+      "mapping": {
+        "height": 2.05,
+        "idle": [
+          "idle_1",
+          "idle_2",
+          "idle_3"
+        ],
+        "move": [
+          "move_run_1"
+        ],
+        "melee": [
+          "sword_melee_attack_1",
+          "sword_melee_attack_2",
+          "sword_melee_attack_3"
+        ],
+        "fire": [
+          "idle_firing_1"
+        ],
+        "die": [
+          "die_normal_1",
+          "die_normal_2",
+          "die_normal_3"
+        ]
+      },
+      "keys": [
+        "gua_commissar",
+        "gua_commissar*"
+      ]
+    },
+    "general": {
+      "source": "imperial_captain_tgd",
+      "donor": [
+        "skimarshaluniq"
+      ],
+      "show": [
+        "captain_arms_v2",
+        "captain_legs_upgrade",
+        "captain_torso_armor_sash",
+        "captain_shoulder_armor_l",
+        "captain_shoulder_armor_r",
+        "captain_head",
+        "captain_cape_upgrade",
+        "captain_bolt_pistol",
+        "captain_blade_l_extend_gold",
+        "captain_blade_r_extend_gold"
+      ],
+      "mapping": {
+        "height": 2.2,
+        "idle": [
+          "idle_1",
+          "idle_2",
+          "idle_3"
+        ],
+        "move": [
+          "move_run_1"
+        ],
+        "melee": [
+          "melee_attack_1",
+          "melee_attack_2",
+          "melee_attack_3"
+        ],
+        "fire": [
+          "idle_firing_1"
+        ],
+        "die": [
+          "die_normal_1",
+          "die_normal_2"
+        ]
+      }
+    },
+    "psyker": {
+      "source": "sanctioned_psyker",
+      "donor": [
+        "tchnoarchuniq"
+      ],
+      "show": [
+        "pyscher_staff",
+        "psycher_holster",
+        "psycher_body"
+      ],
+      "mapping": {
+        "height": 2.1,
+        "idle": [
+          "idle_1",
+          "idle_2",
+          "idle_3"
+        ],
+        "move": [
+          "move_run_1"
+        ],
+        "melee": [
+          "melee_attack_1",
+          "melee_attack_2"
+        ],
+        "fire": [
+          "lightning_arc_1"
+        ],
+        "die": [
+          "die_1",
+          "die_2"
+        ]
+      }
+    },
+    "leman_russ": {
+      "source": "leman_russ_main_battletank",
+      "donor": [
+        "dunecrawler"
+      ],
+      "show": [
+        "leman_r_tread",
+        "leman_l_tread",
+        "leman_turret_base_02",
+        "leman_tread_sys_left",
+        "leman_tread_sys_right",
+        "leman_body",
+        "closed_hatch",
+        "leman_hull_heavy_bolter",
+        "sponson_hull_l",
+        "sponson_hull_r",
+        "l_heavy_bolter",
+        "r_heavy_bolter",
+        "treadcap_l",
+        "treadcap_r",
+        "demolisher_plating",
+        "battlecannon_barrel",
+        "leman_turret_base_02_part2"
+      ],
+      "mapping": {
+        "height": 3.4,
+        "idle": [],
+        "move": [],
+        "melee": [],
+        "fire": [
+          "fire_main_battlecannon"
+        ],
+        "die": [
+          "die_1"
+        ],
+        "aim": [
+          {
+            "yaw": "aim_horz_main",
+            "pitch": [
+              "aim_vert_main"
+            ]
+          }
+        ]
+      },
+      "keys": [
+        "gua_x_adm_dunecrawler_eradicbeamer*"
+      ]
+    },
+    "leman_russ_vanquisher": {
+      "source": "leman_russ_main_battletank",
+      "donor": [
+        "dunecrawler_neutronlaser"
+      ],
+      "show": [
+        "leman_r_tread",
+        "leman_l_tread",
+        "leman_turret_base_02",
+        "leman_tread_sys_left",
+        "leman_tread_sys_right",
+        "leman_body",
+        "closed_hatch",
+        "leman_hull_heavy_bolter",
+        "sponson_hull_l",
+        "sponson_hull_r",
+        "l_heavy_bolter",
+        "r_heavy_bolter",
+        "treadcap_l",
+        "treadcap_r",
+        "demolisher_plating",
+        "leman_turret_base_02_part2",
+        "vanquisher_1_barrel_3",
+        "vanquisher_1_barrel_2",
+        "vanquisher_1_barrel"
+      ],
+      "mapping": {
+        "height": 3.4,
+        "idle": [],
+        "move": [],
+        "melee": [],
+        "fire": [
+          "fire_main_vanquisher"
+        ],
+        "die": [
+          "die_1"
+        ],
+        "aim": [
+          {
+            "yaw": "aim_horz_main",
+            "pitch": [
+              "aim_vert_main"
+            ]
+          }
+        ]
+      },
+      "keys": [
+        "gua_x_adm_dunecrawler_neutronlaser*"
+      ]
+    },
+    "hydra": {
+      "source": "hydra_aa_tank",
+      "donor": [
+        "dunecrawler_daedalus"
+      ],
+      "show": [
+        "guardsmen_head04",
+        "guardsmen_body",
+        "hellhound_tread_right",
+        "hellhound_tread_chassis_right",
+        "hellhound_tread_left",
+        "hellhound_tread_chassis_left",
+        "basilisk_hull_bolter",
+        "hellhound_turret",
+        "guardsmen_l_shoulder02",
+        "guardsmen_l_shoulder01",
+        "guardsmen_r_shoulder",
+        "autocannon_bottom_right",
+        "autocannon_shaft_bottom_right",
+        "autocannon_top_right",
+        "autocannon_shaft_top_right",
+        "autocannon_base_right",
+        "autocannon_bottom_left",
+        "autocannon_shaft_bottom_left",
+        "autocannon_top_left",
+        "autocannon_shaft_top_left",
+        "autocannon_base_left",
+        "hydra_turret",
+        "hellhound_body"
+      ],
+      "mapping": {
+        "height": 4.2,
+        "idle": [
+          "idle_1"
+        ],
+        "move": [],
+        "melee": [],
+        "fire": [
+          "fire_autocannons_canon_2,0_secs"
+        ],
+        "die": [
+          "die_body_1"
+        ],
+        "aim": [
+          {
+            "yaw": "aim_horizontal_bone",
+            "pitch": [
+              "aim_vertical_bone"
+            ]
+          }
+        ]
+      },
+      "keys": [
+        "gua_x_adm_dunecrawler_daedalus*"
+      ]
+    },
+    "basilisk": {
+      "source": "basilisk_codex",
+      "donor": [
+        "skorpius_belleroscannon"
+      ],
+      "show": [
+        "basilisk_tread_left",
+        "basilisk_tread_right",
+        "basilisk_wheels_left",
+        "basilisk_wheels_right",
+        "basilisk_body",
+        "object01",
+        "basilisk_operator1",
+        "basilisk_operator2",
+        "basilisk_barrel",
+        "basilisk_heavyhatch",
+        "basilisk_barrel_mid",
+        "basilisk_barrel_tip",
+        "basilisk_shell",
+        "binoculars",
+        "basilisk_body_1",
+        "basilisk_hull_bolter",
+        "stuff_4_open",
+        "stuff_1_open",
+        "stuff_2_open",
+        "stuff_02"
+      ],
+      "mapping": {
+        "height": 3.9,
+        "idle": [
+          "idle_01_chassis"
+        ],
+        "move": [],
+        "melee": [],
+        "fire": [
+          "firing_main"
+        ],
+        "die": [
+          "die_01_chassis"
+        ]
+      }
+    },
+    "chimera": {
+      "source": "chimera_codex",
+      "donor": [],
+      "show": [
+        "chimera_tread_chassis_right",
+        "chimera_tread_right",
+        "chimera_tread_chassis_left",
+        "chimera_tread_left",
+        "chimera_lasgun_barrel_r3",
+        "chimera_lasgun_r3",
+        "chimera_lasgun_barrel_r2",
+        "chimera_lasgun_r2",
+        "chimera_lasgun_barrel_r1",
+        "chimera_lasgun_r1",
+        "chimera_lasgun_l1",
+        "chimera_lasgun_barrel_l1",
+        "chimera_lasgun_barrel_l2",
+        "chimera_lasgun_l2",
+        "chimera_lasgun_barrel_l3",
+        "chimera_lasgun_l3",
+        "chimera_body",
+        "hatch_1",
+        "chimera_spotlight",
+        "chimera_turret",
+        "multi-laser",
+        "basilisk_hull_bolter",
+        "closed_hatch",
+        "chimera_tread_armour_right",
+        "chimera_tread_armour_left",
+        "stuff_3",
+        "stuff_2",
+        "stuff_01"
+      ],
+      "mapping": {
+        "height": 3.0,
+        "idle": [
+          "idle_1"
+        ],
+        "move": [],
+        "melee": [],
+        "fire": [
+          "fire_multi_laser_main"
+        ],
+        "die": [
+          "die_1"
+        ],
+        "aim": [
+          {
+            "yaw": "chimera_bone_04_aim_hor",
+            "pitch": [
+              "chimera_bone_05_aim_vert_bone_05"
+            ]
+          }
+        ]
+      },
+      "keys": [
+        "gua_chimera",
+        "gua_chimera*"
+      ]
+    },
+    "baneblade": {
+      "source": "baneblade",
+      "donor": [
+        "knightcastellan"
+      ],
+      "show": [
+        "bb_tread_r",
+        "bb_wheels_r",
+        "bb_wheels_l",
+        "bb_tread_l",
+        "bb_heavybolter_l",
+        "bb_heavybolter_r",
+        "bb_heavybolter",
+        "bb_heavybolter_turret",
+        "bb_lascannon_l",
+        "bb_lascannon_turret_l",
+        "bb_lascannon_r",
+        "bb_lascannon_r_turret01",
+        "bb_demolisher_barrel",
+        "bb_demolisher",
+        "bb_radar",
+        "bb_battlecannon_secondary",
+        "bb_battlecannon",
+        "bb_mainturret",
+        "bb_chassis"
+      ],
+      "mapping": {
+        "height": 5.6,
+        "idle": [
+          "idle1_chassis"
+        ],
+        "move": [],
+        "melee": [],
+        "fire": [
+          "fire_battlecannon"
+        ],
+        "die": [
+          "die_1"
+        ],
+        "aim": [
+          {
+            "yaw": "aim_horiz_main",
+            "pitch": [
+              "aim_vert_main"
+            ]
+          }
+        ]
+      }
+    },
+    "bld_hq": {
+      "source": "guard_hq",
+      "donor": [
+        "hq"
+      ],
+      "show": [
+        "hq",
+        "addon_1_dish",
+        "addon_1_radar",
+        "addon_2_defences",
+        "addon_2_tower",
+        "bunker_banner_01",
+        "bunker_banner_02",
+        "bunker_flag_01",
+        "bunker_flag_02",
+        "bunker_flag_03",
+        "bunker_flag_04"
+      ],
+      "mapping": {
+        "height": 10.5,
+        "idle": [
+          "radar_idle_1"
+        ]
+      },
+      "building": true
+    },
+    "bld_barracks": {
+      "source": "guard_infantry",
+      "donor": [
+        "production1"
+      ],
+      "show": [
+        "bunker",
+        "bunker_antenna",
+        "bunker_banner",
+        "bunker_flag_01",
+        "bunker_flag_02",
+        "bunker_random_piece_02",
+        "bunker_random_piece_03",
+        "bunker_random_piece_04",
+        "bunker_random_piece_05"
+      ],
+      "mapping": {
+        "height": 11,
+        "idle": [
+          "flag_idle"
+        ]
+      },
+      "building": true
+    },
+    "bld_tactica": {
+      "source": "guard_tactica",
+      "donor": [
+        "production2"
+      ],
+      "show": [
+        "tactica_base",
+        "tactica_piston_1",
+        "tactica_piston_2",
+        "tactica_piston_3",
+        "tactica_piston_door",
+        "tactica_rotor_wheel",
+        "tactica_tanks_pipes",
+        "tactica_barriers"
+      ],
+      "mapping": {
+        "height": 10,
+        "idle": [
+          "idle_1"
+        ]
+      },
+      "building": true
+    },
+    "bld_motor_pool": {
+      "source": "guard_mechanized",
+      "donor": [
+        "production3"
+      ],
+      "show": [
+        "bunker_door_b",
+        "bunker_door_a",
+        "landing_pad",
+        "bunker_base",
+        "banner_rod_01",
+        "banner_rod_02",
+        "banner_01",
+        "banner_02",
+        "banner_03",
+        "banner_04"
+      ],
+      "mapping": {
+        "height": 12,
+        "idle": []
+      },
+      "building": true
+    },
+    "bld_mars_pattern": {
+      "source": "guard_mars_pattern",
+      "donor": [
+        "production4"
+      ],
+      "show": [
+        "bunker_base",
+        "bunker_door_a",
+        "bunker_door_b",
+        "landing_pad",
+        "doors_outer_left",
+        "doors_inner_left",
+        "doors_outer_right",
+        "doors_inner_right"
+      ],
+      "mapping": {
+        "height": 8.5,
+        "idle": []
+      },
+      "building": true
+    },
+    "bld_vox_relay": {
+      "source": "guard_comms_array",
+      "donor": [
+        "pylon"
+      ],
+      "show": [
+        "array_tower",
+        "bunker"
+      ],
+      "mapping": {
+        "height": 13,
+        "idle": []
+      },
+      "building": true
+    },
+    "bld_shield": {
+      "source": "ig_thermonuclear_plant",
+      "donor": [
+        "shieldsmall"
+      ],
+      "show": [
+        "objbox252",
+        "objbox251",
+        "objobject019",
+        "objbox230",
+        "objbox229",
+        "objbox228",
+        "objbox227",
+        "objbox226",
+        "objbox221",
+        "objcylinder044",
+        "objcylinder045",
+        "objcylinder043",
+        "objcylinder046",
+        "objcylinder013",
+        "objcylinder018",
+        "objcylinder019",
+        "objbase",
+        "objbox192",
+        "objcylinder042",
+        "objbox183",
+        "objcylinder036",
+        "objbox271",
+        "objbox222",
+        "objbox223",
+        "objbox224",
+        "objobject020",
+        "objbox240",
+        "objbox239",
+        "objbox238",
+        "objbox237",
+        "objbox236",
+        "objbox235",
+        "objbox234",
+        "objbox233",
+        "objbox232",
+        "objbox231",
+        "objobject022",
+        "objbox260",
+        "objbox259",
+        "objbox258",
+        "objbox225",
+        "objbox256",
+        "objbox255",
+        "objbox254",
+        "objbox253",
+        "objbox220",
+        "objbox219",
+        "objbox216",
+        "objbox215",
+        "objbox213",
+        "objbox218",
+        "objbox158",
+        "objcylinder030",
+        "objcylinder031",
+        "objcylinder027",
+        "objcylinder026",
+        "objcylinder029",
+        "objcylinder028",
+        "objcylinder025",
+        "objcylinder024",
+        "objcylinder020",
+        "objbox190",
+        "objcylinder032",
+        "objcylinder033",
+        "objbox191",
+        "objobject016",
+        "objobject021",
+        "objobject023",
+        "objbox250",
+        "objbox249",
+        "objbox248",
+        "objbox247",
+        "objbox246",
+        "objbox245",
+        "objbox244",
+        "objbox243",
+        "objbox242",
+        "objbox241",
+        "objbox270",
+        "objbox269",
+        "objbox268",
+        "objbox267",
+        "objbox266",
+        "objbox265",
+        "objbox264",
+        "objbox263",
+        "objbox262",
+        "objbox261",
+        "objbox217",
+        "objbox214",
+        "objbox212",
+        "objbox210",
+        "objcylinder034",
+        "objbox002",
+        "objbox185",
+        "objcylinder035",
+        "objbox275",
+        "objbox188",
+        "objdoor",
+        "objbox189",
+        "objbox187",
+        "objbox279",
+        "objbox278",
+        "objbox277",
+        "objbox276",
+        "objbox193",
+        "objbox272",
+        "objbox273",
+        "objbox274",
+        "objfan07",
+        "objfan09",
+        "objfan01",
+        "objfan08",
+        "objbox257"
+      ],
+      "mapping": {
+        "height": 6,
+        "idle": [
+          "idle"
+        ]
+      },
+      "building": true
+    },
+    "bld_shield_large": {
+      "source": "ig_thermonuclear_plant",
+      "donor": [
+        "shieldlarge"
+      ],
+      "show": [
+        "objbox252",
+        "objbox251",
+        "objobject019",
+        "objbox230",
+        "objbox229",
+        "objbox228",
+        "objbox227",
+        "objbox226",
+        "objbox221",
+        "objcylinder044",
+        "objcylinder045",
+        "objcylinder043",
+        "objcylinder046",
+        "objcylinder013",
+        "objcylinder018",
+        "objcylinder019",
+        "objbase",
+        "objbox192",
+        "objcylinder042",
+        "objbox183",
+        "objcylinder036",
+        "objbox271",
+        "objbox222",
+        "objbox223",
+        "objbox224",
+        "objobject020",
+        "objbox240",
+        "objbox239",
+        "objbox238",
+        "objbox237",
+        "objbox236",
+        "objbox235",
+        "objbox234",
+        "objbox233",
+        "objbox232",
+        "objbox231",
+        "objobject022",
+        "objbox260",
+        "objbox259",
+        "objbox258",
+        "objbox225",
+        "objbox256",
+        "objbox255",
+        "objbox254",
+        "objbox253",
+        "objbox220",
+        "objbox219",
+        "objbox216",
+        "objbox215",
+        "objbox213",
+        "objbox218",
+        "objbox158",
+        "objcylinder030",
+        "objcylinder031",
+        "objcylinder027",
+        "objcylinder026",
+        "objcylinder029",
+        "objcylinder028",
+        "objcylinder025",
+        "objcylinder024",
+        "objcylinder020",
+        "objbox190",
+        "objcylinder032",
+        "objcylinder033",
+        "objbox191",
+        "objobject016",
+        "objobject021",
+        "objobject023",
+        "objbox250",
+        "objbox249",
+        "objbox248",
+        "objbox247",
+        "objbox246",
+        "objbox245",
+        "objbox244",
+        "objbox243",
+        "objbox242",
+        "objbox241",
+        "objbox270",
+        "objbox269",
+        "objbox268",
+        "objbox267",
+        "objbox266",
+        "objbox265",
+        "objbox264",
+        "objbox263",
+        "objbox262",
+        "objbox261",
+        "objbox217",
+        "objbox214",
+        "objbox212",
+        "objbox210",
+        "objcylinder034",
+        "objbox002",
+        "objbox185",
+        "objcylinder035",
+        "objbox275",
+        "objbox188",
+        "objdoor",
+        "objbox189",
+        "objbox187",
+        "objbox279",
+        "objbox278",
+        "objbox277",
+        "objbox276",
+        "objbox193",
+        "objbox272",
+        "objbox273",
+        "objbox274",
+        "objfan07",
+        "objfan09",
+        "objfan01",
+        "objfan08",
+        "objbox257"
+      ],
+      "mapping": {
+        "height": 10,
+        "idle": [
+          "idle"
+        ]
+      },
+      "building": true
+    },
+    "bld_delivery": {
+      "source": "valkyrie_extraction",
+      "donor": [
+        "katadelivery"
+      ],
+      "show": [
+        "valkerie",
+        "landing_gear_rightside",
+        "landing_gear_rightside_foot",
+        "landing_gear_leftside",
+        "landing_gear_leftside_foot",
+        "landing_gear_front",
+        "landing_gear_front_foot",
+        "landing_gear_rear",
+        "landing_gear_rear_foot"
+      ],
+      "mapping": {
+        "height": 5,
+        "idle": [
+          "landed"
+        ]
+      },
+      "building": true
+    },
+    "bld_listening_post": {
+      "source": "guard_listening_post",
+      "donor": [
+        "listeningpost"
+      ],
+      "show": [
+        "listening_post"
+      ],
+      "mapping": {
+        "height": 4.4,
+        "idle": []
+      },
+      "building": true
+    },
+    "bld_listening_post_2": {
+      "source": "guard_listening_post",
+      "donor": [
+        "listeningpost_s2"
+      ],
+      "show": [
+        "listening_post",
+        "addon_1_turret",
+        "addon_1_turret_barrels",
+        "addon_1_sandbags"
+      ],
+      "mapping": {
+        "height": 6.4,
+        "idle": [
+          "main_idle"
+        ],
+        "fire": [
+          "main_firing"
+        ],
+        "aim": [
+          {
+            "yaw": "bone_aim_horiz",
+            "pitch": [
+              "bone_aim_vert"
+            ]
+          }
+        ]
+      },
+      "building": true
+    },
+    "bld_listening_post_3": {
+      "source": "guard_listening_post",
+      "donor": [
+        "listeningpost_s3"
+      ],
+      "show": [
+        "listening_post",
+        "addon_1_turret",
+        "addon_1_turret_barrels",
+        "addon_1_sandbags",
+        "addon_2_turret",
+        "addon_2_sandbags"
+      ],
+      "mapping": {
+        "height": 6.7,
+        "idle": [
+          "main_idle"
+        ],
+        "fire": [
+          "main_firing"
+        ],
+        "aim": [
+          {
+            "yaw": "bone_aim_horiz",
+            "pitch": [
+              "bone_aim_vert"
+            ]
+          }
+        ]
+      },
+      "building": true
+    },
+    "bld_generator": {
+      "source": "guard_plasma_generator",
+      "donor": [
+        "powergenerator"
+      ],
+      "show": [
+        "plasma_generator",
+        "barrierwall_hoses"
+      ],
+      "mapping": {
+        "height": 5.2,
+        "idle": [
+          "idle_1"
+        ]
+      },
+      "building": true
+    },
+    "bld_power_node": {
+      "source": "guard_thermo_plasma",
+      "donor": [
+        "powernode"
+      ],
+      "show": [
+        "thermo_base",
+        "thermo_door_left",
+        "thermo_door_right",
+        "thermo_plasma_chambers",
+        "thermo_tip"
+      ],
+      "mapping": {
+        "height": 4.5,
+        "idle": [
+          "idle_1"
+        ]
+      },
+      "building": true
+    },
+    "bld_turret": {
+      "source": "ua_guard_turret_advanced",
+      "donor": [
+        "turretsmall"
+      ],
+      "show": [
+        "turret_base",
+        "turret_barrel",
+        "turret_pivot"
+      ],
+      "mapping": {
+        "height": 3.3,
+        "idle": [
+          "idle_1"
+        ],
+        "fire": [
+          "firing"
+        ],
+        "aim": [
+          {
+            "yaw": "bone_aim_horiz",
+            "pitch": [
+              "bone_aim_vert"
+            ]
+          }
+        ]
+      },
+      "building": true
+    },
+    "bld_turret_lascannon": {
+      "source": "ua_guard_turret_advanced",
+      "donor": [
+        "turretsmall_cognislascannon"
+      ],
+      "show": [
+        "turret_base",
+        "missile_vanquisher_cannon_housing",
+        "missile_vanquisher_cannon_housing01",
+        "vanquisher_barrel_05",
+        "vanquisher_barrel_2",
+        "vanquisher_barrel_04",
+        "vanquisher_barrel_3",
+        "turret_pivot_missile"
+      ],
+      "mapping": {
+        "height": 3.6,
+        "idle": [
+          "idle_1"
+        ],
+        "fire": [
+          "firing_vanquisher"
+        ],
+        "aim": [
+          {
+            "yaw": "bone_aim_horiz",
+            "pitch": [
+              "bone_aim_vert"
+            ]
+          }
+        ]
+      },
+      "building": true
+    },
+    "bld_turret_plasma": {
+      "source": "ua_guard_turret_advanced",
+      "donor": [
+        "turretsmall_plasmaculverin"
+      ],
+      "show": [
+        "turret_base",
+        "missile_plasma_cannon_housing",
+        "turret_pivot_missile"
+      ],
+      "mapping": {
+        "height": 3.7,
+        "idle": [
+          "idle_1"
+        ],
+        "fire": [
+          "firing_plasma"
+        ],
+        "aim": [
+          {
+            "yaw": "bone_aim_horiz",
+            "pitch": [
+              "bone_aim_vert"
+            ]
+          }
+        ]
+      },
+      "building": true
+    },
+    "bld_turret_flamer": {
+      "source": "ua_guard_turret_advanced",
+      "donor": [
+        "turretsmall_cognisflamer"
+      ],
+      "show": [
+        "turret_base",
+        "missile_punisher_cannon_housing",
+        "missile_punisher_cannon_housing01",
+        "punisher_gatling_barrels01",
+        "punisher_gatling_barrels",
+        "turret_pivot_missile"
+      ],
+      "mapping": {
+        "height": 3.6,
+        "idle": [
+          "idle_1"
+        ],
+        "fire": [
+          "firing_gatling"
+        ],
+        "aim": [
+          {
+            "yaw": "bone_aim_horiz",
+            "pitch": [
+              "bone_aim_vert"
+            ]
+          }
+        ]
+      },
+      "building": true
+    }
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "ids": {
+    "_skivanguard": [
+      "game"
+    ],
+    "_skiranger": [
+      "game"
+    ],
+    "_ironstrider": [
+      "game"
+    ],
+    "_kastelan": [
+      "game"
+    ],
+    "_skorpius_ferrumitecannon": [
+      "game"
+    ],
+    "_castellan": [
+      "game"
+    ],
+    "_sicarian": [
+      "guardsman_sergeant"
+    ],
+    "_electropriest": [
+      "ogryn"
+    ],
+    "_datasmith": [
+      "enginseer"
+    ],
+    "_katabreach": [
+      "heavy_weapons_platoon"
+    ],
+    "_katadestroy": [
+      "kasrkin"
+    ],
+    "_dunecrawler": [
+      "leman_russ"
+    ],
+    "_skorpius": [
+      "basilisk"
+    ],
+    "_knightcastellan": [
+      "baneblade"
+    ],
+    "_chimera": [
+      "chimera"
+    ],
+    "_commissar": [
+      "commissar"
+    ],
+    "_skimarshaluniq": [
+      "captain"
+    ],
+    "_general": [
+      "captain"
+    ],
+    "_tchnoarchuniq": [
+      "psyker"
+    ],
+    "_psyker": [
+      "psyker"
+    ],
+    "_tchpriestuniq": [
+      "enginseer"
+    ],
+    "_infoslaveskull": [
+      "enginseer"
+    ],
+    "_servoskull": [
+      "enginseer"
+    ]
+  },
+  "default": [
+    "guardsman_sergeant"
+  ],
+  "buildings": {
+    "voice": "buildings",
+    "events": []
+  }
+}

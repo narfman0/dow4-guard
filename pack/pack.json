@@ -1,0 +1,57 @@
+{
+  "id": "gua",
+  "name": "Imperial Guard",
+  "value": 21,
+  "donor": "AdeptusMechanicus",
+  "hideEffects": [
+    "NoosphereBuff"
+  ],
+  "hud": {
+    "sprites": [
+      "ADM_",
+      "SM_HUD_",
+      "SPM_"
+    ],
+    "from": [
+      0,
+      0
+    ],
+    "to": 0,
+    "wash": {
+      "to": 85,
+      "sat": 0.3,
+      "val": 1.05
+    }
+  },
+  "heroes": [
+    {
+      "id": "unit_gua_general",
+      "donor": "unit_adm_skimarshaluniq_default",
+      "name": "Lord General",
+      "card": "general",
+      "blurb": "Commander of the regiment, with a plasma gunner bodyguard (Skitarii Marshal rules)."
+    },
+    {
+      "id": "unit_gua_psyker",
+      "donor": "unit_adm_tchnoarchuniq_default",
+      "name": "Primaris Psyker",
+      "card": "psyker",
+      "blurb": "Sanctioned battle psyker who throws lightning (Technoarcheologist rules)."
+    }
+  ],
+  "resource": {
+    "name": "Command",
+    "blurb": "Orders reach further with every Vox Relay and building the regiment holds.",
+    "donorIncome": false,
+    "income": {
+      "time": {
+        "perMinute": 0.1,
+        "perStructure": {
+          "hq": 0.05,
+          "pylon": 0.06,
+          "production": 0.03
+        }
+      }
+    }
+  }
+}

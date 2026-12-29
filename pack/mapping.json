@@ -1,0 +1,683 @@
+{
+  "models": {
+    "rough_rider": {
+      "source": "rough_rider",
+      "idle": [
+        "IDLE_1",
+        "IDLE_2",
+        "IDLE_3"
+      ],
+      "move": [
+        "RUN_1",
+        "RUN_2"
+      ],
+      "melee": [
+        "MELEE_1",
+        "MELEE_2",
+        "MELEE_3"
+      ],
+      "fire": [
+        "FIRE_PISTOLE_LASER"
+      ],
+      "die": [
+        "DIE_1",
+        "DIE_2",
+        "DIE_3"
+      ],
+      "height": 3.4
+    },
+    "rough_rider_sergeant": {
+      "source": "rough_rider_sergeant",
+      "idle": [
+        "IDLE_1",
+        "IDLE_4",
+        "IDLE_5"
+      ],
+      "move": [
+        "RUN_1",
+        "RUN_2"
+      ],
+      "melee": [
+        "MELEE_1",
+        "MELEE_2",
+        "MELEE_3"
+      ],
+      "fire": [
+        "FIRE_PISTOLE_LASER"
+      ],
+      "die": [
+        "DIE_1",
+        "DIE_2",
+        "DIE_3"
+      ],
+      "height": 3.45
+    },
+    "ogryn": {
+      "source": "ogryn",
+      "idle": [
+        "idle_1",
+        "idle_2",
+        "idle_3"
+      ],
+      "move": [
+        "move_run_1"
+      ],
+      "melee": [
+        "melee_attack_1",
+        "melee_attack_2",
+        "melee_attack_3"
+      ],
+      "fire": [
+        "idle_firing",
+        "idle_firing_2"
+      ],
+      "die": [
+        "die_normal_1",
+        "die_normal_2"
+      ],
+      "height": 2.75
+    },
+    "kasrkin": {
+      "source": "kasrkin",
+      "idle": [
+        "idle_1",
+        "idle_2",
+        "idle_3"
+      ],
+      "move": [
+        "move_run_1"
+      ],
+      "melee": [
+        "knife_melee_attack_1",
+        "knife_melee_attack_2",
+        "knife_melee_attack_3"
+      ],
+      "fire": [
+        "idle_firing"
+      ],
+      "die": [
+        "die_normal_1",
+        "die_normal_2"
+      ],
+      "height": 1.95
+    },
+    "kasrkin_plasma": {
+      "source": "kasrkin_plasma",
+      "idle": [
+        "idle_1",
+        "idle_2"
+      ],
+      "move": [
+        "move_run_1"
+      ],
+      "melee": [
+        "knife_melee_attack_1",
+        "knife_melee_attack_2",
+        "knife_melee_attack_3"
+      ],
+      "fire": [
+        "idle_firing"
+      ],
+      "die": [
+        "die_normal_1",
+        "die_normal_2"
+      ],
+      "height": 1.95
+    },
+    "kasrkin_flamer": {
+      "source": "kasrkin_flamer",
+      "idle": [
+        "flamer_idle_1",
+        "flamer_idle_2",
+        "flamer_idle_3"
+      ],
+      "move": [
+        "move_run_1"
+      ],
+      "melee": [
+        "knife_melee_attack_1",
+        "knife_melee_attack_2",
+        "knife_melee_attack_3"
+      ],
+      "fire": [
+        "flamer_idle_firing"
+      ],
+      "die": [
+        "die_normal_1",
+        "die_normal_2"
+      ],
+      "height": 1.95
+    },
+    "heavy_bolter_team": {
+      "source": "heavy_bolter_team",
+      "idle": [
+        "hwt_idle_1",
+        "hwt_idle_2"
+      ],
+      "move": [
+        "hwt_move_run_heavy_bolter"
+      ],
+      "melee": [
+        "hwt_idle_firing_heavy_bolter"
+      ],
+      "fire": [
+        "hwt_idle_firing_heavy_bolter"
+      ],
+      "die": [
+        "hwt_die"
+      ],
+      "height": 2.0
+    },
+    "lascannon_team": {
+      "source": "lascannon_team",
+      "idle": [
+        "idle_1",
+        "idle_2"
+      ],
+      "move": [
+        "move_run_lascannon"
+      ],
+      "melee": [
+        "melee_1",
+        "melee_2",
+        "melee_3"
+      ],
+      "fire": [
+        "idle_firing_lascannon"
+      ],
+      "die": [
+        "die"
+      ],
+      "height": 1.9
+    },
+    "enginseer": {
+      "source": "enginseer",
+      "idle": [
+        "idle_1",
+        "idle_2",
+        "idle_3"
+      ],
+      "move": [
+        "move_run_1"
+      ],
+      "melee": [
+        "melee_attack_1",
+        "melee_attack_2",
+        "melee_attack_3"
+      ],
+      "fire": [
+        "idle_firing_1"
+      ],
+      "die": [
+        "die_1"
+      ],
+      "height": 2.15
+    },
+    "commissar": {
+      "source": "commissar",
+      "idle": [
+        "idle_1",
+        "idle_2",
+        "idle_3"
+      ],
+      "move": [
+        "move_run_1"
+      ],
+      "melee": [
+        "sword_melee_attack_1",
+        "sword_melee_attack_2",
+        "sword_melee_attack_3"
+      ],
+      "fire": [
+        "idle_firing_1"
+      ],
+      "die": [
+        "die_normal_1",
+        "die_normal_2",
+        "die_normal_3"
+      ],
+      "height": 2.05
+    },
+    "general": {
+      "source": "general",
+      "idle": [
+        "idle_1",
+        "idle_2",
+        "idle_3"
+      ],
+      "move": [
+        "move_run_1"
+      ],
+      "melee": [
+        "melee_attack_1",
+        "melee_attack_2",
+        "melee_attack_3"
+      ],
+      "fire": [
+        "idle_firing_1"
+      ],
+      "die": [
+        "die_normal_1",
+        "die_normal_2"
+      ],
+      "height": 2.2
+    },
+    "psyker": {
+      "source": "psyker",
+      "idle": [
+        "idle_1",
+        "idle_2",
+        "idle_3"
+      ],
+      "move": [
+        "move_run_1"
+      ],
+      "melee": [
+        "melee_attack_1",
+        "melee_attack_2"
+      ],
+      "fire": [
+        "lightning_arc_1"
+      ],
+      "die": [
+        "die_1",
+        "die_2"
+      ],
+      "height": 2.1
+    },
+    "leman_russ": {
+      "source": "leman_russ",
+      "idle": [],
+      "fire": [
+        "fire_main_battlecannon"
+      ],
+      "die": [
+        "die_1"
+      ],
+      "height": 3.4,
+      "move": [],
+      "melee": [],
+      "aim": [
+        {
+          "yaw": "aim_horz_main",
+          "pitch": [
+            "aim_vert_main"
+          ]
+        }
+      ],
+      "_note": "no move clip by name (fine for tanks and skimmers)"
+    },
+    "leman_russ_vanquisher": {
+      "source": "leman_russ_vanquisher",
+      "idle": [],
+      "fire": [
+        "fire_main_vanquisher"
+      ],
+      "die": [
+        "die_1"
+      ],
+      "height": 3.4,
+      "move": [],
+      "melee": [],
+      "aim": [
+        {
+          "yaw": "aim_horz_main",
+          "pitch": [
+            "aim_vert_main"
+          ]
+        }
+      ],
+      "_note": "no move clip by name (fine for tanks and skimmers)"
+    },
+    "hydra": {
+      "source": "hydra",
+      "idle": [
+        "idle_1"
+      ],
+      "fire": [
+        "fire_autocannons_canon_2,0_secs"
+      ],
+      "die": [
+        "die_body_1"
+      ],
+      "height": 4.2,
+      "move": [],
+      "melee": [],
+      "aim": [
+        {
+          "yaw": "aim_horizontal_bone",
+          "pitch": [
+            "aim_vertical_bone"
+          ]
+        }
+      ],
+      "_note": "no move clip by name (fine for tanks and skimmers)"
+    },
+    "basilisk": {
+      "source": "basilisk",
+      "idle": [
+        "idle_01_chassis"
+      ],
+      "fire": [
+        "firing_main"
+      ],
+      "die": [
+        "die_01_chassis"
+      ],
+      "height": 3.9,
+      "move": [],
+      "melee": [],
+      "_note": "no move clip by name (fine for tanks and skimmers)"
+    },
+    "chimera": {
+      "source": "chimera",
+      "idle": [
+        "idle_1"
+      ],
+      "fire": [
+        "fire_multi_laser_main"
+      ],
+      "die": [
+        "die_1"
+      ],
+      "height": 3.0,
+      "move": [],
+      "melee": [],
+      "aim": [
+        {
+          "yaw": "chimera_bone_04_aim_hor",
+          "pitch": [
+            "chimera_bone_05_aim_vert_bone_05"
+          ]
+        }
+      ],
+      "_note": "no move clip by name (fine for tanks and skimmers)"
+    },
+    "baneblade": {
+      "source": "baneblade",
+      "idle": [
+        "idle1_chassis"
+      ],
+      "fire": [
+        "fire_battlecannon"
+      ],
+      "die": [
+        "die_1"
+      ],
+      "height": 5.6,
+      "move": [],
+      "melee": [],
+      "aim": [
+        {
+          "yaw": "aim_horiz_main",
+          "pitch": [
+            "aim_vert_main"
+          ]
+        }
+      ],
+      "_note": "no move clip by name (fine for tanks and skimmers)"
+    },
+    "bld_hq": {
+      "source": "bld_hq",
+      "idle": [
+        "radar_idle_1"
+      ],
+      "height": 10.5
+    },
+    "bld_barracks": {
+      "source": "bld_barracks",
+      "height": 11,
+      "idle": [
+        "flag_idle"
+      ]
+    },
+    "bld_tactica": {
+      "source": "bld_tactica",
+      "idle": [
+        "idle_1"
+      ],
+      "height": 10
+    },
+    "bld_motor_pool": {
+      "source": "bld_motor_pool",
+      "height": 12,
+      "idle": []
+    },
+    "bld_mars_pattern": {
+      "source": "bld_mars_pattern",
+      "height": 8.5,
+      "idle": []
+    },
+    "bld_vox_relay": {
+      "source": "bld_vox_relay",
+      "height": 13,
+      "idle": []
+    },
+    "bld_shield": {
+      "source": "bld_shield",
+      "idle": [
+        "idle"
+      ],
+      "height": 6
+    },
+    "bld_shield_large": {
+      "source": "bld_shield_large",
+      "idle": [
+        "idle"
+      ],
+      "height": 10
+    },
+    "bld_delivery": {
+      "source": "bld_delivery",
+      "idle": [
+        "landed"
+      ],
+      "height": 5
+    },
+    "bld_listening_post": {
+      "source": "bld_listening_post",
+      "idle": [],
+      "height": 4.4
+    },
+    "bld_listening_post_2": {
+      "source": "bld_listening_post_2",
+      "idle": [
+        "main_idle"
+      ],
+      "height": 6.4,
+      "fire": [
+        "main_firing"
+      ],
+      "aim": [
+        {
+          "yaw": "bone_aim_horiz",
+          "pitch": [
+            "bone_aim_vert"
+          ]
+        }
+      ]
+    },
+    "bld_listening_post_3": {
+      "source": "bld_listening_post_3",
+      "idle": [
+        "main_idle"
+      ],
+      "height": 6.7,
+      "fire": [
+        "main_firing"
+      ],
+      "aim": [
+        {
+          "yaw": "bone_aim_horiz",
+          "pitch": [
+            "bone_aim_vert"
+          ]
+        }
+      ]
+    },
+    "bld_generator": {
+      "source": "bld_generator",
+      "idle": [
+        "idle_1"
+      ],
+      "height": 5.2
+    },
+    "bld_power_node": {
+      "source": "bld_power_node",
+      "idle": [
+        "idle_1"
+      ],
+      "height": 4.5
+    },
+    "bld_turret": {
+      "source": "bld_turret",
+      "idle": [
+        "idle_1"
+      ],
+      "height": 3.3,
+      "fire": [
+        "firing"
+      ],
+      "aim": [
+        {
+          "yaw": "bone_aim_horiz",
+          "pitch": [
+            "bone_aim_vert"
+          ]
+        }
+      ]
+    },
+    "bld_turret_lascannon": {
+      "source": "bld_turret_lascannon",
+      "idle": [
+        "idle_1"
+      ],
+      "height": 3.6,
+      "fire": [
+        "firing_vanquisher"
+      ],
+      "aim": [
+        {
+          "yaw": "bone_aim_horiz",
+          "pitch": [
+            "bone_aim_vert"
+          ]
+        }
+      ]
+    },
+    "bld_turret_plasma": {
+      "source": "bld_turret_plasma",
+      "idle": [
+        "idle_1"
+      ],
+      "height": 3.7,
+      "fire": [
+        "firing_plasma"
+      ],
+      "aim": [
+        {
+          "yaw": "bone_aim_horiz",
+          "pitch": [
+            "bone_aim_vert"
+          ]
+        }
+      ]
+    },
+    "bld_turret_flamer": {
+      "source": "bld_turret_flamer",
+      "idle": [
+        "idle_1"
+      ],
+      "height": 3.6,
+      "fire": [
+        "firing_gatling"
+      ],
+      "aim": [
+        {
+          "yaw": "bone_aim_horiz",
+          "pitch": [
+            "bone_aim_vert"
+          ]
+        }
+      ]
+    }
+  },
+  "units": {
+    "adm_sicarian*": "rough_rider",
+    "mod_adm_sicarian*": "rough_rider",
+    "gua_sicarian*": "rough_rider",
+    "adm_sicarianalpha*": "rough_rider_sergeant",
+    "mod_adm_sicarianalpha*": "rough_rider_sergeant",
+    "gua_sicarianalpha*": "rough_rider_sergeant",
+    "adm_electropriest*": "ogryn",
+    "mod_adm_electropriest*": "ogryn",
+    "gua_electropriest*": "ogryn",
+    "adm_katadestroy*": "kasrkin",
+    "mod_adm_katadestroy*": "kasrkin",
+    "gua_katadestroy*": "kasrkin",
+    "adm_katadestroy_kataplasculv*": "kasrkin_plasma",
+    "mod_adm_katadestroy_kataplasculv*": "kasrkin_plasma",
+    "gua_katadestroy_kataplasculv*": "kasrkin_plasma",
+    "adm_katadestroy_flame*": "kasrkin_flamer",
+    "mod_adm_katadestroy_flame*": "kasrkin_flamer",
+    "gua_katadestroy_flame*": "kasrkin_flamer",
+    "adm_katabreach*": "heavy_bolter_team",
+    "mod_adm_katabreach*": "heavy_bolter_team",
+    "gua_katabreach*": "heavy_bolter_team",
+    "adm_katabreach_torsioncannon*": "lascannon_team",
+    "mod_adm_katabreach_torsioncannon*": "lascannon_team",
+    "gua_katabreach_torsioncannon*": "lascannon_team",
+    "adm_datasmith*": "enginseer",
+    "mod_adm_datasmith*": "enginseer",
+    "gua_datasmith*": "enginseer",
+    "adm_tchpriestuniq*": "enginseer",
+    "mod_adm_tchpriestuniq*": "enginseer",
+    "gua_tchpriestuniq*": "enginseer",
+    "gua_commissar": "commissar",
+    "gua_commissar*": "commissar",
+    "adm_skimarshaluniq*": "general",
+    "mod_adm_skimarshaluniq*": "general",
+    "gua_skimarshaluniq*": "general",
+    "adm_tchnoarchuniq*": "psyker",
+    "mod_adm_tchnoarchuniq*": "psyker",
+    "gua_tchnoarchuniq*": "psyker",
+    "adm_dunecrawler*": "leman_russ",
+    "mod_adm_dunecrawler*": "leman_russ",
+    "gua_dunecrawler*": "leman_russ",
+    "gua_x_adm_dunecrawler_eradicbeamer*": "leman_russ",
+    "adm_dunecrawler_neutronlaser*": "leman_russ_vanquisher",
+    "mod_adm_dunecrawler_neutronlaser*": "leman_russ_vanquisher",
+    "gua_dunecrawler_neutronlaser*": "leman_russ_vanquisher",
+    "gua_x_adm_dunecrawler_neutronlaser*": "leman_russ_vanquisher",
+    "adm_dunecrawler_daedalus*": "hydra",
+    "mod_adm_dunecrawler_daedalus*": "hydra",
+    "gua_dunecrawler_daedalus*": "hydra",
+    "gua_x_adm_dunecrawler_daedalus*": "hydra",
+    "adm_skorpius_belleroscannon*": "basilisk",
+    "mod_adm_skorpius_belleroscannon*": "basilisk",
+    "gua_skorpius_belleroscannon*": "basilisk",
+    "gua_chimera": "chimera",
+    "gua_chimera*": "chimera",
+    "adm_knightcastellan*": "baneblade",
+    "mod_adm_knightcastellan*": "baneblade",
+    "gua_knightcastellan*": "baneblade",
+    "bdg_gua_hq*": "bld_hq",
+    "bdg_gua_production1*": "bld_barracks",
+    "bdg_gua_production2*": "bld_tactica",
+    "bdg_gua_production3*": "bld_motor_pool",
+    "bdg_gua_production4*": "bld_mars_pattern",
+    "bdg_gua_pylon*": "bld_vox_relay",
+    "bdg_gua_shieldsmall*": "bld_shield",
+    "bdg_gua_shieldlarge*": "bld_shield_large",
+    "bdg_gua_katadelivery*": "bld_delivery",
+    "bdg_gua_listeningpost*": "bld_listening_post",
+    "bdg_gua_listeningpost_s2*": "bld_listening_post_2",
+    "bdg_gua_listeningpost_s3*": "bld_listening_post_3",
+    "bdg_gua_powergenerator*": "bld_generator",
+    "bdg_gua_powernode*": "bld_power_node",
+    "bdg_gua_turretsmall*": "bld_turret",
+    "bdg_gua_turretsmall_cognislascannon*": "bld_turret_lascannon",
+    "bdg_gua_turretsmall_plasmaculverin*": "bld_turret_plasma",
+    "bdg_gua_turretsmall_cognisflamer*": "bld_turret_flamer"
+  }
+}

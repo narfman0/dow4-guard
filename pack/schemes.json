@@ -1,0 +1,10 @@
+[
+  {"id": "cadian8", "name": "8th Cadian", "primary": [53, 67, 22], "secondary": [161, 150, 113], "trim": [237, 253, 250]},
+  {"id": "cadian101", "name": "101st Vendoland", "primary": [45, 53, 32], "secondary": [136, 151, 90], "trim": [186, 167, 65]},
+  {"id": "cadian110", "name": "110th Cadian", "primary": [35, 38, 39], "secondary": [66, 84, 51], "trim": [196, 205, 206]},
+  {"id": "cadian180", "name": "180th Cadian", "primary": [127, 91, 44], "secondary": [84, 74, 55], "trim": [168, 183, 188]},
+  {"id": "cadian31", "name": "31st Harakoni Warhawks", "primary": [151, 144, 130], "secondary": [35, 35, 35], "trim": [212, 212, 212]},
+  {"id": "cadian412", "name": "412th Cadian", "primary": [130, 130, 100], "secondary": [70, 60, 40], "trim": [232, 143, 11]},
+  {"id": "cadian51", "name": "51st Coronana Grenadiers", "primary": [245, 229, 205], "secondary": [133, 122, 115], "trim": [192, 192, 192]},
+  {"id": "kauravaconservator252", "name": "252nd Kauravan Conservator", "primary": [84, 74, 65], "secondary": [87, 98, 58], "trim": [186, 167, 65]}
+]
