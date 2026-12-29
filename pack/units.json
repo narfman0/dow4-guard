@@ -14,12 +14,12 @@
     "adm_skivanguard_radium": {
       "model": "imp_guardsman_lasgun",
       "hp": 2.2,
-      "damage": 1.5
+      "damage": 0.75
     },
     "adm_skivanguardalpha_radium": {
       "model": "imp_guardsmansgt_lasgun",
       "hp": 2.2,
-      "damage": 1.5
+      "damage": 0.75
     },
     "adm_skivanguard_plasmacaliv": {
       "model": "imp_guardsman_plasmagun",
@@ -29,12 +29,12 @@
     "adm_skiranger_galvrifle": {
       "model": "imp_guardsman_lasgun",
       "hp": 1.2,
-      "damage": 0.85
+      "damage": 0.43
     },
     "adm_skirangeralpha_galvrifle": {
       "model": "imp_guardsmansgt_lasgun",
       "hp": 1.2,
-      "damage": 0.85
+      "damage": 0.43
     },
     "adm_skiranger_arquebus": {
       "model": "imp_guardsman_grenadelauncher",
