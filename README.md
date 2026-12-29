@@ -1,7 +1,7 @@
 # Imperial Guard for Dawn of War IV
 
 A faction pack for [DoW4 Factions](https://github.com/narfman0/dow4-factions): **Imperial Guard** as its own entry in the
-skirmish lobby, built on the Adeptus Mechanicus rules. Single-player skirmish only.
+skirmish lobby, built on the Adeptus Mechanicus rules. Skirmish; online play is experimental, read [the warnings](https://github.com/narfman0/dow4-factions#multiplayer-experimental-read-this-first) first.
 
 The game ships Cadians, Scout Sentinels and the Rogal Dorn for its campaign, with models, weapons, animations and voices, but no
 Guard faction to play. This pack puts them into one. What the game does not have comes from Ultimate Apocalypse.
