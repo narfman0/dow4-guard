@@ -24,10 +24,10 @@ plays it in matches. Not balanced and not played by hand yet.
 | Cadian Infantry Platoon (20, grenade launchers) | `unit_adm_skiranger*` | the game's own |
 | Scout Sentinel (multilaser, missile launcher) | `unit_adm_ironstrider*` | the game's own |
 | Armoured Sentinels (pair; plasma cannon, missile launcher) | `unit_adm_kastelan*` | the game's own |
-| Rogal Dorn Battle Tank | `unit_adm_skorpius_ferrumitecannon` | the game's own, with its cannon shot ability |
+| Rogal Dorn Battle Tank | `unit_adm_skorpius_ferrumitecannon` | the game's own, its big cannon fires only as the cannon shot ability (that is how the game made it), the other guns by themselves |
 | Cadian Castellan | extra unit, joins Cadian squads | the game's own |
 | Commissar | extra unit, joins Cadian squads | Ultimate Apocalypse model, rules of the game's Veteran |
-| Leman Russ, Vanquisher, Hydra | `unit_adm_dunecrawler*` | Ultimate Apocalypse models, guns of the Rogal Dorn turned down |
+| Leman Russ, Vanquisher, Hydra | `unit_adm_dunecrawler*` | Ultimate Apocalypse models; Leman Russ and Vanquisher fire the Skorpius' shell cannon, the Hydra keeps the donor's anti-air guns |
 | Chimera (no transport) | extra unit | Ultimate Apocalypse model, multilaser of the Sentinel |
 | Basilisk | `unit_adm_skorpius_belleroscannon*` | Ultimate Apocalypse model, donor's weapon |
 | Baneblade | `unit_adm_knightcastellan*` | Ultimate Apocalypse model, donor's weapons |
@@ -64,7 +64,7 @@ The computer player plans in the donor's roster: it fields everything but the Ca
 
 - The colour schemes change the Ultimate Apocalypse models only. The game's own models keep the Cadian colours they come with.
 - The Chimera carries nobody.
-- Weapon numbers of the game's own units were made for the campaign and are scaled here on paper; nobody has balanced them in play.
+- Weapon numbers of the game's own units were made for the campaign and are scaled here with the simulator of [dow4-balance](https://github.com/narfman0/dow4-balance); nobody has balanced them in play.
 
 ## Install
 
