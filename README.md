@@ -17,8 +17,8 @@ easy matches with allies and lost two even ones, in which stock Mechanicus lost 
 
 | Commander | Rules of | |
 |---|---|---|
-| Lord General | `unit_adm_skimarshaluniq_default` | Commander of the regiment, with a plasma gunner bodyguard (Skitarii Marshal rules). |
-| Primaris Psyker | `unit_adm_tchnoarchuniq_default` | Sanctioned battle psyker who throws lightning (Technoarcheologist rules). |
+| Lord General | `unit_adm_skimarshaluniq_default` | Commander of the regiment, with a plasma gunner bodyguard. |
+| Primaris Psyker | `unit_adm_tchnoarchuniq_default` | Sanctioned battle psyker who throws lightning. |
 
 ## Units
 

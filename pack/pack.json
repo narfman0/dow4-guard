@@ -29,14 +29,14 @@
       "donor": "unit_adm_skimarshaluniq_default",
       "name": "Lord General",
       "card": "general",
-      "blurb": "Commander of the regiment, with a plasma gunner bodyguard (Skitarii Marshal rules)."
+      "blurb": "Commander of the regiment, with a plasma gunner bodyguard."
     },
     {
       "id": "unit_gua_psyker",
       "donor": "unit_adm_tchnoarchuniq_default",
       "name": "Primaris Psyker",
       "card": "psyker",
-      "blurb": "Sanctioned battle psyker who throws lightning (Technoarcheologist rules)."
+      "blurb": "Sanctioned battle psyker who throws lightning."
     }
   ],
   "resource": {

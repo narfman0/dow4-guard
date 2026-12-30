@@ -23,7 +23,26 @@
     "unit_gua_dunecrawler_eradicbeamer_default_description": "Main battle tank of the Guard. Can be refitted as a Vanquisher or a Hydra.",
     "unit_gua_skorpius_ferrumitecannon_description": "Heavy battle tank with the Oppressor cannon and a gatling cannon.",
     "unit_gua_skorpius_belleroscannon_default_description": "Self-propelled Earthshaker cannon. Long reach, helpless up close.",
-    "unit_gua_knightcastellan_standard_default_description": "Super-heavy tank with eleven barrels."
+    "unit_gua_knightcastellan_standard_default_description": "Super-heavy tank with eleven barrels.",
+    "context_menu_tooltip_buff_gua_shieldlarge_damage_reduction_area_title": "Void Shield Generator",
+    "context_menu_tooltip_buff_adm_shieldlarge_damage_reduction_area_title": "Void Shield Generator",
+    "context_menu_tooltip_buff_gua_skimarshaluniq_statboost_buff_title": "First Rank, Fire!",
+    "context_menu_tooltip_buff_adm_skimarshaluniq_statboost_buff_title": "First Rank, Fire!",
+    "res_gua_moremodels_electropriest_upgrade2_description": "Unlocks the <b>Full Ogryn Squad</b> Wargear for Ogryns.",
+    "res_gua_moremodels_kastelan_upgrade1_description": "Unlocks the <b>Expanded Sentinel Squadron</b> Wargear for Armoured Sentinels.",
+    "res_gua_moremodels_kastelan_upgrade2_description": "Unlocks the <b>Full Sentinel Squadron</b> Wargear for Armoured Sentinels.",
+    "res_gua_moremodels_sicarian_upgrade1_description": "Unlocks the <b>Reinforced Rider Squadron</b> Wargear for Rough Riders.",
+    "res_gua_moremodels_sicarian_upgrade2_description": "Unlocks the <b>Full Rider Squadron</b> Wargear for Rough Riders.",
+    "res_gua_production2_electropriest_buff_description": "Increases maximum HP and unlocks the <b>Reinforced Ogryn Squad</b> Wargear for Ogryns.",
+    "res_gua_production1_moremodels_upgrade1_description": "Unlocks this Wargear:\n• <indent=3%><b>Reinforced Platoon</b> for Cadian Infantry Platoons</indent>\n• <indent=3%><b>Reinforced Squad</b> for Cadian Shock Troops</indent>",
+    "res_gua_production1_moremodels_upgrade2_description": "Unlocks this Wargear:\n• <indent=3%><b>Full Platoon</b> for Cadian Infantry Platoons</indent>\n• <indent=3%><b>Full Squad</b> for Cadian Shock Troops</indent>",
+    "res_gua_production2_moremodels_upgrade1_description": "Unlocks this Wargear:\n• <indent=3%><b>Second Gun Crew</b> for Heavy Weapons Teams</indent>\n• <indent=3%><b>Reinforced Kasrkin Squad</b> for Kasrkin</indent>",
+    "res_gua_production2_moremodels_upgrade2_description": "Unlocks this Wargear:\n• <indent=3%><b>Full Gun Battery</b> for Heavy Weapons Teams</indent>\n• <indent=3%><b>Full Kasrkin Squad</b> for Kasrkin</indent>",
+    "bdg_gua_pylon_s1_networked_role": "Utility Structure",
+    "unit_gua_tchpriestuniq_default_role": "Commander",
+    "tooltip_overview_noosphere_network_buff_level_2_content": "Provides greater benefits to structures within the Vox Network.\n\nUnlocks research:\n• <indent=3%>Forward Observers</indent>\n• <indent=3%>Enginseer Detachment I</indent>\n• <indent=3%>Reinforced Squads</indent>\n• <indent=3%>Reinforced Heavy Teams</indent>\n• <indent=3%>Veteran Regiments</indent>\n• <indent=3%>Prefabricated Defences</indent>",
+    "tooltip_overview_noosphere_network_buff_level_4_content": "Provides greater benefits to structures within the Vox Network.\n\nUnlocks units:\n• <indent=3%>Ogryns</indent>\n\nUnlocks research:\n• <indent=3%>Efficient Logistics</indent>\n• <indent=3%>Enginseer Detachment II</indent>\n• <indent=3%>Dug In</indent>\n• <indent=3%>Ogryn Ration Bonus</indent>\n• <indent=3%>Full Squads</indent>\n• <indent=3%>Full Heavy Teams</indent>\n• <indent=3%>Full Ogryn Squads</indent>\n• <indent=3%>Reinforced Rider Squadrons</indent>",
+    "tooltip_overview_noosphere_network_buff_level_6_content": "Provides greater benefits to structures within the Vox Network.\n\nUnlocks structures:\n• <indent=3%>Motor Pool</indent>\n\nUnlocks research:\n• <indent=3%>Enginseer Detachment III</indent>\n• <indent=3%>Full Rider Squadrons</indent>\n• <indent=3%>Full Sentinel Squadrons</indent>\n• <indent=3%>Scout Sentinel Refit</indent>\n• <indent=3%>Expanded Sentinel Squadrons</indent>\n• <indent=3%>Munitorum Repair Crews</indent>"
   },
   "prefixes": {
     "unit_gua_skivanguard": "Cadian Shock Troops",
@@ -216,172 +235,95 @@
     "abi_gua_tchnoarchuniq_selfrepair": "Iron Will",
     "unit_gua_dunecrawler_neutronlaser": "Leman Russ Vanquisher",
     "unit_gua_dunecrawler_daedalus": "Hydra",
-    "unit_gua_skorpius_belleroscannon": "Basilisk"
+    "unit_gua_skorpius_belleroscannon": "Basilisk",
+    "res_gua_hq_damage_cult": "Battle Hymns",
+    "abi_gua_skimarshaluniq_attach_buff": "Command Squad",
+    "abi_gua_skimarshaluniq_attach_character": "Command Squad",
+    "abi_gua_tchnoarchuniq_attach_buff": "Prescience",
+    "abi_gua_tchnoarchuniq_attach_character": "Prescience",
+    "abi_gua_skimarshaluniq_attach_buff_ap": "Aimed Volleys",
+    "abi_gua_skimarshaluniq_attach_buff_xp": "Veteran Instructors",
+    "abi_gua_skimarshaluniq_modelincrease": "Larger Command Squad",
+    "upg_gua_skimarshaluniq_attach_buff": "Command Squad",
+    "upg_gua_tchnoarchuniq_attach_buff": "Prescience",
+    "abi_gua_tchnoarchuniq_servoclaw": "Warp-Charged Strikes",
+    "upg_gua_skimarshaluniq_attach_buff_ap": "Aimed Volleys",
+    "upg_gua_skimarshaluniq_attach_buff_xp": "Veteran Instructors",
+    "upg_gua_skimarshaluniq_modelincrease": "Larger Command Squad",
+    "upg_gua_tchnoarchuniq_cognisflamer": "Warp Flame",
+    "upg_gua_tchnoarchuniq_servoclaw": "Warp-Charged Strikes"
+  },
+  "keep": [
+    "Void Shield Generator"
+  ],
+  "weapons": {
+    "listeningpost2": "Heavy Bolter",
+    "listeningpost3": "Twin Heavy Bolter"
   },
   "words": [
-    [
-      "Corpuscarii Electro-priests",
-      "Ogryns"
-    ],
-    [
-      "Fulgurite Electro-priests",
-      "Ogryns"
-    ],
-    [
-      "Electro-priests",
-      "Ogryns"
-    ],
-    [
-      "Electro-Priests",
-      "Ogryns"
-    ],
-    [
-      "Ironstrider Ballistarius",
-      "Scout Sentinel"
-    ],
-    [
-      "Ironstrider",
-      "Scout Sentinel"
-    ],
-    [
-      "Kastelan Robot Maniple",
-      "Armoured Sentinels"
-    ],
-    [
-      "Kastelan Robots",
-      "Armoured Sentinels"
-    ],
-    [
-      "Kastelan Robot",
-      "Armoured Sentinel"
-    ],
-    [
-      "Kastelan",
-      "Armoured Sentinel"
-    ],
-    [
-      "Skorpius Disintegrator",
-      "Rogal Dorn Battle Tank"
-    ],
-    [
-      "Skorpius",
-      "Rogal Dorn"
-    ],
-    [
-      "Onager Dunecrawler",
-      "Leman Russ"
-    ],
-    [
-      "Dunecrawler",
-      "Leman Russ"
-    ],
-    [
-      "Knight Castellan",
-      "Baneblade"
-    ],
-    [
-      "Kataphron Breachers",
-      "Heavy Weapons Teams"
-    ],
-    [
-      "Kataphron Destroyers",
-      "Kasrkin"
-    ],
-    [
-      "Kataphron",
-      "Heavy Weapons and Kasrkin"
-    ],
-    [
-      "Sicarian Ruststalkers",
-      "Rough Riders"
-    ],
-    [
-      "Sicarian Infiltrators",
-      "Rough Riders"
-    ],
-    [
-      "Sicarian",
-      "Rough Rider"
-    ],
-    [
-      "Skitarii Rangers",
-      "Cadian Infantry Platoon"
-    ],
-    [
-      "Skitarii Vanguards",
-      "Cadian Shock Troops"
-    ],
-    [
-      "Skitarii Vanguard",
-      "Cadian Shock Troops"
-    ],
-    [
-      "Skitarii Marshal",
-      "Lord General"
-    ],
-    [
-      "Skitarii",
-      "Cadian"
-    ],
-    [
-      "Technoarcheologist",
-      "Primaris Psyker"
-    ],
-    [
-      "Cybernetica Datasmith",
-      "Techpriest Enginseer"
-    ],
-    [
-      "Datasmith",
-      "Enginseer"
-    ],
-    [
-      "Cult Mechanicus",
-      "regimental support"
-    ],
-    [
-      "War Cohort Altar",
-      "Infantry Barracks"
-    ],
-    [
-      "War Cohort Armoury",
-      "Motor Pool"
-    ],
-    [
-      "Omnissian Cult",
-      "Tactica Control"
-    ],
-    [
-      "Dominus Forgeshrine",
-      "Regimental Command"
-    ],
-    [
-      "Cogitator Relay",
-      "Vox Relay"
-    ],
-    [
-      "Cognis Weapon Platform",
-      "Heavy Bolter Emplacement"
-    ],
-    [
-      "Thermic Plasma Regulator",
-      "Plasma Generator"
-    ],
-    [
-      "Sensorium",
-      "Listening Post"
-    ],
-    [
-      "Noosphere Network",
-      "Vox Network"
-    ],
-    [
-      "Noosphere",
-      "Vox Network"
-    ],
-    [
-      "Adeptus Mechanicus",
-      "Imperial Guard"
-    ]
+    ["Radium Serpenta/Control Stave", "Bolt Pistol"],
+    ["Corpuscarii Electro-priests", "Ogryns"],
+    ["an Emanatus Field Generator", "a Void Shield Generator"],
+    ["Corpuscarii Electro-priest", "Ogryns"],
+    ["Corpuscarii Electro-Priest", "Ogryns"],
+    ["Fulgurite Electro-priests", "Ogryns"],
+    ["Ironstrider Ballistarius", "Scout Sentinel"],
+    ["Thermic Plasma Regulator", "Plasma Generator"],
+    ["Kastelan Robot Maniple's", "Armoured Sentinels'"],
+    ["Emanatus Field Generator", "Void Shield Generator"],
+    ["Ironstrider Ballistarii", "Scout Sentinels"],
+    ["Accompanied by Skitarii", "Accompanied by Cadians"],
+    ["Kastelan Robot Maniple", "Armoured Sentinels"],
+    ["Skorpius Disintegrator", "Rogal Dorn Battle Tank"],
+    ["Cognis Weapon Platform", "Heavy Bolter Emplacement"],
+    ["Heavy Phosphor Blaster", "Twin Heavy Bolter"],
+    ["Sicarian Ruststalkers", "Rough Riders"],
+    ["Sicarian Infiltrators", "Rough Riders"],
+    ["Cybernetica Datasmith", "Techpriest Enginseer"],
+    ["Void Shield Generator", "Large Void Shield Generator"],
+    ["Kataphron Destroyers", "Kasrkin"],
+    ["Sicarian Ruststalker", "Rough Riders"],
+    ["War Cohort Armouries", "Motor Pools"],
+    ["Kataphron Breachers", "Heavy Weapons Teams"],
+    ["Dominus Forgeshrine", "Regimental Command"],
+    ["Kataphron Destroyer", "Kasrkin"],
+    ["Onager Dunecrawlers", "Leman Russes"],
+    ["Onager Dunecrawler", "Leman Russ"],
+    ["Skitarii Vanguards", "Cadian Shock Troops"],
+    ["Technoarcheologist", "Primaris Psyker"],
+    ["War Cohort Armoury", "Motor Pool"],
+    ["Adeptus Mechanicus", "Imperial Guard"],
+    ["Protector Protocol", "Overwatch"],
+    ["Kataphron Breacher", "Heavy Weapons Team"],
+    ["a War Cohort Altar", "an Infantry Barracks"],
+    ["Skitarii Vanguard", "Cadian Shock Troops"],
+    ["Noosphere Network", "Vox Network"],
+    ["an Omnissian Cult", "a Tactica Control"],
+    ["Knight Castellan", "Baneblade"],
+    ["Skitarii Rangers", "Cadian Infantry Platoon"],
+    ["Skitarii Marshal", "Lord General"],
+    ["War Cohort Altar", "Infantry Barracks"],
+    ["Electro-priests", "Ogryns"],
+    ["Electro-Priests", "Ogryns"],
+    ["Kastelan Robots", "Armoured Sentinels"],
+    ["Cult Mechanicus", "regimental support"],
+    ["Cogitator Relay", "Vox Relay"],
+    ["Skitarii Ranger", "Cadian Infantry Platoon"],
+    ["Kastelan Robot", "Armoured Sentinel"],
+    ["Omnissian Cult", "Tactica Control"],
+    ["Control Edict", "First Rank, Fire!"],
+    ["Heavy Stubber", "Heavy Bolter"],
+    ["Ironstrider", "Scout Sentinel"],
+    ["Dunecrawler", "Leman Russ"],
+    ["Nulpherus-1", "Techpriest Enginseer"],
+    ["Kataphron", "Heavy Weapons and Kasrkin"],
+    ["Datasmith", "Enginseer"],
+    ["Sensorium", "Listening Post"],
+    ["Noosphere", "Vox Network"],
+    ["Drop Keep", "Mars Pattern Command"],
+    ["Kastelan", "Armoured Sentinel"],
+    ["Skorpius", "Rogal Dorn"],
+    ["Sicarian", "Rough Rider"],
+    ["Skitarii", "Cadian"]
   ]
 }
