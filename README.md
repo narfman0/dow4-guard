@@ -45,7 +45,7 @@ The computer player plans in the donor's roster: it fields everything but the Ca
 
 ## Abilities
 
-*On branch `pass/gua`, built and not yet tested in a match; it needs a shared plugin newer than 0.4.7.* Every unit has abilities that fit the
+*Not in a release yet; it needs a shared plugin newer than 0.4.7. Tested in matches on 2026-12-30.* Every unit has abilities that fit the
 Guard. They are built from abilities of the stock game (all factions) with own numbers, names and texts; their effects and sounds are stock.
 
 | Who | Ability |
@@ -63,7 +63,7 @@ Guard. They are built from abilities of the stock game (all factions) with own n
 | Basilisk | **Earthshaker Salvo**: 16 shells at one target, up to 70 m |
 | Baneblade | High-Explosive Shell; Hunter-Killer Missiles |
 | Techpriest Enginseer | Field Repair |
-| Cadian Castellan | **For Cadia!**: Guard within 25 m are faster and hit harder for 10 s; **Lead by Example**: so does the squad he joins, always |
+| Cadian Castellan | **For Cadia!**: Guard within 25 m are faster and hit harder for 10 s; **Lead by Example** (always on): the squad he joins deals 15 % more damage and takes 10 % less |
 | Commissar | **Stand Fast!**: Guard within 25 m take 25 % less damage for 10 s; **Iron Discipline**: his squad resists psychic attacks; Overcharged Shot |
 | Lord General | First Rank, Fire!; Voice of Command; Command Squad and its improvements |
 | Primaris Psyker | **Psychic Storm**: area damage around him, stops vehicles; **Terrifying Visions**: enemies near him deal 35 % less damage; Open to the Warp; Servo-Skull; Prescience |
