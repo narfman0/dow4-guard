@@ -43,6 +43,34 @@ easy matches with allies and lost two even ones, in which stock Mechanicus lost 
 
 The computer player plans in the donor's roster: it fields everything but the Castellan, the Commissar, the Chimera and the Basilisk.
 
+## Abilities
+
+*On branch `pass/gua`, built and not yet tested in a match; it needs a shared plugin newer than 0.4.7.* Every unit has abilities that fit the
+Guard. They are built from abilities of the stock game (all factions) with own numbers, names and texts; their effects and sounds are stock.
+
+| Who | Ability |
+|---|---|
+| Cadian Shock Troops | **Frag Grenades**: thrown up to 25 m, a krak grenade against vehicles |
+| Cadian Infantry Platoon | **Fresh Recruits** (always on): lost men come back one by one, free |
+| Heavy Weapons Team | **Suppressing Fire**: enemies within 45 m are slower and deal less damage for 8 s |
+| Kasrkin | **Storm Assault**: +25 % damage and more armour penetration for 8 s |
+| Ogryns | **Thick Skulls**: take 35 % less damage for 8 s |
+| Rough Riders | **Lance Charge**: up to 35 m, knocks enemies down; Outriders: unseen from a distance until they attack; Ride Through |
+| Scout Sentinel | **Target Spotted**: enemies within 50 m take 15 % more damage for 10 s |
+| Armoured Sentinels | **Overwatch**: 35 % faster fire for 10 s, but slow; Hold the Line (always on) |
+| Leman Russ, Vanquisher, Hydra, Chimera | **Smoke Launchers**: take 35 % less damage for 8 s |
+| Rogal Dorn | Oppressor Cannon Shot |
+| Basilisk | **Earthshaker Salvo**: 16 shells at one target, up to 70 m |
+| Baneblade | High-Explosive Shell; Hunter-Killer Missiles |
+| Techpriest Enginseer | Field Repair |
+| Cadian Castellan | **For Cadia!**: Guard within 25 m are faster and hit harder for 10 s; **Lead by Example**: so does the squad he joins, always |
+| Commissar | **Stand Fast!**: Guard within 25 m take 25 % less damage for 10 s; **Iron Discipline**: his squad resists psychic attacks; Overcharged Shot |
+| Lord General | First Rank, Fire!; Voice of Command; Command Squad and its improvements |
+| Primaris Psyker | **Psychic Storm**: area damage around him, stops vehicles; **Terrifying Visions**: enemies near him deal 35 % less damage; Open to the Warp; Servo-Skull; Prescience |
+
+Upgrades, research, stratagems and abilities have pictures of the pack's own, or the game's own Guard pictures where it has them; none of the
+Mechanicus' is left.
+
 ## Buildings
 
 | Imperial Guard | Adeptus Mechanicus building it is a twin of |
@@ -111,7 +139,7 @@ No usable picture yet: Primaris Psyker, Lord General, Leman Russ Vanquisher, Voi
 
 ## What is in this repository
 
-Data tables (`pack/*.json`, MIT licence) and pictures of test runs. The models, unit pictures and voices are in the release zip only; they
+Data tables (`pack/*.json`) and our own icons (`pack/icons/`), both MIT licence, and pictures of test runs. The models, unit pictures and voices are in the release zip only; they
 are not ours and not under the MIT licence, see [CREDITS.md](CREDITS.md).
 
 Unofficial fan project. Warhammer 40,000 and Dawn of War are trademarks of Games Workshop; Dawn of War IV
