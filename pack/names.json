@@ -9,7 +9,7 @@
     "unit_gua_commissar_description": "Political officer. Joins a Cadian squad and keeps it in the fight.",
     "unit_gua_commissar_role": "Officer",
     "unit_gua_chimera_name": "Chimera",
-    "unit_gua_chimera_description": "Tracked carrier with a multilaser. It carries one squad on foot, an officer with it included; nobody shoots from inside.",
+    "unit_gua_chimera_description": "Tracked carrier with a multilaser. It fights beside the infantry; it does not carry it.",
     "unit_gua_chimera_role": "Light vehicle",
     "unit_gua_skivanguard_radium_default_description": "Ten Cadians with lasguns. Cheap, steady line infantry; plasma guns deal with armour.",
     "unit_gua_skiranger_galvrifle_default_description": "Twenty Cadians. Weak one by one, strong in a volley. Grenade launchers break up crowds.",
