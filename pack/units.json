@@ -10,6 +10,28 @@
       "hp": 0.85
     }
   ],
+  "abilities": {
+    "abi_gua_frag_grenades": {"like": "abi_spm_general_grenade_throw", "give": ["unit_adm_skivanguard"], "cooldown": 30},
+    "abi_gua_fresh_recruits": {"like": "abi_spm_infiltrator_restore_model", "give": ["unit_adm_skiranger"]},
+    "abi_gua_suppressing_fire": {"like": "abi_spm_termcptuniq_offense_debuff", "give": ["unit_adm_katabreach"], "radius": 45, "duration": 8, "cooldown": 45, "buff": {"AllDamage": -0.15}, "with": [["buff_nec_chronomancuniq_timefreeze_bubble_debuff", "MotionSpeed", -0.3]], "auto": "gorkanaut_selfDmgBuff"},
+    "abi_gua_storm_assault": {"like": "abi_ork_gorkanaut_fire_rate_buff", "give": ["unit_adm_katadestroy"], "without": ["DamageTarget"], "duration": 8, "cooldown": 40, "buff": {"FiringRate": 0}, "with": [["buff_nec_skorpekhlduniq_madness", "AllDamage", 0.25], ["buff_adm_skimarshaluniq_statboost_buff", "ArmorPenetration", 4]]},
+    "abi_gua_thick_skulls": {"like": "abi_ork_gorkanaut_fire_rate_buff", "give": ["unit_adm_electropriest"], "without": ["DamageTarget"], "duration": 8, "cooldown": 45, "buff": {"FiringRate": 0}, "with": [["buff_adm_kastelan_protocol_aegis", "IncomingDamageMultiplier", -0.35]]},
+    "abi_gua_lance_charge": {"like": "abi_ork_gorkanaut_charge", "give": ["unit_adm_sicarian"], "range": 35, "cooldown": 35, "damage": 0.25},
+    "abi_gua_target_spotted": {"like": "abi_spm_termcptuniq_offense_debuff", "give": ["unit_gua_ironstrider"], "radius": 50, "duration": 10, "cooldown": 45, "stack": false, "buff": {"AllDamage": 0}, "with": [["buff_adm_kastelan_protocol_aegis", "IncomingDamageMultiplier", 0.15]], "auto": "gorkanaut_selfDmgBuff"},
+    "abi_gua_overwatch": {"like": "abi_ork_gorkanaut_fire_rate_buff", "give": ["unit_adm_kastelan"], "without": ["DamageTarget"], "duration": 10, "cooldown": 40, "buff": {"FiringRate": 0.35}, "with": [["buff_nec_chronomancuniq_timefreeze_bubble_debuff", "MotionSpeed", -0.6]]},
+    "abi_gua_smoke_launchers": {"like": "abi_ork_gorkanaut_fire_rate_buff", "give": ["unit_adm_dunecrawler", "unit_gua_chimera"], "without": ["DamageTarget"], "duration": 8, "cooldown": 45, "buff": {"FiringRate": 0}, "with": [["buff_adm_kastelan_protocol_aegis", "IncomingDamageMultiplier", -0.35]]},
+    "abi_gua_earthshaker_salvo": {"like": "abi_adm_skorpius_disruptormissile_attack", "give": ["unit_adm_skorpius_belleroscannon"]},
+    "abi_gua_for_cadia": {"like": "abi_spm_termcptuniq_battlecry", "give": ["unit_gua_castellan"], "radius": 25, "duration": 10, "cooldown": 45, "buff": {"AllDamage": 0.15}, "with": [["buff_nec_chronomancuniq_timefreeze_bubble_debuff", "MotionSpeed", 0.2]], "auto": "combat_aoe_buff", "without": ["TriggerStatusEffect", "StopStatusEffect"]},
+    "abi_gua_lead_by_example": {"like": "abi_adm_skimarshaluniq_attach_buff", "give": ["unit_gua_castellan"], "buff": {"AllDamage": 0.15, "IncomingDamageMultiplier": -0.1, "ArmorPenetration": 0}},
+    "abi_gua_stand_fast": {"like": "abi_spm_termcptuniq_battlecry", "give": ["unit_gua_commissar"], "radius": 25, "duration": 10, "cooldown": 50, "buff": {"AllDamage": 0}, "with": [["buff_adm_kastelan_protocol_aegis", "IncomingDamageMultiplier", -0.25]], "auto": "combat_aoe_buff", "without": ["TriggerStatusEffect", "StopStatusEffect"]},
+    "abi_gua_iron_discipline": {"like": "abi_spm_chflibruniq_attach_buff", "give": ["unit_gua_commissar"]},
+    "abi_gua_overcharged_shot": {"like": "abi_imp_commander_plasma_overcharge", "give": ["unit_gua_commissar"]},
+    "abi_adm_tchnoarchuniq_electricity": {"like": "abi_nec_chronomancuniq_lightning", "cooldown": 60},
+    "abi_adm_tchnoarchuniq_repairarm": {"like": "abi_spm_termcptuniq_offense_debuff", "radius": 30, "duration": 10, "cooldown": 50}
+  },
+  "ownUpgrades": [
+    "upg_spm_phoboscptuniq_stealth"
+  ],
   "use": {
     "adm_skivanguard_radium": {
       "model": "imp_guardsman_lasgun",
@@ -80,7 +102,29 @@
   },
   "icons": {
     "upg_adm_skivanguard_plasmacaliv": "upg_imp_guardsman_plasmagun",
-    "upg_adm_skiranger_arquebus": "upg_imp_guardsman_grenadelauncher"
+    "upg_adm_skiranger_arquebus": "upg_imp_guardsman_grenadelauncher",
+    "upg_adm_katadestroy_plasculv": "upg_imp_guardsman_plasmagun",
+    "upg_adm_katadestroy_cognisflamer_plasculv": "upg_imp_guardsman_plasmagun",
+    "upg_adm_katadestroy_cognisflamer": "upg_imp_guardsman_flamer",
+    "upg_adm_katadestroy_plasculv_cognisflamer": "upg_imp_guardsman_flamer",
+    "upg_adm_ironstrider_cognisauto": "UpgradeIconsAtlas$$Icon_upg_imp_sentinel_multilaser",
+    "upg_adm_ironstrider_cognislas": "UpgradeIconsAtlas$$Icon_upg_imp_sentinel_missilelauncher",
+    "upg_adm_kastelan_hyvphosphor_3": "UpgradeIconsAtlas$$Icon_upg_imp_sentinel_missilelauncher",
+    "upg_adm_kastelan_incencomb": "UpgradeIconsAtlas$$Icon_upg_imp_sentinel_plasmacannon",
+    "upg_adm_skivanguard_moremodels": "UpgradeIconsAtlas$$Icons_upg_imp_moremodels1",
+    "upg_adm_skivanguard_moremodels2": "UpgradeIconsAtlas$$Icons_upg_imp_moremodels2",
+    "upg_adm_skiranger_moremodels": "UpgradeIconsAtlas$$Icons_upg_imp_moremodels1",
+    "upg_adm_skiranger_moremodels2": "UpgradeIconsAtlas$$Icons_upg_imp_moremodels2",
+    "upg_adm_sicarian_moremodels": "UpgradeIconsAtlas$$Icons_upg_imp_moremodels1",
+    "upg_adm_sicarian_moremodels2": "UpgradeIconsAtlas$$Icons_upg_imp_moremodels2",
+    "upg_adm_katadestroy_moremodels": "UpgradeIconsAtlas$$Icons_upg_imp_moremodels1",
+    "upg_adm_katadestroy_moremodels2": "UpgradeIconsAtlas$$Icons_upg_imp_moremodels2",
+    "upg_adm_katabreach_moremodels": "UpgradeIconsAtlas$$Icons_upg_imp_moremodels1",
+    "upg_adm_katabreach_moremodels2": "UpgradeIconsAtlas$$Icons_upg_imp_moremodels2",
+    "upg_adm_kastelan_moremodels": "UpgradeIconsAtlas$$Icons_upg_imp_moremodels1",
+    "upg_adm_kastelan_moremodels2": "UpgradeIconsAtlas$$Icons_upg_imp_moremodels2",
+    "upg_adm_electropriest_moremodels": "UpgradeIconsAtlas$$Icons_upg_imp_moremodels1",
+    "upg_adm_electropriest_moremodels2": "UpgradeIconsAtlas$$Icons_upg_imp_moremodels2"
   },
   "looks": {
     "unit_adm_skivanguard": "unit_imp_guardsman_shocktroop-lasgun",
@@ -96,6 +140,18 @@
     ],
     "unit_gua_chimera": [
       "*"
+    ],
+    "unit_adm_skorpius_belleroscannon": [
+      "upg_adm_skorpius_disruptormissile_ability"
+    ],
+    "unit_gua_castellan": [
+      "upg_imp_commander_orkbonus_ability",
+      "upg_imp_commander_areabuff_ability"
+    ],
+    "unit_gua_commissar": [
+      "upg_imp_commander_orkbonus_ability",
+      "upg_imp_commander_areabuff_ability",
+      "upg_imp_commander_plasma_supercharge"
     ],
     "unit_adm_datasmith": [
       "upg_adm_datasmith_protocol_switch"
