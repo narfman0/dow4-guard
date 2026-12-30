@@ -107,6 +107,8 @@
     "upg_adm_katadestroy_cognisflamer_plasculv": "upg_imp_guardsman_plasmagun",
     "upg_adm_katadestroy_cognisflamer": "upg_imp_guardsman_flamer",
     "upg_adm_katadestroy_plasculv_cognisflamer": "upg_imp_guardsman_flamer",
+    "upg_adm_turretsmall_cognisflamer": "upg_imp_guardsman_flamer",
+    "upg_adm_turretsmall_plasmaculverin": "upg_imp_guardsman_plasmagun",
     "upg_adm_ironstrider_cognisauto": "UpgradeIconsAtlas$$Icon_upg_imp_sentinel_multilaser",
     "upg_adm_ironstrider_cognislas": "UpgradeIconsAtlas$$Icon_upg_imp_sentinel_missilelauncher",
     "upg_adm_kastelan_hyvphosphor_3": "UpgradeIconsAtlas$$Icon_upg_imp_sentinel_missilelauncher",
