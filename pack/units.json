@@ -119,7 +119,10 @@
       "card": "chimera",
       "hp": 1.35,
       "damage": 0.8,
-      "armor": 1
+      "armor": 1,
+      "transport": {
+        "squads": 1
+      }
     }
   },
   "offers": [
@@ -175,7 +178,8 @@
     },
     "unit_adm_sicarian": {
       "hp": 1.05,
-      "speed": 1.15
+      "speed": 1.15,
+      "boards": false
     },
     "unit_adm_katabreach": {
       "hp": 0.8,
