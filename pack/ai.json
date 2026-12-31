@@ -4,20 +4,21 @@
     {"platoon": 1, "shock": 0.6},
     {"platoon": 1, "shock": 0.6, "command": 1, "commissar": 0.8, "riders": 0.3},
     {"platoon": 0.6, "command": 0.7, "commissar": 0.7, "weapons": 1.3, "kasrkin": 0.5},
-    {"platoon": 0.3, "command": 0.4, "commissar": 0.4, "weapons": 1.2, "kasrkin": 0.7, "ogryns": 0.5, "sentinels": 0.7, "scouts": 0.7, "riders": 0.2},
+    {"platoon": 0.2, "command": 0.4, "commissar": 0.24, "weapons": 1.92, "kasrkin": 0.7, "ogryns": 0.3, "sentinels": 0.88, "scouts": 0.56, "riders": 0.2},
     {"platoon": 0.15, "shock": 0.15, "command": 0.15, "commissar": 0.15, "riders": 0.15, "weapons": 0.15, "kasrkin": 0.15, "ogryns": 0.15, "sentinels": 0.15, "scouts": 0.15, "russ": 0.15, "dorn": 0.15, "basilisk": 0.15, "chimera": 0.15},
     {"platoon": 0.15, "shock": 0.15, "command": 0.15, "commissar": 0.15, "riders": 0.15, "weapons": 0.15, "kasrkin": 0.15, "ogryns": 0.15, "sentinels": 0.15, "scouts": 0.15, "russ": 0.15, "dorn": 0.15, "basilisk": 0.15, "chimera": 0.15},
     {"platoon": 0.15, "shock": 0.15, "command": 0.15, "commissar": 0.15, "riders": 0.15, "weapons": 0.15, "kasrkin": 0.15, "ogryns": 0.15, "sentinels": 0.15, "scouts": 0.15, "russ": 0.15, "dorn": 0.15, "basilisk": 0.15, "chimera": 0.15}
   ],
   "lateFrom": 4,
   "late": {
-    "tanks": {"russ": 1.8, "dorn": 1.4, "chimera": 0.5},
-    "artillery": {"basilisk": 1.6, "weapons": 1.4, "command": 0.8, "russ": 0.8},
-    "regiment": {"commissar": 0.8, "command": 0.8, "kasrkin": 1.2, "ogryns": 1, "chimera": 1, "russ": 1, "scouts": 0.7}
+    "tanks": {"russ": 1.4, "dorn": 1.4, "chimera": 0.5},
+    "artillery": {"basilisk": 1.75, "weapons": 1.75, "command": 1.0, "russ": 1.0},
+    "regiment": {"commissar": 0.8, "command": 0.8, "kasrkin": 1.92, "ogryns": 1.25, "chimera": 1.25, "russ": 1, "scouts": 0.7}
   },
   "army": [[6, 8], [7, 9], [8, 10], [9, 11], [10, 12], [11, 13], [12, 14]],
   "strength": [[10, 16], [14, 24], [20, 38], [32, 60], [55, 90], [85, 130], [125, 200]],
   "income": [[0, 0], [500, 20], [600, 35], [720, 45], [800, 55], [900, 65], [1000, 75]],
+  "noosphere": [0, 1, 3, 4, 6, 7, 8],
   "forts": {
     "bdg_adm_turretsmall_cognishvystubber_s1": [2, 3, 5, 6, 7, 8, 9]
   },
@@ -36,5 +37,20 @@
     "dorn": {"tier": 2, "units": {"unit_adm_skorpius_ferrumitecannon": 1}},
     "basilisk": {"tier": 2, "units": {"unit_adm_skorpius_belleroscannon_default": 1}},
     "chimera": {"tier": 2, "units": {"unit_gua_chimera": 1, "unit_adm_skivanguard_radium_default": [1, 2]}}
+  },
+  "wargear": {
+    "tanks": ["upg_adm_kastelan_moremodels", "upg_adm_kastelan_moremodels2", "upg_adm_skivanguard_moremodels", "upg_adm_skivanguard_moremodels2", "upg_adm_skivanguard_plasmacaliv", "upg_adm_electropriest_moremodels"],
+    "artillery": ["upg_adm_katabreach_moremodels", "upg_adm_katabreach_moremodels2", "upg_adm_katabreach_torsioncannon", "upg_adm_skiranger_arquebus", "upg_adm_skiranger_moremodels", "upg_adm_skiranger_moremodels2"],
+    "regiment": ["upg_adm_katadestroy_cognisflamer", "upg_adm_katadestroy_moremodels", "upg_adm_katadestroy_moremodels2", "upg_adm_katadestroy_plasculv", "upg_adm_electropriest_moremodels", "upg_adm_electropriest_moremodels2", "upg_adm_skiranger_arquebus", "upg_adm_skiranger_moremodels", "upg_adm_skiranger_moremodels2", "upg_adm_skivanguard_moremodels", "upg_adm_skivanguard_moremodels2", "upg_adm_skivanguard_plasmacaliv"]
+  },
+  "research": {
+    "tanks": ["res_adm_datasmith_free_1", "res_adm_upkeep_decrease", "res_adm_tank_damage", "res_adm_hq_damage_skitarii", "res_adm_production1_moremodels_upgrade1", "res_adm_production1_moremodels_upgrade2", "res_adm_production2_moremodels_upgrade1", "res_adm_production2_moremodels_upgrade2", "res_adm_selfrepair_vehicle", "res_adm_production1_ironstrider_buff", "res_adm_fortification_price_reduction", "res_adm_veterancy_production2", "res_adm_moremodels_kastelan_upgrade1", "res_adm_moremodels_kastelan_upgrade2", "res_adm_datasmith_free_2", "res_adm_datasmith_free_3", "res_adm_selfrepair_basebuilding", "res_adm_hq_damage_cult", "res_adm_production2_electropriest_buff", "res_adm_noovision_range", "res_adm_moremodels_electropriest_upgrade2", "res_adm_moremodels_sicarian_upgrade1", "res_adm_moremodels_sicarian_upgrade2"],
+    "artillery": ["res_adm_datasmith_free_1", "res_adm_upkeep_decrease", "res_adm_production2_moremodels_upgrade1", "res_adm_production2_moremodels_upgrade2", "res_adm_production1_moremodels_upgrade1", "res_adm_production1_moremodels_upgrade2", "res_adm_hq_damage_skitarii", "res_adm_tank_damage", "res_adm_veterancy_production2", "res_adm_selfrepair_vehicle", "res_adm_fortification_price_reduction", "res_adm_moremodels_kastelan_upgrade1", "res_adm_moremodels_kastelan_upgrade2", "res_adm_datasmith_free_2", "res_adm_production1_ironstrider_buff", "res_adm_datasmith_free_3", "res_adm_selfrepair_basebuilding", "res_adm_hq_damage_cult", "res_adm_production2_electropriest_buff", "res_adm_noovision_range", "res_adm_moremodels_electropriest_upgrade2", "res_adm_moremodels_sicarian_upgrade1", "res_adm_moremodels_sicarian_upgrade2"],
+    "regiment": ["res_adm_datasmith_free_1", "res_adm_upkeep_decrease", "res_adm_production2_moremodels_upgrade1", "res_adm_production2_moremodels_upgrade2", "res_adm_production1_moremodels_upgrade1", "res_adm_production1_moremodels_upgrade2", "res_adm_production1_ironstrider_buff", "res_adm_veterancy_production2", "res_adm_hq_damage_skitarii", "res_adm_tank_damage", "res_adm_fortification_price_reduction", "res_adm_production2_electropriest_buff", "res_adm_selfrepair_vehicle", "res_adm_moremodels_electropriest_upgrade2", "res_adm_hq_damage_cult", "res_adm_datasmith_free_2", "res_adm_moremodels_kastelan_upgrade1", "res_adm_moremodels_kastelan_upgrade2", "res_adm_datasmith_free_3", "res_adm_selfrepair_basebuilding", "res_adm_noovision_range", "res_adm_garrisoned_buff", "res_adm_moremodels_sicarian_upgrade1", "res_adm_moremodels_sicarian_upgrade2"]
+  },
+  "stratagems": {
+    "tanks": ["strat_adm_attack_radbombard", "strat_adm_buff_shroud"],
+    "artillery": ["strat_adm_attack_radbombard", "strat_adm_buff_shroud"],
+    "regiment": ["strat_adm_buff_shroud", "strat_adm_attack_radbombard"]
   }
 }
