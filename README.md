@@ -7,7 +7,7 @@ The game ships Cadians, Scout Sentinels and the Rogal Dorn for its campaign, wit
 Guard faction to play. This pack puts them into one. What the game does not have comes from Ultimate Apocalypse.
 
 **Status:** experimental. 30 of its 36 borrowed models were seen clearly in the game (2026-12-29); its AI won two
-easy matches with allies and lost two even ones, in which stock Mechanicus lost as well. Nobody has played it by hand yet.
+easy matches with allies and lost two even ones, in which stock Mechanicus lost as well.
 
 <!-- base -->
 ![Imperial Guard: units and buildings in the game](docs/base.jpg)
