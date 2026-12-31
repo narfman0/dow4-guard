@@ -125,7 +125,7 @@ No usable picture yet: Primaris Psyker, Lord General, Leman Russ Vanquisher, Voi
 ## Limits
 
 - The colour schemes change the Ultimate Apocalypse models only. The game's own models keep the Cadian colours they come with.
-- Not in 0.6.0, whose Chimera carries nobody: the Chimera carries one squad on foot (right click on it to board, button "Unload" to get out). Rough Riders and vehicles stay outside, nobody shoots from inside, and the computer player does not load it. The card of a squad inside stays in the unit bar, grey. A saved game with a squad aboard loads.
+- Since 0.7.0 the Chimera carries one squad on foot (right click on it to board, button "Unload" to get out). Rough Riders and vehicles stay outside, nobody shoots from inside, and the computer player does not load it. The card of a squad inside stays in the unit bar, grey. A saved game with a squad aboard loads.
 - Weapon numbers of the game's own units were made for the campaign and are scaled here with the simulator of [dow4-balance](https://github.com/narfman0/dow4-balance); nobody has balanced them in play.
 
 ## Install
@@ -134,7 +134,7 @@ No usable picture yet: Primaris Psyker, Lord General, Leman Russ Vanquisher, Voi
 2. Download `DoW4Guard-<version>.zip` from this repository's Releases page and unpack it into the game folder, next to
    `DawnOfWar4.exe`. It holds the shared plugin and this pack (`BepInEx/plugins/DoW4Factions/packs/gua/`). The zips of
    several factions go over each other; unpack the one with the highest version last, because each brings its own plugin.
-   **Imperial Guard needs plugin 0.4.4 or newer**: with an older one its Cadians and Sentinels are missing.
+   **Imperial Guard 0.7.0 needs the plugin 0.7.0.**
 3. Pick **Imperial Guard** in the skirmish lobby's faction list.
 
 ## What is in this repository
