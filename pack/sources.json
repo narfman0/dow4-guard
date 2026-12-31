@@ -381,6 +381,7 @@
         "laspistol"
       ],
       "mapping": {
+        "leftHanded": true,
         "height": 2.05,
         "idle": [
           "idle_1",

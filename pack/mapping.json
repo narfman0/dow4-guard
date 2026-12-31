@@ -224,6 +224,7 @@
     },
     "commissar": {
       "source": "commissar",
+      "leftHanded": true,
       "idle": [
         "idle_1",
         "idle_2",
