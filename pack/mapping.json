@@ -317,7 +317,17 @@
           ]
         }
       ],
-      "_note": "no move clip by name (fine for tanks and skimmers)"
+      "_note": "no move clip by name (fine for tanks and skimmers)",
+      "muzzle": {
+        "eff_weapon_ferrumitecannon": ["battlecannon_barrel", -0.006165, 2.642, 2.932],
+        "eff_weapon_cognisheavystubber": ["aim_horz_hull", -0.3624, 1.759, 2.341],
+        "eff_weapon_cognisheavystubber_L": ["sponson_left_bone", -1.723, 1.491, 1.161],
+        "eff_weapon_cognisheavystubber_R": ["sponson_right_bone", 1.727, 1.49, 1.162],
+        "eff_weapon_disruptormissile_L_U": ["battlecannon_barrel", -0.006165, 2.642, 2.932],
+        "eff_weapon_disruptormissile_R_U": ["battlecannon_barrel", -0.006165, 2.642, 2.932],
+        "eff_weapon_disruptormissile_L_M": ["battlecannon_barrel", -0.006165, 2.642, 2.932],
+        "eff_weapon_disruptormissile_R_M": ["battlecannon_barrel", -0.006165, 2.642, 2.932]
+      }
     },
     "leman_russ_vanquisher": {
       "source": "leman_russ_vanquisher",
@@ -339,7 +349,17 @@
           ]
         }
       ],
-      "_note": "no move clip by name (fine for tanks and skimmers)"
+      "_note": "no move clip by name (fine for tanks and skimmers)",
+      "muzzle": {
+        "eff_weapon_ferrumitecannon": ["vanquisher_1_barrel_3", -0.01511, 2.64, 5.255],
+        "eff_weapon_cognisheavystubber": ["aim_horz_hull", -0.3624, 1.759, 2.341],
+        "eff_weapon_cognisheavystubber_L": ["sponson_left_bone", -1.723, 1.491, 1.161],
+        "eff_weapon_cognisheavystubber_R": ["sponson_right_bone", 1.727, 1.49, 1.162],
+        "eff_weapon_disruptormissile_L_U": ["vanquisher_1_barrel_3", -0.01511, 2.64, 5.255],
+        "eff_weapon_disruptormissile_R_U": ["vanquisher_1_barrel_3", -0.01511, 2.64, 5.255],
+        "eff_weapon_disruptormissile_L_M": ["vanquisher_1_barrel_3", -0.01511, 2.64, 5.255],
+        "eff_weapon_disruptormissile_R_M": ["vanquisher_1_barrel_3", -0.01511, 2.64, 5.255]
+      }
     },
     "hydra": {
       "source": "hydra",
@@ -363,7 +383,19 @@
           ]
         }
       ],
-      "_note": "no move clip by name (fine for tanks and skimmers)"
+      "_note": "no move clip by name (fine for tanks and skimmers)",
+      "muzzle": {
+        "eff_weapon_twinIcarusAutoCannon_lower": ["autocannon_bottom_right", 1.107, 2.634, 3.439],
+        "eff_weapon_twinIcarusAutoCannon_upper": ["autocannon_top_left", -1.114, 3.55, 2.975],
+        "eff_weapon_rocket_01": ["autocannon_top_right", 1.107, 3.521, 2.982],
+        "eff_weapon_rocket_02": ["autocannon_top_left", -1.114, 3.55, 2.975],
+        "eff_weapon_rocket_03": ["autocannon_bottom_left", -1.114, 2.667, 3.44],
+        "eff_weapon_rocket_04": ["autocannon_bottom_right", 1.107, 2.634, 3.439],
+        "eff_weapon_rocket_05": ["autocannon_bottom_right", 1.107, 2.634, 3.439],
+        "eff_weapon_missileA": ["autocannon_top_right", 1.107, 3.521, 2.982],
+        "eff_weapon_missileB": ["autocannon_top_left", -1.114, 3.55, 2.975],
+        "eff_weapon_missileC": ["autocannon_top_left", -1.114, 3.55, 2.975]
+      }
     },
     "basilisk": {
       "source": "basilisk",
@@ -379,7 +411,19 @@
       "height": 5.5,
       "move": [],
       "melee": [],
-      "_note": "no move clip by name (fine for tanks and skimmers)"
+      "_note": "no move clip by name (fine for tanks and skimmers)",
+      "muzzle": {
+        "eff_weapon_bellerosenergycannon": ["basilisk_barrel_tip", -0.004037, 2.323, 5.233],
+        "eff_weapon_cognisheavystubber": ["bone_hull_firing", -0.6482, 1.343, 2.597],
+        "eff_weapon_cognisheavystubber_L": ["bone_hull_firing", -0.6482, 1.343, 2.597],
+        "eff_weapon_cognisheavystubber_R": ["bone_hull_firing", -0.6482, 1.343, 2.597],
+        "eff_weapon_disruptormissile_L_U": ["basilisk_barrel_tip", -0.004037, 2.323, 5.233],
+        "eff_weapon_disruptormissile_R_U": ["basilisk_barrel_tip", -0.004037, 2.323, 5.233],
+        "eff_weapon_disruptormissile_L_M": ["basilisk_barrel_tip", -0.004037, 2.323, 5.233],
+        "eff_weapon_disruptormissile_R_M": ["basilisk_barrel_tip", -0.004037, 2.323, 5.233],
+        "eff_weapon_disruptormissile_L_D": ["basilisk_barrel_tip", -0.004037, 2.323, 5.233],
+        "eff_weapon_disruptormissile_R_D": ["basilisk_barrel_tip", -0.004037, 2.323, 5.233]
+      }
     },
     "chimera": {
       "source": "chimera",
@@ -404,7 +448,10 @@
           ]
         }
       ],
-      "_note": "no move clip by name (fine for tanks and skimmers)"
+      "_note": "no move clip by name (fine for tanks and skimmers)",
+      "muzzle": {
+        "eff_multilaser": ["multi-laser", 0.2681, 2.257, 2.957]
+      }
     },
     "baneblade": {
       "source": "baneblade",
@@ -429,7 +476,21 @@
           ]
         }
       ],
-      "_note": "no move clip by name (fine for tanks and skimmers)"
+      "_note": "no move clip by name (fine for tanks and skimmers)",
+      "muzzle": {
+        "eff_plasma_decimator": ["bb_battlecannon", 0.4086, 3.356, 5.195],
+        "eff_volcano_lance": ["bb_battlecannon", 0.4086, 3.356, 5.195],
+        "eff_L_shieldbreaker": ["bb_demolisher_barrel", -0.7811, 2.102, 4.443],
+        "eff_R_shieldbreaker": ["bb_demolisher_barrel", -0.7811, 2.102, 4.443],
+        "eff_L_twinsiege_01": ["bb_heavybolter_l", -3.939, 1.729, -0.3194],
+        "eff_L_twinsiege_02": ["bb_heavybolter_l", -3.939, 1.729, -0.3194],
+        "eff_R_twinsiege_01": ["bb_heavybolter_r", 3.936, 1.729, -0.314],
+        "eff_R_twinsiege_02": ["bb_heavybolter_r", 3.936, 1.729, -0.314],
+        "eff_L_twinmelta_01": ["bb_lascannon_l", -3.12, 2.705, 1.193],
+        "eff_L_twinmelta_02": ["bb_lascannon_l", -3.12, 2.705, 1.193],
+        "eff_R_twinmelta_01": ["bb_lascannon_r", 3.11, 2.705, 1.193],
+        "eff_R_twinmelta_02": ["bb_lascannon_r", 3.11, 2.705, 1.193]
+      }
     },
     "bld_hq": {
       "source": "bld_hq",
