@@ -41,7 +41,7 @@ easy matches with allies and lost two even ones, in which stock Mechanicus lost 
 | Kasrkin (hellgun, plasma, flamer) | `unit_adm_katadestroy*` | Ultimate Apocalypse model, donor's weapons |
 | Techpriest Enginseer (builder) | `unit_adm_datasmith*` | Ultimate Apocalypse model, donor's rules |
 
-The computer player has a build order of its own since 0.7.0 and fields everything on this list, the Castellan, the Commissar, the Chimera and the Basilisk too; it puts nobody into the Chimera.
+The computer player has a build order of its own since 0.7.0 and fields everything on this list, the Castellan, the Commissar, the Chimera and the Basilisk too. Since 0.9.0 it also carries squads in the Chimera, from Medium up.
 
 ## Abilities
 
