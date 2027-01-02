@@ -9,26 +9,26 @@
   "Command": "指揮",
   "Orders reach further with every Vox Relay and building the regiment holds.": "ヴォックス中継器と連隊の建造物が増えるほど、命令は遠くまで届く",
   "Cadian Castellan": "ケイディア・キャステラン",
-  "Regimental officer with a plasma pistol and chainsword. Joins a Cadian squad and spurs it on.": "プラズマピストルとチェーンソードを携えた連隊将校。ケイディア兵の分隊に合流し、奮い立たせる",
+  "• <indent=3%>Joins a Cadian squad</indent>\n• <indent=3%>Urges allied units on</indent>\n• <indent=3%>Plasma and chainsword</indent>": "• <indent=3%>ケイディア兵に合流</indent>\n• <indent=3%>味方を駆り立てる</indent>\n• <indent=3%>プラズマと鎖鋸剣</indent>",
   "Officer": "将校",
   "Commissar": "コミッサール",
-  "Political officer. Joins a Cadian squad and keeps it in the fight.": "政治将校。ケイディア兵の分隊に合流し、戦場に踏みとどまらせる",
+  "• <indent=3%>Political officer</indent>\n• <indent=3%>Joins a Cadian squad</indent>\n• <indent=3%>Keeps it in the fight</indent>": "• <indent=3%>政治将校</indent>\n• <indent=3%>ケイディア兵に合流</indent>\n• <indent=3%>戦場に留まらせる</indent>",
   "Chimera": "キメラ",
-  "Tracked carrier with a multilaser. It carries one squad on foot, an officer with it included; nobody shoots from inside.": "マルチレーザーを備えた装軌式輸送車両。徒歩の分隊を一個、合流中の将校ごと輸送できる。車内からは射撃できない",
+  "• <indent=3%>Carries one squad</indent>\n• <indent=3%>Its officer rides along</indent>\n• <indent=3%>Nobody fires inside</indent>": "• <indent=3%>徒歩の分隊を輸送</indent>\n• <indent=3%>合流中の将校も乗車</indent>\n• <indent=3%>車内から射撃不可</indent>",
   "Light vehicle": "軽ビークル",
-  "Ten Cadians with lasguns. Cheap, steady line infantry; plasma guns deal with armour.": "ラスガンを持つ十人のケイディア兵。安価で堅実な戦列歩兵。アーマーにはプラズマガンで対処する",
-  "Twenty Cadians. Weak one by one, strong in a volley. Grenade launchers break up crowds.": "二十人のケイディア兵。一人ひとりは弱いが、一斉射撃は強力。グレネードランチャーで敵集団を蹴散らす",
-  "Cavalry with hunting lances. Fast, hits hard in the charge, dies if it stays.": "狩猟槍を構えた騎兵。素早く、突撃の威力は高いが、留まれば死ぬ",
-  "Huge abhumans who hold the line in close combat.": "近接戦闘で戦線を支える巨体の亜人",
-  "Raises the regiment's buildings and repairs vehicles.": "連隊の建造物を建て、ビークルを修理する",
-  "Pair of Sentinels with plasma cannons.": "プラズマキャノンを備えた二機のセンチネル",
-  "Crew-served heavy bolters, or lascannons against tanks.": "兵員が操作するヘヴィボルター。戦車にはラスキャノンで対抗する",
-  "Elite storm troops with hot-shot weapons.": "ホットショット兵器を備えた精鋭ストームトルーパー",
-  "Light walker for scouting, with a multilaser or a missile launcher.": "偵察用の軽ウォーカー。マルチレーザーまたはミサイルランチャーを装備",
-  "Main battle tank of the Guard. Can be refitted as a Vanquisher or a Hydra.": "帝国防衛軍の主力戦車。ヴァンキッシャーまたはハイドラに改修できる",
-  "Heavy battle tank with the Oppressor cannon and a gatling cannon.": "オプレッサー・キャノンとガトリングキャノンを備えた重戦車",
-  "Self-propelled Earthshaker cannon. Long reach, helpless up close.": "アースシェイカー・キャノンの自走砲。射程は長いが、接近されると無力",
-  "Super-heavy tank with eleven barrels.": "十一門の砲身を備えた超重戦車",
+  "• <indent=3%>Cheap and steady</indent>\n• <indent=3%>Ten men with lasguns</indent>\n• <indent=3%>Plasma versus armour</indent>": "• <indent=3%>安価で堅実な歩兵</indent>\n• <indent=3%>ラスガン兵十人</indent>\n• <indent=3%>プラズマで装甲に対処</indent>",
+  "• <indent=3%>Twenty men</indent>\n• <indent=3%>Strong in a volley</indent>\n• <indent=3%>Grenades for crowds</indent>": "• <indent=3%>二十人の兵</indent>\n• <indent=3%>一斉射撃が強力</indent>\n• <indent=3%>榴弾で群れを散らす</indent>",
+  "• <indent=3%>High mobility</indent>\n• <indent=3%>Deadly in the charge</indent>\n• <indent=3%>Dies if it stays</indent>": "• <indent=3%>機動力が高い</indent>\n• <indent=3%>突撃の威力が高い</indent>\n• <indent=3%>留まれば死ぬ</indent>",
+  "• <indent=3%>Huge abhumans</indent>\n• <indent=3%>Effective in melee</indent>\n• <indent=3%>Hold the line</indent>": "• <indent=3%>巨体の亜人</indent>\n• <indent=3%>近接攻撃を得意とする</indent>\n• <indent=3%>戦線を支える</indent>",
+  "• <indent=3%>Raises buildings</indent>\n• <indent=3%>Can perform repairs</indent>": "• <indent=3%>建造物を建てる</indent>\n• <indent=3%>修理を行える</indent>",
+  "• <indent=3%>Pair of Sentinels</indent>\n• <indent=3%>Plasma cannons</indent>": "• <indent=3%>センチネル二機</indent>\n• <indent=3%>プラズマキャノン</indent>",
+  "• <indent=3%>Heavy weapon crews</indent>\n• <indent=3%>Heavy bolters</indent>\n• <indent=3%>Or lascannons</indent>": "• <indent=3%>重火器チーム</indent>\n• <indent=3%>ヘヴィボルター</indent>\n• <indent=3%>対戦車ラスキャノン</indent>",
+  "• <indent=3%>Elite storm troops</indent>\n• <indent=3%>Hot-shot weapons</indent>": "• <indent=3%>精鋭突撃兵</indent>\n• <indent=3%>ホットショット兵器</indent>",
+  "• <indent=3%>Light scout walker</indent>\n• <indent=3%>Multilaser or missiles</indent>": "• <indent=3%>偵察用の軽歩行機</indent>\n• <indent=3%>光線砲かミサイル</indent>",
+  "• <indent=3%>Main battle tank</indent>\n• <indent=3%>Refits as a Vanquisher</indent>\n• <indent=3%>Refits as a Hydra</indent>": "• <indent=3%>主力戦車</indent>\n• <indent=3%>ヴァンキッシャー化可</indent>\n• <indent=3%>ハイドラ化可</indent>",
+  "• <indent=3%>Heavy battle tank</indent>\n• <indent=3%>Oppressor cannon</indent>\n• <indent=3%>Gatling cannon</indent>": "• <indent=3%>重戦車</indent>\n• <indent=3%>オプレッサー砲</indent>\n• <indent=3%>ガトリングキャノン</indent>",
+  "• <indent=3%>Earthshaker cannon</indent>\n• <indent=3%>Long reach</indent>\n• <indent=3%>Helpless up close</indent>": "• <indent=3%>アースシェイカー砲</indent>\n• <indent=3%>射程が長い</indent>\n• <indent=3%>接近されると無力</indent>",
+  "• <indent=3%>Super-heavy tank</indent>\n• <indent=3%>Eleven barrels</indent>": "• <indent=3%>超重戦車</indent>\n• <indent=3%>砲身十一門</indent>",
   "Void Shield Generator": "ヴォイドシールド発生装置",
   "First Rank, Fire!": "第一列、撃て！",
   "Unlocks the <b>Full Ogryn Squad</b> Wargear for Ogryns.": "オグリンのウォーギア「<b>完全編成オグリン分隊</b>」が解除される",
@@ -92,7 +92,7 @@
   "Outriders": "先駆け",
   "This unit is invisible to enemies until it attacks, captures, or moves within detection range of an enemy.\n\nTakes reduced ranged damage when detected.": "このユニットは、攻撃や制圧を行うか、敵の探知範囲に入るまで、敵から見えない\n\n探知されると、遠隔攻撃の被ダメージが減少する",
   "• <indent=3%>Sanctioned battle psyker</indent>\n• <indent=3%>Lengthens a squad's range</indent>\n• <indent=3%>Can reveal Fog of War</indent>": "• <indent=3%>公認戦闘サイカー</indent>\n• <indent=3%>分隊の射程を伸ばす</indent>\n• <indent=3%>戦場の霧を晴らせる</indent>",
-  "• <indent=3%>Sanctioned battle psyker</indent>\n• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Can reveal Fog of War</indent>": "• <indent=3%>公認戦闘サイカー</indent>\n• <indent=3%>すべての距離を得意とする</indent>\n• <indent=3%>戦場の霧を晴らせる</indent>",
+  "• <indent=3%>Sanctioned battle psyker</indent>\n• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Can reveal Fog of War</indent>": "• <indent=3%>公認戦闘サイカー</indent>\n• <indent=3%>どの距離でも有効</indent>\n• <indent=3%>戦場の霧を晴らせる</indent>",
   "Battle Tank": "バトルタンク",
   "Tank Hunter": "対戦車ビークル",
   "Anti-Aircraft Tank": "対空戦車",
@@ -435,7 +435,7 @@
   ],
   "bdg_adm_turretsmall_cognislascannon_s1_description": [
    "9dfb9caa",
-   "• <indent=3%>ビークルにきわめて有効</indent>\n• <indent=3%>連射速度が低い</indent>\n• <indent=3%>ヴォックス・ネットワークを強化する</indent>"
+   "• <indent=3%>車両にきわめて有効</indent>\n• <indent=3%>連射速度が低い</indent>\n• <indent=3%>ヴォックス・ネットワークを強化する</indent>"
   ],
   "bdg_adm_turretsmall_cognislascannon_s1_name": [
    "cab73f24",
@@ -443,7 +443,7 @@
   ],
   "bdg_adm_turretsmall_cognislascannon_strat_s1_description": [
    "9dfb9caa",
-   "• <indent=3%>ビークルにきわめて有効</indent>\n• <indent=3%>連射速度が低い</indent>\n• <indent=3%>ヴォックス・ネットワークを強化する</indent>"
+   "• <indent=3%>車両にきわめて有効</indent>\n• <indent=3%>連射速度が低い</indent>\n• <indent=3%>ヴォックス・ネットワークを強化する</indent>"
   ],
   "bdg_adm_turretsmall_cognislascannon_strat_s1_name": [
    "cab73f24",
@@ -741,6 +741,10 @@
    "1f73498e",
    "スカウト・センチネル"
   ],
+  "unit_adm_kastelan_hvyphosphor_description": [
+   "f81178b5",
+   "• <indent=3%>車両にきわめて有効</indent>\n• <indent=3%>耐久力が非常に高い</indent>\n• <indent=3%>近接攻撃ができない</indent>"
+  ],
   "unit_adm_kastelan_hvyphosphor_name": [
    "f313fa2d",
    "アーマード・センチネル"
@@ -767,7 +771,7 @@
   ],
   "unit_adm_skimarshaluniq_default_description": [
    "2d7d86db",
-   "• <indent=3%>前線のリーダー</indent>\n• <indent=3%>味方ユニットを強化する</indent>\n• <indent=3%>ケイディア兵が同行する</indent>"
+   "• <indent=3%>前線のリーダー</indent>\n• <indent=3%>味方を強化する</indent>\n• <indent=3%>ケイディア兵が同行する</indent>"
   ],
   "unit_adm_skimarshaluniq_default_name": [
    "bd2ea584",
@@ -788,6 +792,10 @@
   "unit_adm_skorpius_ferrumitecannon_name": [
    "105c22ac",
    "ローガル・ドルン・バトルタンク"
+  ],
+  "unit_adm_skorpius_ferrumitecannon_role": [
+   "9bb28c0d",
+   "ビークル"
   ],
   "unit_adm_tchnoarchuniq_default_name": [
    "68ae09a0",
@@ -879,7 +887,7 @@
   ],
   "upg_adm_skimarshaluniq_weapon_tasergoad_description": [
    "9c4c7128",
-   "• <indent=3%>すべての距離を得意とする</indent>\n• <indent=3%>歩兵に有効</indent>\n• <indent=3%>「<b>腕部ボルター</b>」より与ダメージが大きい</indent>"
+   "• <indent=3%>どの距離でも有効</indent>\n• <indent=3%>歩兵に有効</indent>\n• <indent=3%>「<b>腕部ボルター</b>」より与ダメージが大きい</indent>"
   ],
   "upg_adm_turretsmall_cognishvystubber_name": [
    "a9e98bca",

@@ -9,26 +9,26 @@
   "Command": "Comando",
   "Orders reach further with every Vox Relay and building the regiment holds.": "As ordens vão mais longe a cada Relé Vox e construção que o regimento mantém.",
   "Cadian Castellan": "Castelão Cadiano",
-  "Regimental officer with a plasma pistol and chainsword. Joins a Cadian squad and spurs it on.": "Oficial do regimento com pistola de plasma e espada-serra. Junta-se a um esquadrão Cadiano e o incita ao combate.",
+  "• <indent=3%>Joins a Cadian squad</indent>\n• <indent=3%>Urges allied units on</indent>\n• <indent=3%>Plasma and chainsword</indent>": "• <indent=3%>Une-se a Cadianos</indent>\n• <indent=3%>Impele unidades aliadas</indent>\n• <indent=3%>Plasma, espada-serra</indent>",
   "Officer": "Oficial",
   "Commissar": "Comissário",
-  "Political officer. Joins a Cadian squad and keeps it in the fight.": "Oficial político. Junta-se a um esquadrão Cadiano e o mantém na luta.",
+  "• <indent=3%>Political officer</indent>\n• <indent=3%>Joins a Cadian squad</indent>\n• <indent=3%>Keeps it in the fight</indent>": "• <indent=3%>Oficial político</indent>\n• <indent=3%>Une-se a Cadianos</indent>\n• <indent=3%>Mantém-nos na luta</indent>",
   "Chimera": "Quimera",
-  "Tracked carrier with a multilaser. It carries one squad on foot, an officer with it included; nobody shoots from inside.": "Transporte sobre esteiras com um multilaser. Leva um esquadrão a pé, com o oficial anexado incluído; ninguém atira de dentro.",
+  "• <indent=3%>Carries one squad</indent>\n• <indent=3%>Its officer rides along</indent>\n• <indent=3%>Nobody fires inside</indent>": "• <indent=3%>Leva um esquadrão</indent>\n• <indent=3%>Com seu oficial</indent>\n• <indent=3%>Sem tiros de dentro</indent>",
   "Light vehicle": "Veículo leve",
-  "Ten Cadians with lasguns. Cheap, steady line infantry; plasma guns deal with armour.": "Dez Cadianos com lasrifles. Infantaria de linha barata e firme; armas de plasma dão conta dos blindados.",
-  "Twenty Cadians. Weak one by one, strong in a volley. Grenade launchers break up crowds.": "Vinte Cadianos. Fracos um a um, fortes em salva. Lança-granadas dispersam multidões.",
-  "Cavalry with hunting lances. Fast, hits hard in the charge, dies if it stays.": "Cavalaria com lanças de caça. Rápida, bate forte na investida, morre se ficar parada.",
-  "Huge abhumans who hold the line in close combat.": "Abumanos enormes que seguram a linha em combate corpo a corpo.",
-  "Raises the regiment's buildings and repairs vehicles.": "Ergue as construções do regimento e conserta veículos.",
-  "Pair of Sentinels with plasma cannons.": "Par de Sentinelas com canhões de plasma.",
-  "Crew-served heavy bolters, or lascannons against tanks.": "Baloteadores pesados operados em equipe, ou lascanhões contra tanques.",
-  "Elite storm troops with hot-shot weapons.": "Tropas tempesta de elite com armas de alta potência.",
-  "Light walker for scouting, with a multilaser or a missile launcher.": "Caminhante leve de reconhecimento, com um multilaser ou um lança-mísseis.",
-  "Main battle tank of the Guard. Can be refitted as a Vanquisher or a Hydra.": "Principal tanque de batalha da Guarda. Pode ser convertido em Subjugador ou Hidra.",
-  "Heavy battle tank with the Oppressor cannon and a gatling cannon.": "Tanque de batalha pesado com o canhão Opressor e um canhão gatling.",
-  "Self-propelled Earthshaker cannon. Long reach, helpless up close.": "Canhão Tremeterra autopropulsado. Longo alcance, indefeso de perto.",
-  "Super-heavy tank with eleven barrels.": "Tanque superpesado com onze canos.",
+  "• <indent=3%>Cheap and steady</indent>\n• <indent=3%>Ten men with lasguns</indent>\n• <indent=3%>Plasma versus armour</indent>": "• <indent=3%>Infantaria barata</indent>\n• <indent=3%>Dez com lasrifles</indent>\n• <indent=3%>Plasma: blindados</indent>",
+  "• <indent=3%>Twenty men</indent>\n• <indent=3%>Strong in a volley</indent>\n• <indent=3%>Grenades for crowds</indent>": "• <indent=3%>Vinte soldados</indent>\n• <indent=3%>Fortes em salva</indent>\n• <indent=3%>Granadas: multidões</indent>",
+  "• <indent=3%>High mobility</indent>\n• <indent=3%>Deadly in the charge</indent>\n• <indent=3%>Dies if it stays</indent>": "• <indent=3%>Alta mobilidade</indent>\n• <indent=3%>Letal na investida</indent>\n• <indent=3%>Morre se ficar parada</indent>",
+  "• <indent=3%>Huge abhumans</indent>\n• <indent=3%>Effective in melee</indent>\n• <indent=3%>Hold the line</indent>": "• <indent=3%>Abumanos enormes</indent>\n• <indent=3%>Eficaz de perto</indent>\n• <indent=3%>Seguram a linha</indent>",
+  "• <indent=3%>Raises buildings</indent>\n• <indent=3%>Can perform repairs</indent>": "• <indent=3%>Ergue construções</indent>\n• <indent=3%>Pode realizar reparos</indent>",
+  "• <indent=3%>Pair of Sentinels</indent>\n• <indent=3%>Plasma cannons</indent>": "• <indent=3%>Par de Sentinelas</indent>\n• <indent=3%>Canhões de plasma</indent>",
+  "• <indent=3%>Heavy weapon crews</indent>\n• <indent=3%>Heavy bolters</indent>\n• <indent=3%>Or lascannons</indent>": "• <indent=3%>Equipes de armas</indent>\n• <indent=3%>Baloteadores pesados</indent>\n• <indent=3%>Lascanhões: tanques</indent>",
+  "• <indent=3%>Elite storm troops</indent>\n• <indent=3%>Hot-shot weapons</indent>": "• <indent=3%>Tropas de elite</indent>\n• <indent=3%>Armas potentes</indent>",
+  "• <indent=3%>Light scout walker</indent>\n• <indent=3%>Multilaser or missiles</indent>": "• <indent=3%>Caminhante batedor</indent>\n• <indent=3%>Multilaser ou mísseis</indent>",
+  "• <indent=3%>Main battle tank</indent>\n• <indent=3%>Refits as a Vanquisher</indent>\n• <indent=3%>Refits as a Hydra</indent>": "• <indent=3%>Tanque principal</indent>\n• <indent=3%>Vira Subjugador</indent>\n• <indent=3%>Vira Hidra</indent>",
+  "• <indent=3%>Heavy battle tank</indent>\n• <indent=3%>Oppressor cannon</indent>\n• <indent=3%>Gatling cannon</indent>": "• <indent=3%>Tanque pesado</indent>\n• <indent=3%>Canhão Opressor</indent>\n• <indent=3%>Canhão gatling</indent>",
+  "• <indent=3%>Earthshaker cannon</indent>\n• <indent=3%>Long reach</indent>\n• <indent=3%>Helpless up close</indent>": "• <indent=3%>Canhão Tremeterra</indent>\n• <indent=3%>Longo alcance</indent>\n• <indent=3%>Indefeso de perto</indent>",
+  "• <indent=3%>Super-heavy tank</indent>\n• <indent=3%>Eleven barrels</indent>": "• <indent=3%>Tanque superpesado</indent>\n• <indent=3%>Onze canos</indent>",
   "Void Shield Generator": "Gerador de Escudo Anulador",
   "First Rank, Fire!": "Primeira Fileira, Fogo!",
   "Unlocks the <b>Full Ogryn Squad</b> Wargear for Ogryns.": "Desbloqueia o Equipamento Bélico <b>Esquadrão Ogryn Completo</b> para Ogryns.",
@@ -91,8 +91,8 @@
   "Fire the Oppressor cannon at target enemy, dealing heavy damage.": "Dispara o canhão Opressor contra o inimigo designado, causando grande dano.",
   "Outriders": "Perseguidores",
   "This unit is invisible to enemies until it attacks, captures, or moves within detection range of an enemy.\n\nTakes reduced ranged damage when detected.": "Esta unidade fica invisível para inimigos até atacar, capturar ou entrar no alcance de detecção de um inimigo.\n\nSofre menos dano à distância depois de detectada.",
-  "• <indent=3%>Sanctioned battle psyker</indent>\n• <indent=3%>Lengthens a squad's range</indent>\n• <indent=3%>Can reveal Fog of War</indent>": "• <indent=3%>Psicário de batalha sancionado</indent>\n• <indent=3%>Aumenta o alcance de um esquadrão</indent>\n• <indent=3%>Capaz de revelar a Neblina de Guerra</indent>",
-  "• <indent=3%>Sanctioned battle psyker</indent>\n• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Can reveal Fog of War</indent>": "• <indent=3%>Psicário de batalha sancionado</indent>\n• <indent=3%>Eficaz a qualquer distância</indent>\n• <indent=3%>Capaz de revelar a Neblina de Guerra</indent>",
+  "• <indent=3%>Sanctioned battle psyker</indent>\n• <indent=3%>Lengthens a squad's range</indent>\n• <indent=3%>Can reveal Fog of War</indent>": "• <indent=3%>Psicário sancionado</indent>\n• <indent=3%>Mais alcance a um esquadrão</indent>\n• <indent=3%>Revela a Neblina de Guerra</indent>",
+  "• <indent=3%>Sanctioned battle psyker</indent>\n• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Can reveal Fog of War</indent>": "• <indent=3%>Psicário sancionado</indent>\n• <indent=3%>Eficaz a toda faixa</indent>\n• <indent=3%>Revela a Neblina de Guerra</indent>",
   "Battle Tank": "Tanque de Batalha",
   "Tank Hunter": "Caça-tanques",
   "Anti-Aircraft Tank": "Tanque Antiaéreo",
@@ -435,7 +435,7 @@
   ],
   "bdg_adm_turretsmall_cognislascannon_s1_description": [
    "9dfb9caa",
-   "• <indent=3%>Muito eficaz contra veículos</indent>\n• <indent=3%>Baixa cadência de disparo</indent>\n• <indent=3%>Fortalece a Rede Vox</indent>"
+   "• <indent=3%>Ótimo contra veículos</indent>\n• <indent=3%>Baixa cadência de disparo</indent>\n• <indent=3%>Fortalece a Rede Vox</indent>"
   ],
   "bdg_adm_turretsmall_cognislascannon_s1_name": [
    "cab73f24",
@@ -443,7 +443,7 @@
   ],
   "bdg_adm_turretsmall_cognislascannon_strat_s1_description": [
    "9dfb9caa",
-   "• <indent=3%>Muito eficaz contra veículos</indent>\n• <indent=3%>Baixa cadência de disparo</indent>\n• <indent=3%>Fortalece a Rede Vox</indent>"
+   "• <indent=3%>Ótimo contra veículos</indent>\n• <indent=3%>Baixa cadência de disparo</indent>\n• <indent=3%>Fortalece a Rede Vox</indent>"
   ],
   "bdg_adm_turretsmall_cognislascannon_strat_s1_name": [
    "cab73f24",
@@ -451,7 +451,7 @@
   ],
   "bdg_adm_turretsmall_plasmaculverin_s1_description": [
    "61351254",
-   "• <indent=3%>Eficaz contra armadura pesada</indent>\n• <indent=3%>Precisão alta</indent>\n• <indent=3%>Fortalece a Rede Vox</indent>"
+   "• <indent=3%>Bom contra blindados</indent>\n• <indent=3%>Precisão alta</indent>\n• <indent=3%>Fortalece a Rede Vox</indent>"
   ],
   "bdg_adm_turretsmall_plasmaculverin_s1_name": [
    "cab73f24",
@@ -459,7 +459,7 @@
   ],
   "bdg_adm_turretsmall_plasmaculverin_strat_s1_description": [
    "61351254",
-   "• <indent=3%>Eficaz contra armadura pesada</indent>\n• <indent=3%>Precisão alta</indent>\n• <indent=3%>Fortalece a Rede Vox</indent>"
+   "• <indent=3%>Bom contra blindados</indent>\n• <indent=3%>Precisão alta</indent>\n• <indent=3%>Fortalece a Rede Vox</indent>"
   ],
   "bdg_adm_turretsmall_plasmaculverin_strat_s1_name": [
    "cab73f24",
@@ -717,6 +717,10 @@
    "42a2a318",
    "Tecnossacerdote Enginseer"
   ],
+  "unit_adm_dunecrawler_daedalus_description": [
+   "73ff8547",
+   "• <indent=3%>Eficaz à distância</indent>\n• <indent=3%>Bom contra tudo</indent>\n• <indent=3%>Sem corpo a corpo</indent>"
+  ],
   "unit_adm_dunecrawler_daedalus_name": [
    "8f38aee6",
    "Leman Russ"
@@ -724,6 +728,10 @@
   "unit_adm_dunecrawler_eradicbeamer_default_name": [
    "8f38aee6",
    "Leman Russ"
+  ],
+  "unit_adm_dunecrawler_neutronlaser_description": [
+   "5ef7a247",
+   "• <indent=3%>Eficaz à distância</indent>\n• <indent=3%>Eficaz contra veículos</indent>\n• <indent=3%>Sem corpo a corpo</indent>"
   ],
   "unit_adm_dunecrawler_neutronlaser_name": [
    "8f38aee6",
@@ -733,13 +741,29 @@
    "c573b27c",
    "Ogryns"
   ],
+  "unit_adm_electropriest_gauntlets_default_role": [
+   "19e0a977",
+   "Linha de Frente"
+  ],
   "unit_adm_ironstrider_cognisauto_default_name": [
    "1f73498e",
    "Batedor Sentinela"
   ],
+  "unit_adm_ironstrider_cognisauto_default_role": [
+   "b41da2c0",
+   "Anti-infantaria"
+  ],
   "unit_adm_ironstrider_cognislas_name": [
    "1f73498e",
    "Batedor Sentinela"
+  ],
+  "unit_adm_ironstrider_cognislas_role": [
+   "3f96fde6",
+   "Antiarmadura"
+  ],
+  "unit_adm_kastelan_hvyphosphor_description": [
+   "f81178b5",
+   "• <indent=3%>Ótimo contra veículos</indent>\n• <indent=3%>Durabilidade máxima</indent>\n• <indent=3%>Sem corpo a corpo</indent>"
   ],
   "unit_adm_kastelan_hvyphosphor_name": [
    "f313fa2d",
@@ -753,9 +777,17 @@
    "df5bc1a8",
    "Equipes de Armas Pesadas"
   ],
+  "unit_adm_katabreach_hvyarcrifle_default_role": [
+   "f7c288c1",
+   "Tropa Antiarmadura"
+  ],
   "unit_adm_katadestroy_gravcannon_default_name": [
    "89a37327",
    "Kasrkin"
+  ],
+  "unit_adm_katadestroy_gravcannon_default_role": [
+   "19e0a977",
+   "Linha de Frente"
   ],
   "unit_adm_knightcastellan_standard_default_name": [
    "17b1d4c0",
@@ -765,9 +797,13 @@
    "2795191b",
    "Cavaleiros Rústicos"
   ],
+  "unit_adm_sicarian_blades_default_role": [
+   "f7486c99",
+   "Tropa de Choque"
+  ],
   "unit_adm_skimarshaluniq_default_description": [
    "2d7d86db",
-   "• <indent=3%>Líder da linha de frente</indent>\n• <indent=3%>Empodera unidades aliadas</indent>\n• <indent=3%>Acompanhado por Cadianos</indent>"
+   "• <indent=3%>Líder da linha de frente</indent>\n• <indent=3%>Fortalece aliados</indent>\n• <indent=3%>Com escolta cadiana</indent>"
   ],
   "unit_adm_skimarshaluniq_default_name": [
    "bd2ea584",
@@ -776,6 +812,10 @@
   "unit_adm_skiranger_galvrifle_default_name": [
    "84243261",
    "Pelotão de Infantaria Cadiana"
+  ],
+  "unit_adm_skiranger_galvrifle_default_role": [
+   "19e0a977",
+   "Linha de Frente"
   ],
   "unit_adm_skivanguard_radium_default_name": [
    "445e9c1d",
@@ -788,6 +828,10 @@
   "unit_adm_skorpius_ferrumitecannon_name": [
    "105c22ac",
    "Tanque de Batalha Rogal Dorn"
+  ],
+  "unit_adm_skorpius_ferrumitecannon_role": [
+   "9bb28c0d",
+   "Veículo"
   ],
   "unit_adm_tchnoarchuniq_default_name": [
    "68ae09a0",
@@ -879,7 +923,7 @@
   ],
   "upg_adm_skimarshaluniq_weapon_tasergoad_description": [
    "9c4c7128",
-   "• <indent=3%>Eficaz a qualquer distância</indent>\n• <indent=3%>Eficaz contra infantaria</indent>\n• <indent=3%>Causa mais dano do que <b>Baloteador de Antebraço</b></indent>"
+   "• <indent=3%>Eficaz a toda faixa</indent>\n• <indent=3%>Bom contra infantaria</indent>\n• <indent=3%>Causa mais dano do que <b>Baloteador de Antebraço</b></indent>"
   ],
   "upg_adm_turretsmall_cognishvystubber_name": [
    "a9e98bca",

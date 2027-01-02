@@ -9,26 +9,26 @@
   "Command": "지휘력",
   "Orders reach further with every Vox Relay and building the regiment holds.": "연대가 복스 중계소와 건물을 지킬수록 명령은 더 멀리 닿는다.",
   "Cadian Castellan": "카디아 카스텔란",
-  "Regimental officer with a plasma pistol and chainsword. Joins a Cadian squad and spurs it on.": "플라스마 피스톨과 체인소드를 지닌 연대 장교. 카디아 분대에 합류하여 분대를 독려합니다.",
+  "• <indent=3%>Joins a Cadian squad</indent>\n• <indent=3%>Urges allied units on</indent>\n• <indent=3%>Plasma and chainsword</indent>": "• <indent=3%>카디아 분대에 합류</indent>\n• <indent=3%>동맹 유닛을 독려함</indent>\n• <indent=3%>플라스마와 체인소드</indent>",
   "Officer": "장교",
   "Commissar": "커미사르",
-  "Political officer. Joins a Cadian squad and keeps it in the fight.": "정치 장교. 카디아 분대에 합류하여 전투를 이어 가게 합니다.",
+  "• <indent=3%>Political officer</indent>\n• <indent=3%>Joins a Cadian squad</indent>\n• <indent=3%>Keeps it in the fight</indent>": "• <indent=3%>정치 장교</indent>\n• <indent=3%>카디아 분대에 합류</indent>\n• <indent=3%>전투를 이어 가게 함</indent>",
   "Chimera": "키메라",
-  "Tracked carrier with a multilaser. It carries one squad on foot, an officer with it included; nobody shoots from inside.": "멀티레이저를 장비한 궤도식 수송 차량. 합류한 장교를 포함해 보병 분대 하나를 태우며, 안에서는 사격할 수 없습니다.",
+  "• <indent=3%>Carries one squad</indent>\n• <indent=3%>Its officer rides along</indent>\n• <indent=3%>Nobody fires inside</indent>": "• <indent=3%>보병 분대 하나 수송</indent>\n• <indent=3%>합류한 장교도 탑승</indent>\n• <indent=3%>안에서 사격 불가</indent>",
   "Light vehicle": "경차량",
-  "Ten Cadians with lasguns. Cheap, steady line infantry; plasma guns deal with armour.": "라스건으로 무장한 카디아 병사 열 명. 값싸고 믿음직한 전열 보병이며, 플라스마 건으로 장갑에 대응합니다.",
-  "Twenty Cadians. Weak one by one, strong in a volley. Grenade launchers break up crowds.": "카디아 병사 스무 명. 한 명은 약하지만 일제사격은 강합니다. 유탄 발사기로 밀집한 적을 흩어 놓습니다.",
-  "Cavalry with hunting lances. Fast, hits hard in the charge, dies if it stays.": "헌팅 랜스로 무장한 기병. 빠르고 돌격이 강력하지만, 머무르면 죽습니다.",
-  "Huge abhumans who hold the line in close combat.": "근접전에서 전선을 지키는 거대한 아인종.",
-  "Raises the regiment's buildings and repairs vehicles.": "연대의 건물을 세우고 차량을 수리합니다.",
-  "Pair of Sentinels with plasma cannons.": "플라스마 캐논을 장비한 센티널 두 기.",
-  "Crew-served heavy bolters, or lascannons against tanks.": "여러 명이 운용하는 헤비 볼터, 또는 전차를 상대하는 라스캐논.",
-  "Elite storm troops with hot-shot weapons.": "핫샷 무기로 무장한 정예 강습병.",
-  "Light walker for scouting, with a multilaser or a missile launcher.": "멀티레이저 또는 미사일 발사기를 장비한 정찰용 경형 워커.",
-  "Main battle tank of the Guard. Can be refitted as a Vanquisher or a Hydra.": "가드의 주력 전차. 뱅퀴셔나 하이드라로 개장할 수 있습니다.",
-  "Heavy battle tank with the Oppressor cannon and a gatling cannon.": "오프레서 캐논과 개틀링 캐논을 장비한 중전차.",
-  "Self-propelled Earthshaker cannon. Long reach, helpless up close.": "어스셰이커 캐논 자주포. 사정거리가 길지만 근거리에서는 무력합니다.",
-  "Super-heavy tank with eleven barrels.": "포신이 열한 개인 초중전차.",
+  "• <indent=3%>Cheap and steady</indent>\n• <indent=3%>Ten men with lasguns</indent>\n• <indent=3%>Plasma versus armour</indent>": "• <indent=3%>값싸고 든든한 보병</indent>\n• <indent=3%>라스건 병사 열 명</indent>\n• <indent=3%>플라스마로 장갑 대응</indent>",
+  "• <indent=3%>Twenty men</indent>\n• <indent=3%>Strong in a volley</indent>\n• <indent=3%>Grenades for crowds</indent>": "• <indent=3%>병사 스무 명</indent>\n• <indent=3%>일제사격이 강함</indent>\n• <indent=3%>유탄으로 무리 분산</indent>",
+  "• <indent=3%>High mobility</indent>\n• <indent=3%>Deadly in the charge</indent>\n• <indent=3%>Dies if it stays</indent>": "• <indent=3%>높은 기동성</indent>\n• <indent=3%>돌격이 치명적임</indent>\n• <indent=3%>머무르면 죽음</indent>",
+  "• <indent=3%>Huge abhumans</indent>\n• <indent=3%>Effective in melee</indent>\n• <indent=3%>Hold the line</indent>": "• <indent=3%>거대한 아인종</indent>\n• <indent=3%>근접전에 효과적임</indent>\n• <indent=3%>전선을 지킴</indent>",
+  "• <indent=3%>Raises buildings</indent>\n• <indent=3%>Can perform repairs</indent>": "• <indent=3%>건물을 세움</indent>\n• <indent=3%>수리 능력 사용 가능</indent>",
+  "• <indent=3%>Pair of Sentinels</indent>\n• <indent=3%>Plasma cannons</indent>": "• <indent=3%>센티널 두 기</indent>\n• <indent=3%>플라스마 캐논</indent>",
+  "• <indent=3%>Heavy weapon crews</indent>\n• <indent=3%>Heavy bolters</indent>\n• <indent=3%>Or lascannons</indent>": "• <indent=3%>중화기 운용조</indent>\n• <indent=3%>헤비 볼터</indent>\n• <indent=3%>라스캐논으로 대전차</indent>",
+  "• <indent=3%>Elite storm troops</indent>\n• <indent=3%>Hot-shot weapons</indent>": "• <indent=3%>정예 강습병</indent>\n• <indent=3%>핫샷 무기</indent>",
+  "• <indent=3%>Light scout walker</indent>\n• <indent=3%>Multilaser or missiles</indent>": "• <indent=3%>정찰용 경형 워커</indent>\n• <indent=3%>멀티레이저나 미사일</indent>",
+  "• <indent=3%>Main battle tank</indent>\n• <indent=3%>Refits as a Vanquisher</indent>\n• <indent=3%>Refits as a Hydra</indent>": "• <indent=3%>주력 전차</indent>\n• <indent=3%>뱅퀴셔로 개장 가능</indent>\n• <indent=3%>하이드라로 개장 가능</indent>",
+  "• <indent=3%>Heavy battle tank</indent>\n• <indent=3%>Oppressor cannon</indent>\n• <indent=3%>Gatling cannon</indent>": "• <indent=3%>중전차</indent>\n• <indent=3%>오프레서 캐논</indent>\n• <indent=3%>개틀링 캐논</indent>",
+  "• <indent=3%>Earthshaker cannon</indent>\n• <indent=3%>Long reach</indent>\n• <indent=3%>Helpless up close</indent>": "• <indent=3%>어스셰이커 캐논</indent>\n• <indent=3%>긴 사정거리</indent>\n• <indent=3%>근거리에서 무력함</indent>",
+  "• <indent=3%>Super-heavy tank</indent>\n• <indent=3%>Eleven barrels</indent>": "• <indent=3%>초중전차</indent>\n• <indent=3%>포신 열한 개</indent>",
   "Void Shield Generator": "보이드 실드 생성기",
   "First Rank, Fire!": "첫 열, 사격!",
   "Unlocks the <b>Full Ogryn Squad</b> Wargear for Ogryns.": "오그린의 <b>완편 오그린 분대</b> 워기어를 잠금 해제합니다.",
@@ -92,7 +92,7 @@
   "Outriders": "선발 기병",
   "This unit is invisible to enemies until it attacks, captures, or moves within detection range of an enemy.\n\nTakes reduced ranged damage when detected.": "이 유닛은 공격하거나, 점령하거나, 적의 탐지 범위 안으로 이동하기 전까지 적에게 보이지 않습니다.\n\n발각되었을 때 받는 원거리 피해량이 감소합니다.",
   "• <indent=3%>Sanctioned battle psyker</indent>\n• <indent=3%>Lengthens a squad's range</indent>\n• <indent=3%>Can reveal Fog of War</indent>": "• <indent=3%>공인된 전투 사이커</indent>\n• <indent=3%>분대의 사정거리를 늘림</indent>\n• <indent=3%>전장의 안개를 밝힐 수 있음</indent>",
-  "• <indent=3%>Sanctioned battle psyker</indent>\n• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Can reveal Fog of War</indent>": "• <indent=3%>공인된 전투 사이커</indent>\n• <indent=3%>모든 거리에서 효과적임</indent>\n• <indent=3%>전장의 안개를 밝힐 수 있음</indent>",
+  "• <indent=3%>Sanctioned battle psyker</indent>\n• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Can reveal Fog of War</indent>": "• <indent=3%>공인된 전투 사이커</indent>\n• <indent=3%>모든 거리에 효과적</indent>\n• <indent=3%>전장의 안개를 밝힐 수 있음</indent>",
   "Battle Tank": "주력 전차",
   "Tank Hunter": "대전차 전차",
   "Anti-Aircraft Tank": "대공 전차",
@@ -435,7 +435,7 @@
   ],
   "bdg_adm_turretsmall_cognislascannon_s1_description": [
    "9dfb9caa",
-   "• <indent=3%>차량을 상대로 매우 좋음</indent>\n• <indent=3%>발사 속도 느림</indent>\n• <indent=3%>복스 네트워크를 강화함</indent>"
+   "• <indent=3%>차량에 매우 강함</indent>\n• <indent=3%>발사 속도 느림</indent>\n• <indent=3%>복스 네트워크를 강화함</indent>"
   ],
   "bdg_adm_turretsmall_cognislascannon_s1_name": [
    "cab73f24",
@@ -443,7 +443,7 @@
   ],
   "bdg_adm_turretsmall_cognislascannon_strat_s1_description": [
    "9dfb9caa",
-   "• <indent=3%>차량을 상대로 매우 좋음</indent>\n• <indent=3%>발사 속도 느림</indent>\n• <indent=3%>복스 네트워크를 강화함</indent>"
+   "• <indent=3%>차량에 매우 강함</indent>\n• <indent=3%>발사 속도 느림</indent>\n• <indent=3%>복스 네트워크를 강화함</indent>"
   ],
   "bdg_adm_turretsmall_cognislascannon_strat_s1_name": [
    "cab73f24",
@@ -717,6 +717,10 @@
    "42a2a318",
    "테크프리스트 엔진시어"
   ],
+  "unit_adm_dunecrawler_daedalus_description": [
+   "73ff8547",
+   "• <indent=3%>원거리에서 효과적임</indent>\n• <indent=3%>모든 대상에 강함</indent>\n• <indent=3%>근접 전투 불가능</indent>"
+  ],
   "unit_adm_dunecrawler_daedalus_name": [
    "8f38aee6",
    "리만 러스"
@@ -740,6 +744,10 @@
   "unit_adm_ironstrider_cognislas_name": [
    "1f73498e",
    "스카웃 센티널"
+  ],
+  "unit_adm_kastelan_hvyphosphor_description": [
+   "f81178b5",
+   "• <indent=3%>차량에 매우 강함</indent>\n• <indent=3%>내구도 매우 높음</indent>\n• <indent=3%>근접 전투 불가능</indent>"
   ],
   "unit_adm_kastelan_hvyphosphor_name": [
    "f313fa2d",
@@ -767,7 +775,7 @@
   ],
   "unit_adm_skimarshaluniq_default_description": [
    "2d7d86db",
-   "• <indent=3%>전방 지휘관</indent>\n• <indent=3%>동맹 유닛을 강화함</indent>\n• <indent=3%>카디아 병사의 호위를 받음</indent>"
+   "• <indent=3%>전방 지휘관</indent>\n• <indent=3%>동맹 유닛을 강화함</indent>\n• <indent=3%>카디아 병사가 호위</indent>"
   ],
   "unit_adm_skimarshaluniq_default_name": [
    "bd2ea584",
@@ -879,7 +887,7 @@
   ],
   "upg_adm_skimarshaluniq_weapon_tasergoad_description": [
    "9c4c7128",
-   "• <indent=3%>모든 거리에서 효과적임</indent>\n• <indent=3%>보병을 상대로 좋음</indent>\n• <indent=3%><b>손목 볼터</b>에 비해 피해량이 높음</indent>"
+   "• <indent=3%>모든 거리에 효과적</indent>\n• <indent=3%>보병을 상대로 좋음</indent>\n• <indent=3%><b>손목 볼터</b>에 비해 피해량이 높음</indent>"
   ],
   "upg_adm_turretsmall_cognishvystubber_name": [
    "a9e98bca",

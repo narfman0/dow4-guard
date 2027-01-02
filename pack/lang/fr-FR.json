@@ -9,26 +9,26 @@
   "Command": "Commandement",
   "Orders reach further with every Vox Relay and building the regiment holds.": "Les ordres portent plus loin avec chaque Relais vox et chaque structure tenus par le régiment.",
   "Cadian Castellan": "Castellan Cadien",
-  "Regimental officer with a plasma pistol and chainsword. Joins a Cadian squad and spurs it on.": "Officier du régiment armé d'un pistolet à plasma et d'une épée tronçonneuse. Rejoint une escouade cadienne et la galvanise.",
+  "• <indent=3%>Joins a Cadian squad</indent>\n• <indent=3%>Urges allied units on</indent>\n• <indent=3%>Plasma and chainsword</indent>": "• <indent=3%>Rejoint des Cadiens</indent>\n• <indent=3%>Stimule les alliés</indent>\n• <indent=3%>Plasma, tronçonneuse</indent>",
   "Officer": "Officier",
   "Commissar": "Commissaire",
-  "Political officer. Joins a Cadian squad and keeps it in the fight.": "Officier politique. Rejoint une escouade cadienne et la maintient au combat.",
+  "• <indent=3%>Political officer</indent>\n• <indent=3%>Joins a Cadian squad</indent>\n• <indent=3%>Keeps it in the fight</indent>": "• <indent=3%>Officier politique</indent>\n• <indent=3%>Rejoint des Cadiens</indent>\n• <indent=3%>Les garde au combat</indent>",
   "Chimera": "Chimère",
-  "Tracked carrier with a multilaser. It carries one squad on foot, an officer with it included; nobody shoots from inside.": "Transport chenillé armé d'un multilaser. Embarque une escouade à pied, officier compris ; personne ne tire depuis l'intérieur.",
+  "• <indent=3%>Carries one squad</indent>\n• <indent=3%>Its officer rides along</indent>\n• <indent=3%>Nobody fires inside</indent>": "• <indent=3%>Porte une escouade</indent>\n• <indent=3%>Officier compris</indent>\n• <indent=3%>Nul ne tire de dedans</indent>",
   "Light vehicle": "Véhicule léger",
-  "Ten Cadians with lasguns. Cheap, steady line infantry; plasma guns deal with armour.": "Dix Cadiens armés de fusils laser. Une infanterie de ligne fiable et peu coûteuse ; les fusils à plasma s'occupent des blindages.",
-  "Twenty Cadians. Weak one by one, strong in a volley. Grenade launchers break up crowds.": "Vingt Cadiens. Faibles seuls, redoutables en salve. Les lance-grenades dispersent les masses.",
-  "Cavalry with hunting lances. Fast, hits hard in the charge, dies if it stays.": "Cavalerie armée de lances de chasse. Rapide, frappe fort en chargeant, meurt si elle s'attarde.",
-  "Huge abhumans who hold the line in close combat.": "Énormes abhumains qui tiennent la ligne au corps-à-corps.",
-  "Raises the regiment's buildings and repairs vehicles.": "Érige les structures du régiment et répare les véhicules.",
-  "Pair of Sentinels with plasma cannons.": "Paire de Sentinels armés de canons à plasma.",
-  "Crew-served heavy bolters, or lascannons against tanks.": "Bolters lourds servis par une équipe, ou canons laser contre les chars.",
-  "Elite storm troops with hot-shot weapons.": "Troupes de choc d'élite dotées d'armes radiantes.",
-  "Light walker for scouting, with a multilaser or a missile launcher.": "Marcheur léger de reconnaissance, armé d'un multilaser ou d'un lance-missiles.",
-  "Main battle tank of the Guard. Can be refitted as a Vanquisher or a Hydra.": "Char de combat principal de la Garde. Peut être converti en Vanquisher ou en Hydre.",
-  "Heavy battle tank with the Oppressor cannon and a gatling cannon.": "Char de combat lourd armé du canon Oppressor et d'un canon gatling.",
-  "Self-propelled Earthshaker cannon. Long reach, helpless up close.": "Canon Earthshaker automoteur. Longue portée, sans défense de près.",
-  "Super-heavy tank with eleven barrels.": "Char très lourd doté de onze canons.",
+  "• <indent=3%>Cheap and steady</indent>\n• <indent=3%>Ten men with lasguns</indent>\n• <indent=3%>Plasma versus armour</indent>": "• <indent=3%>Fiable et bon marché</indent>\n• <indent=3%>Dix fusils laser</indent>\n• <indent=3%>Plasma : blindages</indent>",
+  "• <indent=3%>Twenty men</indent>\n• <indent=3%>Strong in a volley</indent>\n• <indent=3%>Grenades for crowds</indent>": "• <indent=3%>Vingt soldats</indent>\n• <indent=3%>Redoutables en salve</indent>\n• <indent=3%>Grenades : masses</indent>",
+  "• <indent=3%>High mobility</indent>\n• <indent=3%>Deadly in the charge</indent>\n• <indent=3%>Dies if it stays</indent>": "• <indent=3%>Grande mobilité</indent>\n• <indent=3%>Mortelle en charge</indent>\n• <indent=3%>Meurt si elle s'attarde</indent>",
+  "• <indent=3%>Huge abhumans</indent>\n• <indent=3%>Effective in melee</indent>\n• <indent=3%>Hold the line</indent>": "• <indent=3%>Énormes abhumains</indent>\n• <indent=3%>Bon au corps-à-corps</indent>\n• <indent=3%>Tiennent la ligne</indent>",
+  "• <indent=3%>Raises buildings</indent>\n• <indent=3%>Can perform repairs</indent>": "• <indent=3%>Érige des structures</indent>\n• <indent=3%>Peut réparer</indent>",
+  "• <indent=3%>Pair of Sentinels</indent>\n• <indent=3%>Plasma cannons</indent>": "• <indent=3%>Paire de Sentinels</indent>\n• <indent=3%>Canons à plasma</indent>",
+  "• <indent=3%>Heavy weapon crews</indent>\n• <indent=3%>Heavy bolters</indent>\n• <indent=3%>Or lascannons</indent>": "• <indent=3%>Armes lourdes</indent>\n• <indent=3%>Bolters lourds</indent>\n• <indent=3%>Canons laser : chars</indent>",
+  "• <indent=3%>Elite storm troops</indent>\n• <indent=3%>Hot-shot weapons</indent>": "• <indent=3%>Troupes de choc</indent>\n• <indent=3%>Armes radiantes</indent>",
+  "• <indent=3%>Light scout walker</indent>\n• <indent=3%>Multilaser or missiles</indent>": "• <indent=3%>Marcheur éclaireur</indent>\n• <indent=3%>Multilaser ou missiles</indent>",
+  "• <indent=3%>Main battle tank</indent>\n• <indent=3%>Refits as a Vanquisher</indent>\n• <indent=3%>Refits as a Hydra</indent>": "• <indent=3%>Char de combat</indent>\n• <indent=3%>Devient Vanquisher</indent>\n• <indent=3%>Devient Hydre</indent>",
+  "• <indent=3%>Heavy battle tank</indent>\n• <indent=3%>Oppressor cannon</indent>\n• <indent=3%>Gatling cannon</indent>": "• <indent=3%>Char de combat lourd</indent>\n• <indent=3%>Canon Oppressor</indent>\n• <indent=3%>Canon gatling</indent>",
+  "• <indent=3%>Earthshaker cannon</indent>\n• <indent=3%>Long reach</indent>\n• <indent=3%>Helpless up close</indent>": "• <indent=3%>Canon Earthshaker</indent>\n• <indent=3%>Longue portée</indent>\n• <indent=3%>Sans défense de près</indent>",
+  "• <indent=3%>Super-heavy tank</indent>\n• <indent=3%>Eleven barrels</indent>": "• <indent=3%>Char très lourd</indent>\n• <indent=3%>Onze canons</indent>",
   "Void Shield Generator": "Générateur de Bouclier Void",
   "First Rank, Fire!": "Premier rang, feu !",
   "Unlocks the <b>Full Ogryn Squad</b> Wargear for Ogryns.": "Déverrouille l'équipement de guerre <b>Escouade d'Ogryns complète</b> pour les Ogryns.",
@@ -91,8 +91,8 @@
   "Fire the Oppressor cannon at target enemy, dealing heavy damage.": "Tire au canon Oppressor sur l'ennemi ciblé et inflige de lourds dégâts.",
   "Outriders": "Éclaireurs montés",
   "This unit is invisible to enemies until it attacks, captures, or moves within detection range of an enemy.\n\nTakes reduced ranged damage when detected.": "Cette unité est invisible pour les ennemis jusqu'à ce qu'elle attaque, capture ou entre dans la portée de détection d'un ennemi.\n\nRéduit les dégâts à distance subis quand elle est détectée.",
-  "• <indent=3%>Sanctioned battle psyker</indent>\n• <indent=3%>Lengthens a squad's range</indent>\n• <indent=3%>Can reveal Fog of War</indent>": "• <indent=3%>Psyker de bataille sanctionné</indent>\n• <indent=3%>Augmente la portée d'une escouade</indent>\n• <indent=3%>Peut dissiper le brouillard de guerre</indent>",
-  "• <indent=3%>Sanctioned battle psyker</indent>\n• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Can reveal Fog of War</indent>": "• <indent=3%>Psyker de bataille sanctionné</indent>\n• <indent=3%>Efficace à toutes portées</indent>\n• <indent=3%>Peut dissiper le brouillard de guerre</indent>",
+  "• <indent=3%>Sanctioned battle psyker</indent>\n• <indent=3%>Lengthens a squad's range</indent>\n• <indent=3%>Can reveal Fog of War</indent>": "• <indent=3%>Psyker de bataille sanctionné</indent>\n• <indent=3%>Étend la portée d'un groupe</indent>\n• <indent=3%>Dissipe le brouillard</indent>",
+  "• <indent=3%>Sanctioned battle psyker</indent>\n• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Can reveal Fog of War</indent>": "• <indent=3%>Psyker de bataille sanctionné</indent>\n• <indent=3%>Bon à toute portée</indent>\n• <indent=3%>Dissipe le brouillard</indent>",
   "Battle Tank": "Char de combat",
   "Tank Hunter": "Chasseur de chars",
   "Anti-Aircraft Tank": "Char antiaérien",
@@ -403,7 +403,7 @@
   ],
   "bdg_adm_turretsmall_cognisflamer_s1_description": [
    "38142433",
-   "• <indent=3%>Excelle contre les armures légères</indent>\n• <indent=3%>Inflige des dégâts de zone</indent>\n• <indent=3%>Renforce le Réseau vox</indent>"
+   "• <indent=3%>Excelle contre les armures légères</indent>\n• <indent=3%>Dégâts de zone</indent>\n• <indent=3%>Renforce le Réseau vox</indent>"
   ],
   "bdg_adm_turretsmall_cognisflamer_s1_name": [
    "cab73f24",
@@ -411,7 +411,7 @@
   ],
   "bdg_adm_turretsmall_cognisflamer_strat_s1_description": [
    "38142433",
-   "• <indent=3%>Excelle contre les armures légères</indent>\n• <indent=3%>Inflige des dégâts de zone</indent>\n• <indent=3%>Renforce le Réseau vox</indent>"
+   "• <indent=3%>Excelle contre les armures légères</indent>\n• <indent=3%>Dégâts de zone</indent>\n• <indent=3%>Renforce le Réseau vox</indent>"
   ],
   "bdg_adm_turretsmall_cognisflamer_strat_s1_name": [
    "cab73f24",
@@ -435,7 +435,7 @@
   ],
   "bdg_adm_turretsmall_cognislascannon_s1_description": [
    "9dfb9caa",
-   "• <indent=3%>Excelle contre les véhicules</indent>\n• <indent=3%>Cadence de tir faible</indent>\n• <indent=3%>Renforce le Réseau vox</indent>"
+   "• <indent=3%>Excelle : véhicules</indent>\n• <indent=3%>Cadence de tir faible</indent>\n• <indent=3%>Renforce le Réseau vox</indent>"
   ],
   "bdg_adm_turretsmall_cognislascannon_s1_name": [
    "cab73f24",
@@ -443,7 +443,7 @@
   ],
   "bdg_adm_turretsmall_cognislascannon_strat_s1_description": [
    "9dfb9caa",
-   "• <indent=3%>Excelle contre les véhicules</indent>\n• <indent=3%>Cadence de tir faible</indent>\n• <indent=3%>Renforce le Réseau vox</indent>"
+   "• <indent=3%>Excelle : véhicules</indent>\n• <indent=3%>Cadence de tir faible</indent>\n• <indent=3%>Renforce le Réseau vox</indent>"
   ],
   "bdg_adm_turretsmall_cognislascannon_strat_s1_name": [
    "cab73f24",
@@ -451,7 +451,7 @@
   ],
   "bdg_adm_turretsmall_plasmaculverin_s1_description": [
    "61351254",
-   "• <indent=3%>Efficace contre les armures lourdes</indent>\n• <indent=3%>Précision élevée</indent>\n• <indent=3%>Renforce le Réseau vox</indent>"
+   "• <indent=3%>Bon contre le blindage</indent>\n• <indent=3%>Précision élevée</indent>\n• <indent=3%>Renforce le Réseau vox</indent>"
   ],
   "bdg_adm_turretsmall_plasmaculverin_s1_name": [
    "cab73f24",
@@ -459,7 +459,7 @@
   ],
   "bdg_adm_turretsmall_plasmaculverin_strat_s1_description": [
    "61351254",
-   "• <indent=3%>Efficace contre les armures lourdes</indent>\n• <indent=3%>Précision élevée</indent>\n• <indent=3%>Renforce le Réseau vox</indent>"
+   "• <indent=3%>Bon contre le blindage</indent>\n• <indent=3%>Précision élevée</indent>\n• <indent=3%>Renforce le Réseau vox</indent>"
   ],
   "bdg_adm_turretsmall_plasmaculverin_strat_s1_name": [
    "cab73f24",
@@ -711,11 +711,15 @@
   ],
   "unit_adm_datasmith_standard_default_description": [
    "78c73efa",
-   "• <indent=3%>Construit des structures</indent>\n• <indent=3%>Peut effectuer des réparations</indent>\n• <indent=3%>Peut s'attacher aux Sentinels Blindés</indent>"
+   "• <indent=3%>Bâtit des structures</indent>\n• <indent=3%>Peut réparer</indent>\n• <indent=3%>Peut s'attacher aux Sentinels Blindés</indent>"
   ],
   "unit_adm_datasmith_standard_default_name": [
    "42a2a318",
    "Technoprêtre Enginseer"
+  ],
+  "unit_adm_dunecrawler_daedalus_description": [
+   "73ff8547",
+   "• <indent=3%>Efficace à distance</indent>\n• <indent=3%>Efficace contre tout</indent>\n• <indent=3%>Pas de corps-à-corps</indent>"
   ],
   "unit_adm_dunecrawler_daedalus_name": [
    "8f38aee6",
@@ -724,6 +728,10 @@
   "unit_adm_dunecrawler_eradicbeamer_default_name": [
    "8f38aee6",
    "Leman Russ"
+  ],
+  "unit_adm_dunecrawler_neutronlaser_description": [
+   "5ef7a247",
+   "• <indent=3%>Efficace à distance</indent>\n• <indent=3%>Bon contre véhicules</indent>\n• <indent=3%>Pas de corps-à-corps</indent>"
   ],
   "unit_adm_dunecrawler_neutronlaser_name": [
    "8f38aee6",
@@ -737,9 +745,25 @@
    "1f73498e",
    "Sentinel Scout"
   ],
+  "unit_adm_ironstrider_cognisauto_default_role": [
+   "b41da2c0",
+   "Anti-infanterie"
+  ],
+  "unit_adm_ironstrider_cognislas_description": [
+   "587a102e",
+   "• <indent=3%>Efficace à longue portée</indent>\n• <indent=3%>Grande mobilité</indent>\n• <indent=3%>Bon contre véhicules</indent>"
+  ],
   "unit_adm_ironstrider_cognislas_name": [
    "1f73498e",
    "Sentinel Scout"
+  ],
+  "unit_adm_ironstrider_cognislas_role": [
+   "3f96fde6",
+   "Marcheur anti-char"
+  ],
+  "unit_adm_kastelan_hvyphosphor_description": [
+   "f81178b5",
+   "• <indent=3%>Excelle : véhicules</indent>\n• <indent=3%>Durabilité très élevée</indent>\n• <indent=3%>Pas de corps-à-corps</indent>"
   ],
   "unit_adm_kastelan_hvyphosphor_name": [
    "f313fa2d",
@@ -753,6 +777,10 @@
    "df5bc1a8",
    "Équipes d'Armes Lourdes"
   ],
+  "unit_adm_katabreach_hvyarcrifle_default_role": [
+   "f7c288c1",
+   "Infanterie anti-char"
+  ],
   "unit_adm_katadestroy_gravcannon_default_name": [
    "89a37327",
    "Kasrkin"
@@ -765,9 +793,13 @@
    "2795191b",
    "Rough Riders"
   ],
+  "unit_adm_sicarian_blades_default_role": [
+   "f7486c99",
+   "Infanterie de mêlée"
+  ],
   "unit_adm_skimarshaluniq_default_description": [
    "2d7d86db",
-   "• <indent=3%>Chef de front</indent>\n• <indent=3%>Renforce les unités alliées</indent>\n• <indent=3%>Accompagné de Cadiens</indent>"
+   "• <indent=3%>Chef de front</indent>\n• <indent=3%>Renforce les alliés</indent>\n• <indent=3%>Accompagné de Cadiens</indent>"
   ],
   "unit_adm_skimarshaluniq_default_name": [
    "bd2ea584",
@@ -788,6 +820,10 @@
   "unit_adm_skorpius_ferrumitecannon_name": [
    "105c22ac",
    "Char de Combat Rogal Dorn"
+  ],
+  "unit_adm_skorpius_ferrumitecannon_role": [
+   "9bb28c0d",
+   "Balise de véhicules"
   ],
   "unit_adm_tchnoarchuniq_default_name": [
    "68ae09a0",
@@ -879,7 +915,7 @@
   ],
   "upg_adm_skimarshaluniq_weapon_tasergoad_description": [
    "9c4c7128",
-   "• <indent=3%>Efficace à toutes portées</indent>\n• <indent=3%>Efficace contre l'infanterie</indent>\n• <indent=3%>Dégâts accrus par rapport à <b>Bolter de poignet</b></indent>"
+   "• <indent=3%>Bon à toute portée</indent>\n• <indent=3%>Bon contre l'infanterie</indent>\n• <indent=3%>Dégâts accrus par rapport à <b>Bolter de poignet</b></indent>"
   ],
   "upg_adm_turretsmall_cognishvystubber_name": [
    "a9e98bca",

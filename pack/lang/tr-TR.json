@@ -9,26 +9,26 @@
   "Command": "Komuta",
   "Orders reach further with every Vox Relay and building the regiment holds.": "Alayın elindeki her Vox Rölesi ve binayla emirler daha uzağa ulaşır.",
   "Cadian Castellan": "Cadialı Kale Kumandanı",
-  "Regimental officer with a plasma pistol and chainsword. Joins a Cadian squad and spurs it on.": "Plazma tabancası ve testere kılıç taşıyan alay subayı. Bir Cadialı mangasına katılır ve onu ileri sürer.",
+  "• <indent=3%>Joins a Cadian squad</indent>\n• <indent=3%>Urges allied units on</indent>\n• <indent=3%>Plasma and chainsword</indent>": "• <indent=3%>Cadialılara katılır</indent>\n• <indent=3%>Müttefikleri coşturur</indent>\n• <indent=3%>Plazma, testere kılıç</indent>",
   "Officer": "Subay",
   "Commissar": "Komiser",
-  "Political officer. Joins a Cadian squad and keeps it in the fight.": "Siyasi subay. Bir Cadialı mangasına katılır ve onu savaşta tutar.",
+  "• <indent=3%>Political officer</indent>\n• <indent=3%>Joins a Cadian squad</indent>\n• <indent=3%>Keeps it in the fight</indent>": "• <indent=3%>Siyasi subay</indent>\n• <indent=3%>Cadialılara katılır</indent>\n• <indent=3%>Onları savaşta tutar</indent>",
   "Chimera": "Kimera",
-  "Tracked carrier with a multilaser. It carries one squad on foot, an officer with it included; nobody shoots from inside.": "Çoklu Lazerli paletli nakliye aracı. Yaya bir manga taşır, ona bağlı subay da buna dâhildir; içeriden kimse ateş edemez.",
+  "• <indent=3%>Carries one squad</indent>\n• <indent=3%>Its officer rides along</indent>\n• <indent=3%>Nobody fires inside</indent>": "• <indent=3%>Yaya bir manga taşır</indent>\n• <indent=3%>Subayı da biner</indent>\n• <indent=3%>İçeriden ateş edilmez</indent>",
   "Light vehicle": "Hafif Araç",
-  "Ten Cadians with lasguns. Cheap, steady line infantry; plasma guns deal with armour.": "Laztüfekli on Cadialı. Ucuz ve sağlam hat piyadesidir; zırhın icabına plazma silahları bakar.",
-  "Twenty Cadians. Weak one by one, strong in a volley. Grenade launchers break up crowds.": "Yirmi Cadialı. Tek tek zayıf, salvo hâlinde güçlüdürler. Bomba atarlar kalabalıkları dağıtır.",
-  "Cavalry with hunting lances. Fast, hits hard in the charge, dies if it stays.": "Av mızraklı süvariler. Hızlıdır, hücumda sert vurur, yerinde kalırsa ölür.",
-  "Huge abhumans who hold the line in close combat.": "Yakın dövüşte hattı tutan devasa insanımsılar.",
-  "Raises the regiment's buildings and repairs vehicles.": "Alayın binalarını inşa eder ve araçları onarır.",
-  "Pair of Sentinels with plasma cannons.": "Plazma toplu bir çift Nöbetçi.",
-  "Crew-served heavy bolters, or lascannons against tanks.": "Mürettebatlı ağır bulonatarlar veya tanklara karşı laztoplar.",
-  "Elite storm troops with hot-shot weapons.": "Yüksek Atımlı silahlar taşıyan seçkin fırtına birlikleri.",
-  "Light walker for scouting, with a multilaser or a missile launcher.": "Çoklu Lazer veya füzeatar taşıyan hafif keşif yürüyücüsü.",
-  "Main battle tank of the Guard. Can be refitted as a Vanquisher or a Hydra.": "Muhafızların ana savaş tankı. Muzaffer veya Hidra olarak donatılabilir.",
-  "Heavy battle tank with the Oppressor cannon and a gatling cannon.": "Baskılayıcı Top ve gatling topu taşıyan ağır savaş tankı.",
-  "Self-propelled Earthshaker cannon. Long reach, helpless up close.": "Kundağı motorlu Yersarsan Topu. Menzili uzundur, yakında çaresizdir.",
-  "Super-heavy tank with eleven barrels.": "On bir namlulu süper ağır tank.",
+  "• <indent=3%>Cheap and steady</indent>\n• <indent=3%>Ten men with lasguns</indent>\n• <indent=3%>Plasma versus armour</indent>": "• <indent=3%>Ucuz, sağlam piyade</indent>\n• <indent=3%>On laztüfekli asker</indent>\n• <indent=3%>Zırha karşı plazma</indent>",
+  "• <indent=3%>Twenty men</indent>\n• <indent=3%>Strong in a volley</indent>\n• <indent=3%>Grenades for crowds</indent>": "• <indent=3%>Yirmi asker</indent>\n• <indent=3%>Salvoda güçlü</indent>\n• <indent=3%>Kalabalığa bomba</indent>",
+  "• <indent=3%>High mobility</indent>\n• <indent=3%>Deadly in the charge</indent>\n• <indent=3%>Dies if it stays</indent>": "• <indent=3%>Yüksek hareketlilik</indent>\n• <indent=3%>Hücumda ölümcül</indent>\n• <indent=3%>Yerinde kalırsa ölür</indent>",
+  "• <indent=3%>Huge abhumans</indent>\n• <indent=3%>Effective in melee</indent>\n• <indent=3%>Hold the line</indent>": "• <indent=3%>Devasa insanımsılar</indent>\n• <indent=3%>Yakın dövüşte etkili</indent>\n• <indent=3%>Hattı tutarlar</indent>",
+  "• <indent=3%>Raises buildings</indent>\n• <indent=3%>Can perform repairs</indent>": "• <indent=3%>Bina inşa eder</indent>\n• <indent=3%>Onarım yapabilir</indent>",
+  "• <indent=3%>Pair of Sentinels</indent>\n• <indent=3%>Plasma cannons</indent>": "• <indent=3%>Bir çift Nöbetçi</indent>\n• <indent=3%>Plazma topları</indent>",
+  "• <indent=3%>Heavy weapon crews</indent>\n• <indent=3%>Heavy bolters</indent>\n• <indent=3%>Or lascannons</indent>": "• <indent=3%>Ağır silah ekipleri</indent>\n• <indent=3%>Ağır bulonatarlar</indent>\n• <indent=3%>Tanklara laztoplar</indent>",
+  "• <indent=3%>Elite storm troops</indent>\n• <indent=3%>Hot-shot weapons</indent>": "• <indent=3%>Seçkin birlikler</indent>\n• <indent=3%>Yüksek Atımlı silahlar</indent>",
+  "• <indent=3%>Light scout walker</indent>\n• <indent=3%>Multilaser or missiles</indent>": "• <indent=3%>Hafif keşif aracı</indent>\n• <indent=3%>Çoklu Lazer ya da füze</indent>",
+  "• <indent=3%>Main battle tank</indent>\n• <indent=3%>Refits as a Vanquisher</indent>\n• <indent=3%>Refits as a Hydra</indent>": "• <indent=3%>Ana savaş tankı</indent>\n• <indent=3%>Muzaffer'e dönüşür</indent>\n• <indent=3%>Hidra'ya dönüşür</indent>",
+  "• <indent=3%>Heavy battle tank</indent>\n• <indent=3%>Oppressor cannon</indent>\n• <indent=3%>Gatling cannon</indent>": "• <indent=3%>Ağır savaş tankı</indent>\n• <indent=3%>Baskılayıcı Top</indent>\n• <indent=3%>Gatling topu</indent>",
+  "• <indent=3%>Earthshaker cannon</indent>\n• <indent=3%>Long reach</indent>\n• <indent=3%>Helpless up close</indent>": "• <indent=3%>Yersarsan Topu</indent>\n• <indent=3%>Uzun menzil</indent>\n• <indent=3%>Yakında çaresiz</indent>",
+  "• <indent=3%>Super-heavy tank</indent>\n• <indent=3%>Eleven barrels</indent>": "• <indent=3%>Süper ağır tank</indent>\n• <indent=3%>On bir namlu</indent>",
   "Void Shield Generator": "Uçsuz Kalkanı Jeneratörü",
   "First Rank, Fire!": "Birinci Sıra, Ateş!",
   "Unlocks the <b>Full Ogryn Squad</b> Wargear for Ogryns.": "Ogrynler için <b>Tam Ogryn Mangası</b> Savaş Giysisini açar.",
@@ -91,8 +91,8 @@
   "Fire the Oppressor cannon at target enemy, dealing heavy damage.": "Hedef düşmana Baskılayıcı Top ile ateş eder ve ağır hasar verir.",
   "Outriders": "Akıncılar",
   "This unit is invisible to enemies until it attacks, captures, or moves within detection range of an enemy.\n\nTakes reduced ranged damage when detected.": "Bu birim saldırana, ele geçirme yapana veya bir düşmanın tespit menziline girene kadar düşmanlara görünmez.\n\nTespit edildiğinde daha az menzilli hasar alır.",
-  "• <indent=3%>Sanctioned battle psyker</indent>\n• <indent=3%>Lengthens a squad's range</indent>\n• <indent=3%>Can reveal Fog of War</indent>": "• <indent=3%>Yetkilendirilmiş savaş ruhsezeridir</indent>\n• <indent=3%>Mangaların menzilini uzatır</indent>\n• <indent=3%>Savaş Sisi'ni kaldırabilir</indent>",
-  "• <indent=3%>Sanctioned battle psyker</indent>\n• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Can reveal Fog of War</indent>": "• <indent=3%>Yetkilendirilmiş savaş ruhsezeridir</indent>\n• <indent=3%>Tüm mesafelerde kullanışlıdır</indent>\n• <indent=3%>Savaş Sisi'ni kaldırabilir</indent>",
+  "• <indent=3%>Sanctioned battle psyker</indent>\n• <indent=3%>Lengthens a squad's range</indent>\n• <indent=3%>Can reveal Fog of War</indent>": "• <indent=3%>Yetkili savaş ruhsezeri</indent>\n• <indent=3%>Mangaların menzilini uzatır</indent>\n• <indent=3%>Savaş Sisi'ni kaldırabilir</indent>",
+  "• <indent=3%>Sanctioned battle psyker</indent>\n• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Can reveal Fog of War</indent>": "• <indent=3%>Yetkili savaş ruhsezeri</indent>\n• <indent=3%>Her mesafede etkili</indent>\n• <indent=3%>Savaş Sisi'ni kaldırabilir</indent>",
   "Battle Tank": "Savaş Tankı",
   "Tank Hunter": "Tank Avcısı",
   "Anti-Aircraft Tank": "Uçaksavar Tankı",
@@ -335,7 +335,7 @@
   ],
   "bdg_adm_powergenerator_s1_description": [
    "a902b308",
-   "• <indent=3%>Ek Güç sağlar</indent>\n• <indent=3%>Düşük dayanıklılığa sahiptir</indent>\n• <indent=3%>Vox Ağı'nı güçlendirir</indent>"
+   "• <indent=3%>Ek Güç sağlar</indent>\n• <indent=3%>Düşük dayanıklılık</indent>\n• <indent=3%>Vox Ağı'nı güçlendirir</indent>"
   ],
   "bdg_adm_powergenerator_s1_name": [
    "817f4f12",
@@ -375,7 +375,7 @@
   ],
   "bdg_adm_pylon_s1_description": [
    "6b4301ce",
-   "• <indent=3%>Vox Ağı'nı genişletir</indent>\n• <indent=3%>Vox Ağı'nı güçlendirir</indent>\n• <indent=3%>Düşük dayanıklılığa sahiptir</indent>"
+   "• <indent=3%>Vox Ağı'nı genişletir</indent>\n• <indent=3%>Vox Ağı'nı güçlendirir</indent>\n• <indent=3%>Düşük dayanıklılık</indent>"
   ],
   "bdg_adm_pylon_s1_name": [
    "47e2ba72",
@@ -435,7 +435,7 @@
   ],
   "bdg_adm_turretsmall_cognislascannon_s1_description": [
    "9dfb9caa",
-   "• <indent=3%>Araçlara karşı son derece etkilidir</indent>\n• <indent=3%>Düşük atış hızına sahiptir</indent>\n• <indent=3%>Vox Ağı'nı güçlendirir</indent>"
+   "• <indent=3%>Araçlara çok etkili</indent>\n• <indent=3%>Düşük atış hızına sahiptir</indent>\n• <indent=3%>Vox Ağı'nı güçlendirir</indent>"
   ],
   "bdg_adm_turretsmall_cognislascannon_s1_name": [
    "cab73f24",
@@ -443,7 +443,7 @@
   ],
   "bdg_adm_turretsmall_cognislascannon_strat_s1_description": [
    "9dfb9caa",
-   "• <indent=3%>Araçlara karşı son derece etkilidir</indent>\n• <indent=3%>Düşük atış hızına sahiptir</indent>\n• <indent=3%>Vox Ağı'nı güçlendirir</indent>"
+   "• <indent=3%>Araçlara çok etkili</indent>\n• <indent=3%>Düşük atış hızına sahiptir</indent>\n• <indent=3%>Vox Ağı'nı güçlendirir</indent>"
   ],
   "bdg_adm_turretsmall_cognislascannon_strat_s1_name": [
    "cab73f24",
@@ -451,7 +451,7 @@
   ],
   "bdg_adm_turretsmall_plasmaculverin_s1_description": [
    "61351254",
-   "• <indent=3%>Ağır zırha karşı etkilidir</indent>\n• <indent=3%>İsabetliliği yüksektir</indent>\n• <indent=3%>Vox Ağı'nı güçlendirir</indent>"
+   "• <indent=3%>Ağır zırha etkili</indent>\n• <indent=3%>İsabetliliği yüksektir</indent>\n• <indent=3%>Vox Ağı'nı güçlendirir</indent>"
   ],
   "bdg_adm_turretsmall_plasmaculverin_s1_name": [
    "cab73f24",
@@ -459,7 +459,7 @@
   ],
   "bdg_adm_turretsmall_plasmaculverin_strat_s1_description": [
    "61351254",
-   "• <indent=3%>Ağır zırha karşı etkilidir</indent>\n• <indent=3%>İsabetliliği yüksektir</indent>\n• <indent=3%>Vox Ağı'nı güçlendirir</indent>"
+   "• <indent=3%>Ağır zırha etkili</indent>\n• <indent=3%>İsabetliliği yüksektir</indent>\n• <indent=3%>Vox Ağı'nı güçlendirir</indent>"
   ],
   "bdg_adm_turretsmall_plasmaculverin_strat_s1_name": [
    "cab73f24",
@@ -717,6 +717,10 @@
    "42a2a318",
    "Teknorahip Makinist"
   ],
+  "unit_adm_dunecrawler_daedalus_description": [
+   "73ff8547",
+   "• <indent=3%>Uzaktan etkili</indent>\n• <indent=3%>Her hedefe etkili</indent>\n• <indent=3%>Yakın dövüşe giremez</indent>"
+  ],
   "unit_adm_dunecrawler_daedalus_name": [
    "8f38aee6",
    "Leman Russ"
@@ -724,6 +728,10 @@
   "unit_adm_dunecrawler_eradicbeamer_default_name": [
    "8f38aee6",
    "Leman Russ"
+  ],
+  "unit_adm_dunecrawler_neutronlaser_description": [
+   "5ef7a247",
+   "• <indent=3%>Uzaktan etkili</indent>\n• <indent=3%>Araçlara etkili</indent>\n• <indent=3%>Yakın dövüşe giremez</indent>"
   ],
   "unit_adm_dunecrawler_neutronlaser_name": [
    "8f38aee6",
@@ -737,9 +745,21 @@
    "1f73498e",
    "Keşif Nöbetçisi"
   ],
+  "unit_adm_ironstrider_cognisauto_default_role": [
+   "b41da2c0",
+   "Piyade Avcısı"
+  ],
+  "unit_adm_ironstrider_cognislas_description": [
+   "587a102e",
+   "• <indent=3%>Uzun mesafede etkili</indent>\n• <indent=3%>Yüksek hareketlilik</indent>\n• <indent=3%>Araçlara etkili</indent>"
+  ],
   "unit_adm_ironstrider_cognislas_name": [
    "1f73498e",
    "Keşif Nöbetçisi"
+  ],
+  "unit_adm_kastelan_hvyphosphor_description": [
+   "f81178b5",
+   "• <indent=3%>Araçlara çok etkili</indent>\n• <indent=3%>Çok dayanıklı</indent>\n• <indent=3%>Yakın dövüşe giremez</indent>"
   ],
   "unit_adm_kastelan_hvyphosphor_name": [
    "f313fa2d",
@@ -765,9 +785,13 @@
    "2795191b",
    "Çetin Süvariler"
   ],
+  "unit_adm_sicarian_blades_default_role": [
+   "f7486c99",
+   "Yakın Dövüşçüler"
+  ],
   "unit_adm_skimarshaluniq_default_description": [
    "2d7d86db",
-   "• <indent=3%>Ön cephe lideridir</indent>\n• <indent=3%>Müttefik birimleri güçlendirir</indent>\n• <indent=3%>Yanında Cadialı eşlikçileri bulunur</indent>"
+   "• <indent=3%>Ön cephe lideridir</indent>\n• <indent=3%>Müttefikleri güçlendirir</indent>\n• <indent=3%>Cadialılar eşlik eder</indent>"
   ],
   "unit_adm_skimarshaluniq_default_name": [
    "bd2ea584",
@@ -788,6 +812,10 @@
   "unit_adm_skorpius_ferrumitecannon_name": [
    "105c22ac",
    "Rogal Dorn Savaş Tankı"
+  ],
+  "unit_adm_skorpius_ferrumitecannon_role": [
+   "9bb28c0d",
+   "Araç"
   ],
   "unit_adm_tchnoarchuniq_default_name": [
    "68ae09a0",
@@ -879,7 +907,7 @@
   ],
   "upg_adm_skimarshaluniq_weapon_tasergoad_description": [
    "9c4c7128",
-   "• <indent=3%>Tüm mesafelerde kullanışlıdır</indent>\n• <indent=3%>Piyadelere karşı etkilidir</indent>\n• <indent=3%><b>Bilek Bulonatarı</b>'na kıyasla artırılmış hasar verir</indent>"
+   "• <indent=3%>Her mesafede etkili</indent>\n• <indent=3%>Piyadeye etkili</indent>\n• <indent=3%><b>Bilek Bulonatarı</b>'na kıyasla artırılmış hasar verir</indent>"
   ],
   "upg_adm_turretsmall_cognishvystubber_name": [
    "a9e98bca",
