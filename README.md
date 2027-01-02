@@ -142,6 +142,13 @@ there: of a faction that is there twice the newer one is used. Of zips up to 0.7
 
 **Uninstall:** delete `BepInEx/plugins/DoW4Guard/`, and `BepInEx/plugins/DoW4Factions/packs/gua/` if it is there.
 
+## Languages
+
+After version 0.9.1 the faction follows the language of the game's texts: English, German, French, Italian,
+Spanish, Polish, Brazilian Portuguese, Russian, Turkish, Japanese, Korean, Simplified and Traditional Chinese. Voices are English. The translations (`pack/lang/`) are machine-made.
+Corrections are welcome, as an issue or a pull request:
+[how to change one](https://github.com/narfman0/dow4-factions/blob/main/docs/pack-authoring.md#other-languages).
+
 ## What is in this repository
 
 Data tables (`pack/*.json`) and our own icons (`pack/icons/`), both MIT licence, and pictures of test runs. The models, unit pictures and voices are in the release zip only; they

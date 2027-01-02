@@ -1,0 +1,893 @@
+{
+ "_comment": "Translation into tr-TR, made by machine; corrections are welcome. See docs/pack-authoring.md of dow4-factions, \"Other languages\".",
+ "own": {
+  "Imperial Guard": "İmparatorluk Muhafızları",
+  "Lord General": "Lort General",
+  "Commander of the regiment, with a plasma gunner bodyguard.": "Alayın komutanı, yanında plazma silahlı bir koruması var.",
+  "Primaris Psyker": "Primaris Ruhsezer",
+  "Sanctioned battle psyker who throws lightning.": "Yıldırım fırlatan, yetkilendirilmiş savaş ruhsezeri.",
+  "Command": "Komuta",
+  "Orders reach further with every Vox Relay and building the regiment holds.": "Alayın elindeki her Vox Rölesi ve binayla emirler daha uzağa ulaşır.",
+  "Cadian Castellan": "Cadialı Kale Kumandanı",
+  "Regimental officer with a plasma pistol and chainsword. Joins a Cadian squad and spurs it on.": "Plazma tabancası ve testere kılıç taşıyan alay subayı. Bir Cadialı mangasına katılır ve onu ileri sürer.",
+  "Officer": "Subay",
+  "Commissar": "Komiser",
+  "Political officer. Joins a Cadian squad and keeps it in the fight.": "Siyasi subay. Bir Cadialı mangasına katılır ve onu savaşta tutar.",
+  "Chimera": "Kimera",
+  "Tracked carrier with a multilaser. It carries one squad on foot, an officer with it included; nobody shoots from inside.": "Çoklu Lazerli paletli nakliye aracı. Yaya bir manga taşır, ona bağlı subay da buna dâhildir; içeriden kimse ateş edemez.",
+  "Light vehicle": "Hafif Araç",
+  "Ten Cadians with lasguns. Cheap, steady line infantry; plasma guns deal with armour.": "Laztüfekli on Cadialı. Ucuz ve sağlam hat piyadesidir; zırhın icabına plazma silahları bakar.",
+  "Twenty Cadians. Weak one by one, strong in a volley. Grenade launchers break up crowds.": "Yirmi Cadialı. Tek tek zayıf, salvo hâlinde güçlüdürler. Bomba atarlar kalabalıkları dağıtır.",
+  "Cavalry with hunting lances. Fast, hits hard in the charge, dies if it stays.": "Av mızraklı süvariler. Hızlıdır, hücumda sert vurur, yerinde kalırsa ölür.",
+  "Huge abhumans who hold the line in close combat.": "Yakın dövüşte hattı tutan devasa insanımsılar.",
+  "Raises the regiment's buildings and repairs vehicles.": "Alayın binalarını inşa eder ve araçları onarır.",
+  "Pair of Sentinels with plasma cannons.": "Plazma toplu bir çift Nöbetçi.",
+  "Crew-served heavy bolters, or lascannons against tanks.": "Mürettebatlı ağır bulonatarlar veya tanklara karşı laztoplar.",
+  "Elite storm troops with hot-shot weapons.": "Yüksek Atımlı silahlar taşıyan seçkin fırtına birlikleri.",
+  "Light walker for scouting, with a multilaser or a missile launcher.": "Çoklu Lazer veya füzeatar taşıyan hafif keşif yürüyücüsü.",
+  "Main battle tank of the Guard. Can be refitted as a Vanquisher or a Hydra.": "Muhafızların ana savaş tankı. Muzaffer veya Hidra olarak donatılabilir.",
+  "Heavy battle tank with the Oppressor cannon and a gatling cannon.": "Baskılayıcı Top ve gatling topu taşıyan ağır savaş tankı.",
+  "Self-propelled Earthshaker cannon. Long reach, helpless up close.": "Kundağı motorlu Yersarsan Topu. Menzili uzundur, yakında çaresizdir.",
+  "Super-heavy tank with eleven barrels.": "On bir namlulu süper ağır tank.",
+  "Void Shield Generator": "Uçsuz Kalkanı Jeneratörü",
+  "First Rank, Fire!": "Birinci Sıra, Ateş!",
+  "Unlocks the <b>Full Ogryn Squad</b> Wargear for Ogryns.": "Ogrynler için <b>Tam Ogryn Mangası</b> Savaş Giysisini açar.",
+  "Unlocks the <b>Expanded Sentinel Squadron</b> Wargear for Armoured Sentinels.": "Zırhlı Nöbetçiler için <b>Genişletilmiş Nöbetçi Filosu</b> Savaş Giysisini açar.",
+  "Unlocks the <b>Full Sentinel Squadron</b> Wargear for Armoured Sentinels.": "Zırhlı Nöbetçiler için <b>Tam Nöbetçi Filosu</b> Savaş Giysisini açar.",
+  "Unlocks the <b>Reinforced Rider Squadron</b> Wargear for Rough Riders.": "Çetin Süvariler için <b>Takviyeli Süvari Filosu</b> Savaş Giysisini açar.",
+  "Unlocks the <b>Full Rider Squadron</b> Wargear for Rough Riders.": "Çetin Süvariler için <b>Tam Süvari Filosu</b> Savaş Giysisini açar.",
+  "Increases maximum HP and unlocks the <b>Reinforced Ogryn Squad</b> Wargear for Ogryns.": "Ogrynlerin maksimum canını artırır ve <b>Takviyeli Ogryn Mangası</b> Savaş Giysisini açar.",
+  "Unlocks this Wargear:\n• <indent=3%><b>Reinforced Platoon</b> for Cadian Infantry Platoons</indent>\n• <indent=3%><b>Reinforced Squad</b> for Cadian Shock Troops</indent>": "Şu Savaş Giysisini açar:\n• <indent=3%>Cadialı Piyade Müfrezeleri için <b>Takviyeli Müfreze</b></indent>\n• <indent=3%>Cadia Şok Birlikleri için <b>Takviyeli Manga</b></indent>",
+  "Unlocks this Wargear:\n• <indent=3%><b>Full Platoon</b> for Cadian Infantry Platoons</indent>\n• <indent=3%><b>Full Squad</b> for Cadian Shock Troops</indent>": "Şu Savaş Giysisini açar:\n• <indent=3%>Cadialı Piyade Müfrezeleri için <b>Tam Müfreze</b></indent>\n• <indent=3%>Cadia Şok Birlikleri için <b>Tam Manga</b></indent>",
+  "Unlocks this Wargear:\n• <indent=3%><b>Second Gun Crew</b> for Heavy Weapons Teams</indent>\n• <indent=3%><b>Reinforced Kasrkin Squad</b> for Kasrkin</indent>": "Şu Savaş Giysisini açar:\n• <indent=3%>Ağır Silah Timleri için <b>İkinci Top Mürettebatı</b></indent>\n• <indent=3%>Kasrkin için <b>Takviyeli Kasrkin Mangası</b></indent>",
+  "Unlocks this Wargear:\n• <indent=3%><b>Full Gun Battery</b> for Heavy Weapons Teams</indent>\n• <indent=3%><b>Full Kasrkin Squad</b> for Kasrkin</indent>": "Şu Savaş Giysisini açar:\n• <indent=3%>Ağır Silah Timleri için <b>Tam Top Bataryası</b></indent>\n• <indent=3%>Kasrkin için <b>Tam Kasrkin Mangası</b></indent>",
+  "Utility Structure": "Hizmet Yapısı",
+  "Commander": "Komutan",
+  "Provides greater benefits to structures within the Vox Network.\n\nUnlocks research:\n• <indent=3%>Forward Observers</indent>\n• <indent=3%>Enginseer Detachment I</indent>\n• <indent=3%>Reinforced Squads</indent>\n• <indent=3%>Reinforced Heavy Teams</indent>\n• <indent=3%>Veteran Regiments</indent>\n• <indent=3%>Prefabricated Defences</indent>": "Vox Ağı içindeki yapılara daha büyük avantajlar sağlar.\n\nŞu araştırmaları açar:\n• <indent=3%>İleri Gözcüler</indent>\n• <indent=3%>Makinist Müfrezesi I</indent>\n• <indent=3%>Takviyeli Mangalar</indent>\n• <indent=3%>Takviyeli Ağır Timler</indent>\n• <indent=3%>Kıdemli Alaylar</indent>\n• <indent=3%>Prefabrik Savunmalar</indent>",
+  "Provides greater benefits to structures within the Vox Network.\n\nUnlocks units:\n• <indent=3%>Ogryns</indent>\n\nUnlocks research:\n• <indent=3%>Efficient Logistics</indent>\n• <indent=3%>Enginseer Detachment II</indent>\n• <indent=3%>Dug In</indent>\n• <indent=3%>Ogryn Ration Bonus</indent>\n• <indent=3%>Full Squads</indent>\n• <indent=3%>Full Heavy Teams</indent>\n• <indent=3%>Full Ogryn Squads</indent>\n• <indent=3%>Reinforced Rider Squadrons</indent>": "Vox Ağı içindeki yapılara daha büyük avantajlar sağlar.\n\nŞu birimleri açar:\n• <indent=3%>Ogrynler</indent>\n\nŞu araştırmaları açar:\n• <indent=3%>Verimli Lojistik</indent>\n• <indent=3%>Makinist Müfrezesi II</indent>\n• <indent=3%>Mevzilenmiş</indent>\n• <indent=3%>Ogryn Kumanya Primi</indent>\n• <indent=3%>Tam Mangalar</indent>\n• <indent=3%>Tam Ağır Timler</indent>\n• <indent=3%>Tam Ogryn Mangaları</indent>\n• <indent=3%>Takviyeli Süvari Filoları</indent>",
+  "Provides greater benefits to structures within the Vox Network.\n\nUnlocks structures:\n• <indent=3%>Motor Pool</indent>\n\nUnlocks research:\n• <indent=3%>Enginseer Detachment III</indent>\n• <indent=3%>Full Rider Squadrons</indent>\n• <indent=3%>Full Sentinel Squadrons</indent>\n• <indent=3%>Scout Sentinel Refit</indent>\n• <indent=3%>Expanded Sentinel Squadrons</indent>\n• <indent=3%>Munitorum Repair Crews</indent>": "Vox Ağı içindeki yapılara daha büyük avantajlar sağlar.\n\nŞu yapıları açar:\n• <indent=3%>Araç Parkı</indent>\n\nŞu araştırmaları açar:\n• <indent=3%>Makinist Müfrezesi III</indent>\n• <indent=3%>Tam Süvari Filoları</indent>\n• <indent=3%>Tam Nöbetçi Filoları</indent>\n• <indent=3%>Keşif Nöbetçisi Yenilemesi</indent>\n• <indent=3%>Genişletilmiş Nöbetçi Filoları</indent>\n• <indent=3%>Munitorum Onarım Ekipleri</indent>",
+  "Frag Grenades": "Parça Tesirli El Bombaları",
+  "• <indent=3%>Throw a grenade at target enemy, dealing area damage</indent>\n• <indent=3%>Vehicles are hit with a krak grenade instead</indent>\n• <indent=3%>Negates cover</indent>": "• <indent=3%>Hedef düşmana alan hasarı veren bir el bombası fırlatır</indent>\n• <indent=3%>Araçlara ise bir krak el bombası isabet eder</indent>\n• <indent=3%>Siperleri yadsır</indent>",
+  "Fresh Recruits": "Taze Erler",
+  "Lost members of this squad are replaced one by one over time, at no cost.": "Bu manganın kaybedilen üyeleri zamanla birer birer, bedelsiz olarak yenilenir.",
+  "Suppressing Fire": "Baskı Ateşi",
+  "Enemies in range move slower and deal less damage for a duration.": "Menzildeki düşmanlar bir süreliğine daha yavaş hareket eder ve daha az hasar verir.",
+  "Storm Assault": "Fırtına Taarruzu",
+  "Increases damage dealt and Armour Penetration for a duration.": "Verilen hasarı ve Zırh Delmeyi bir süreliğine artırır.",
+  "Thick Skulls": "Kalın Kafalılar",
+  "Reduces all damage taken by this unit for a duration.": "Bu birimin aldığı tüm hasarı bir süreliğine azaltır.",
+  "Lance Charge": "Mızrak Hücumu",
+  "Charge towards target location, dealing damage to enemies hit and knocking them down.": "Hedef konuma hücum eder, çarptığı düşmanlara hasar verir ve onları yere serer.",
+  "Target Spotted": "Hedef Görüldü",
+  "Mark enemies in range, increasing all damage they take for a duration.\n\nSeveral Sentinels do not add up.": "Menzildeki düşmanları işaretler ve aldıkları tüm hasarı bir süreliğine artırır.\n\nBirden fazla Nöbetçinin etkisi birikmez.",
+  "Overwatch": "Gözetleme",
+  "Increases attack speed for a duration, but reduces movement speed.": "Saldırı hızını bir süreliğine artırır ama hareket hızını azaltır.",
+  "Smoke Launchers": "Sis Bombası Atarlar",
+  "Reduces all damage taken by this vehicle for a duration.": "Bu aracın aldığı tüm hasarı bir süreliğine azaltır.",
+  "Earthshaker Salvo": "Yersarsan Salvosu",
+  "Fire a salvo of shells at target enemy, dealing area damage.": "Hedef düşmana alan hasarı veren bir mermi salvosu ateşler.",
+  "For Cadia!": "Cadia İçin!",
+  "Units in range move faster and deal more damage for a duration.": "Menzildeki birimler bir süreliğine daha hızlı hareket eder ve daha fazla hasar verir.",
+  "Lead by Example": "Örnek Ol",
+  "While attached, the squad deals more damage and takes less damage.": "Bağlıyken manga daha fazla hasar verir ve daha az hasar alır.",
+  "Stand Fast!": "Yerinizde Kalın!",
+  "Units in range take less damage for a duration.": "Menzildeki birimler bir süreliğine daha az hasar alır.",
+  "Iron Discipline": "Demir Disiplin",
+  "While attached, the squad resists psychic attacks and status effects.": "Bağlıyken manga, ruhsezi saldırılarına ve durum etkilerine direnir.",
+  "Overcharged Shot": "Aşırı Yüklü Atış",
+  "Fire a supercharged shot at target enemy, dealing area damage.": "Hedef düşmana alan hasarı veren üstün yüklü bir atış yapar.",
+  "Psychic Storm": "Ruhsezi Fırtınası",
+  "Damage all enemies in range and stun vehicles for a duration.": "Menzildeki tüm düşmanlara hasar verir ve araçları bir süreliğine sersemletir.",
+  "Terrifying Visions": "Dehşet Verici Görüler",
+  "Enemies in range deal less damage for a duration.": "Menzildeki düşmanlar bir süreliğine daha az hasar verir.",
+  "Open to the Warp": "Warp'a Açık",
+  "Toggle to increase all damage dealt and taken by the Commander.": "Açıldığında Komutan'ın verdiği ve aldığı tüm hasarı artırır.",
+  "Hold the Line": "Hattı Tut",
+  "Reduces all damage taken by this unit.": "Bu birimin aldığı tüm hasarı azaltır.",
+  "High-Explosive Shell": "Yüksek Patlayıcılı Mermi",
+  "Fire a high-explosive shell at target enemy, dealing area damage.": "Hedef düşmana alan hasarı veren yüksek patlayıcılı bir mermi ateşler.",
+  "Hunter-Killer Missiles": "Avcı-Katil Füzeleri",
+  "Fire hunter-killer missiles at target enemy, dealing heavy damage.": "Hedef düşmana ağır hasar veren avcı-katil füzeleri ateşler.",
+  "Fire the Oppressor cannon at target enemy, dealing heavy damage.": "Hedef düşmana Baskılayıcı Top ile ateş eder ve ağır hasar verir.",
+  "Outriders": "Akıncılar",
+  "This unit is invisible to enemies until it attacks, captures, or moves within detection range of an enemy.\n\nTakes reduced ranged damage when detected.": "Bu birim saldırana, ele geçirme yapana veya bir düşmanın tespit menziline girene kadar düşmanlara görünmez.\n\nTespit edildiğinde daha az menzilli hasar alır.",
+  "• <indent=3%>Sanctioned battle psyker</indent>\n• <indent=3%>Lengthens a squad's range</indent>\n• <indent=3%>Can reveal Fog of War</indent>": "• <indent=3%>Yetkilendirilmiş savaş ruhsezeridir</indent>\n• <indent=3%>Mangaların menzilini uzatır</indent>\n• <indent=3%>Savaş Sisi'ni kaldırabilir</indent>",
+  "• <indent=3%>Sanctioned battle psyker</indent>\n• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Can reveal Fog of War</indent>": "• <indent=3%>Yetkilendirilmiş savaş ruhsezeridir</indent>\n• <indent=3%>Tüm mesafelerde kullanışlıdır</indent>\n• <indent=3%>Savaş Sisi'ni kaldırabilir</indent>",
+  "Battle Tank": "Savaş Tankı",
+  "Tank Hunter": "Tank Avcısı",
+  "Anti-Aircraft Tank": "Uçaksavar Tankı",
+  "Super-Heavy Tank": "Süper Ağır Tank",
+  "Heavy Walkers": "Ağır Yürüyücüler",
+  "Artillery": "Topçu",
+  "Increases the range of Spotter Vision.": "Gözcü Görüşünün menzilini artırır.",
+  "Spotter Vision Range": "Gözcü Görüşü Menzili",
+  "Vox Relay Production Costs": "Vox Rölesi Üretim Maliyetleri",
+  "Witchfire": "Cadı Ateşi",
+  "First Rank, Fire!: Extra Charges": "Birinci Sıra, Ateş!: Ek Kullanımlar",
+  "Wrist Plasma Gun": "Bilek Plazma Silahı",
+  "Warp Lash": "Warp Kamçısı",
+  "Warp Lance": "Warp Mızrağı",
+  "Flamers and Plasma Guns": "Alevsaçanlar ve Plazma Silahları",
+  "Plasma Guns and Flamers": "Plazma Silahları ve Alevsaçanlar",
+  "Oppressor Cannon Shot": "Baskılayıcı Top Atışı",
+  "Full Ogryn Squads": "Tam Ogryn Mangaları",
+  "Ride Through": "Yarıp Geç",
+  "Expanded Sentinel Squadron (Missiles)": "Genişletilmiş Nöbetçi Filosu (Füzeler)",
+  "Lightning Claw": "Yıldırım Pençesi",
+  "Reinforced Squads": "Takviyeli Mangalar",
+  "Full Squads": "Tam Mangalar",
+  "Reinforced Heavy Teams": "Takviyeli Ağır Timler",
+  "Full Heavy Teams": "Tam Ağır Timler",
+  "Command Squad": "Komuta Mangası",
+  "Wrist Storm Bolter": "Bilek Yel Bulonatarı",
+  "Melta Cutter": "Melta Kesici",
+  "Ogryn Ration Bonus": "Ogryn Kumanya Primi",
+  "Prescience": "Önsezi",
+  "Wrist Bolter": "Bilek Bulonatarı",
+  "Vox Booster": "Vox Güçlendirici",
+  "Prefabricated Defences": "Prefabrik Savunmalar",
+  "Barracks Mobilisation": "Kışla Seferberliği",
+  "Aimed Volleys": "Nişanlı Salvolar",
+  "Veteran Instructors": "Kıdemli Eğitmenler",
+  "Servo-Skull": "Hizmelet",
+  "Change Orders": "Emirleri Değiştir",
+  "Force Staff": "Kuvvet Asası",
+  "Laspistol": "Laztabanca",
+  "Heavy Bolter Emplacement": "Ağır Bulonatar Mevzisi",
+  "Expanded Sentinel Squadrons": "Genişletilmiş Nöbetçi Filoları",
+  "Full Sentinel Squadrons": "Tam Nöbetçi Filoları",
+  "Reinforced Rider Squadrons": "Takviyeli Süvari Filoları",
+  "Full Rider Squadrons": "Tam Süvari Filoları",
+  "Scout Sentinel Refit": "Keşif Nöbetçisi Yenilemesi",
+  "Penetrator Rounds": "Delici Mermiler",
+  "Larger Command Squad": "Daha Büyük Komuta Mangası",
+  "Lascannon Emplacement": "Laztop Mevzisi",
+  "Sentinel Deployment": "Nöbetçi Konuşlandırması",
+  "Cadian Conditioning": "Cadialı Eğitimi",
+  "Heavy Weapons Mobilisation": "Ağır Silah Seferberliği",
+  "Munitorum Repair Crews": "Munitorum Onarım Ekipleri",
+  "Plasma Emplacement": "Plazma Mevzisi",
+  "Improved Repairs": "Geliştirilmiş Onarımlar",
+  "Kasrkin and Heavy Weapons Refit": "Kasrkin ve Ağır Silah Yenilemesi",
+  "Attach Enginseer": "Makinist Bağla",
+  "Void Shield": "Uçsuz Kalkanı",
+  "Warp Flame": "Warp Alevi",
+  "Gun Platform Drop": "Silah Platformu İndirmesi",
+  "Full Ogryn Squad": "Tam Ogryn Mangası",
+  "Haywire Grenade": "Manyetik El Bombası",
+  "Rough Rider Lances": "Çetin Süvari Mızrakları",
+  "Leman Russ Vanquisher": "Muzaffer Leman Russ",
+  "Heavy Flamer Emplacement": "Ağır Alevsaçan Mevzisi",
+  "Leman Russ Battle Cannon": "Leman Russ Savaş Topu",
+  "Vanquisher Cannon": "Muzaffer Topu",
+  "Reinforced Ogryn Squad": "Takviyeli Ogryn Mangası",
+  "Lascannon": "Laztop",
+  "Kasrkin Flamers": "Kasrkin Alevsaçanları",
+  "Command Vox": "Komuta Voxu",
+  "Oppressor Cannon": "Baskılayıcı Top",
+  "Iron Will": "Demir İrade",
+  "Motor Pool Uplink": "Araç Parkı Bağlantısı",
+  "Basilisk": "Bazilisk",
+  "Voice of Command": "Emir Sesi",
+  "Leman Russ Reinforcements": "Leman Russ Takviyeleri",
+  "Full Kasrkin Squad": "Tam Kasrkin Mangası",
+  "Listening Post Reinforcement": "Dinleme Karakolu Takviyesi",
+  "Full Squad": "Tam Manga",
+  "Plasma Gun": "Plazma Silahı",
+  "Earthshaker Cannon": "Yersarsan Topu",
+  "Warp-Charged Strikes": "Warp Yüklü Darbeler",
+  "Multilaser": "Çoklu Lazer",
+  "Sentinel Missile Launcher I": "Nöbetçi Füzeatarı I",
+  "Sentinel Missile Launcher II": "Nöbetçi Füzeatarı II",
+  "Sentinel Missile Launcher": "Nöbetçi Füzeatarı",
+  "Full Gun Battery": "Tam Top Bataryası",
+  "Reinforced Kasrkin Squad": "Takviyeli Kasrkin Mangası",
+  "Listening Post Mk II": "Dinleme Karakolu Mk II",
+  "Listening Post Mk III": "Dinleme Karakolu Mk III",
+  "Reinforced Squad": "Takviyeli Manga",
+  "Vehicle Repair Crews": "Araç Onarım Ekipleri",
+  "Missile Launcher": "Füzeatar",
+  "Second Gun Crew": "İkinci Top Mürettebatı",
+  "Full Platoon": "Tam Müfreze",
+  "Conscription": "Zorunlu Askerlik",
+  "Veteran Regiments": "Kıdemli Alaylar",
+  "Hydra": "Hidra",
+  "Hydra Autocannons": "Hidra Otomatik Topları",
+  "Full Sentinel Squadron": "Tam Nöbetçi Filosu",
+  "Kasrkin Plasma Guns": "Kasrkin Plazma Silahları",
+  "Full Rider Squadron": "Tam Süvari Filosu",
+  "Reinforced Platoon": "Takviyeli Müfreze",
+  "Repairs": "Onarımlar",
+  "Earthshaker Barrage": "Yersarsan Bombardımanı",
+  "Expanded Sentinel Squadron": "Genişletilmiş Nöbetçi Filosu",
+  "Reinforced Rider Squadron": "Takviyeli Süvari Filosu",
+  "Not One Step Back": "Bir Adım Bile Geri Yok",
+  "Baneblade Deployment": "Belakılıcı Konuşlandırması",
+  "Plasma Cannon": "Plazma Topu",
+  "Grenade Launcher": "Bomba Atar",
+  "Cadian Marksmanship": "Cadialı Nişancılığı",
+  "Spotter Accuracy": "Gözcü İsabetliliği",
+  "Munitorum Efficiency": "Munitorum Verimliliği",
+  "Flak Armour": "Şarapnel Zırhı",
+  "Vehicle Armour Plating": "Araç Zırh Kaplaması",
+  "Void Shield Recharge": "Uçsuz Kalkanı Dolumu",
+  "Baneblade": "Belakılıcı",
+  "Hot-Shot Power Packs": "Yüksek Atımlı Güç Paketleri",
+  "Enginseer Detachment I": "Makinist Müfrezesi I",
+  "Enginseer Detachment II": "Makinist Müfrezesi II",
+  "Enginseer Detachment III": "Makinist Müfrezesi III",
+  "Vox Network Bonus": "Vox Ağı Bonusu",
+  "Field Repair": "Saha Onarımı",
+  "Plasma Generator I": "Plazma Jeneratörü I",
+  "Plasma Generator II": "Plazma Jeneratörü II",
+  "Plasma Generator III": "Plazma Jeneratörü III",
+  "Dug In": "Mevzilenmiş",
+  "Spotter Range": "Gözcü Menzili",
+  "Rapid Mobilisation": "Hızlı Seferberlik",
+  "Vox Relay Plating": "Vox Rölesi Kaplaması",
+  "Efficient Logistics": "Verimli Lojistik",
+  "Ogryns": "Ogrynler",
+  "Techpriest Enginseer": "Teknorahip Makinist",
+  "Plasma Generator": "Plazma Jeneratörü",
+  "Headquarters Auspex": "Karargâh Uzgöreni",
+  "Battle Hymns": "Savaş Marşları",
+  "Listening Post": "Dinleme Karakolu",
+  "Smoke Barrage": "Sis Bombardımanı",
+  "Listening Posts": "Dinleme Karakolları",
+  "Cadian Shock Troops": "Cadia Şok Birlikleri",
+  "Kasrkin": "Kasrkin",
+  "Scout Sentinel": "Keşif Nöbetçisi",
+  "Leman Russ": "Leman Russ",
+  "Valkyrie Transport": "Valkür Nakliyesi",
+  "Forward Observers": "İleri Gözcüler",
+  "Heavy Weapons Team": "Ağır Silah Timi",
+  "Infantry Barracks": "Piyade Kışlası",
+  "Tactica Control": "Taktika Kontrol Merkezi",
+  "Motor Pool": "Araç Parkı",
+  "Mars Pattern Command": "Mars Tasarımı Komuta Merkezi",
+  "Large Void Shield Generator": "Büyük Uçsuz Kalkanı Jeneratörü",
+  "Bayonet Drill": "Süngü Talimi",
+  "Vox Relay Range": "Vox Rölesi Menzili",
+  "Vehicle Weapon Calibration": "Araç Silahı Kalibrasyonu",
+  "Weapon Emplacement": "Silah Mevzilendirme",
+  "Cadian Infantry Platoon": "Cadialı Piyade Müfrezesi",
+  "Headquarters Void Shield": "Karargâh Uçsuz Kalkanı",
+  "Vox Relay Boost": "Vox Rölesi Güçlendirmesi",
+  "Rough Riders": "Çetin Süvariler",
+  "Armoured Sentinels": "Zırhlı Nöbetçiler",
+  "Rogal Dorn Battle Tank": "Rogal Dorn Savaş Tankı",
+  "Power Node": "Güç Nodu",
+  "Vox Relay": "Vox Rölesi",
+  "Regimental Command": "Alay Komuta Merkezi",
+  "8th Cadian": "8. Cadia Alayı",
+  "101st Vendoland": "101. Vendoland Alayı",
+  "110th Cadian": "110. Cadia Alayı",
+  "180th Cadian": "180. Cadia Alayı",
+  "31st Harakoni Warhawks": "31. Harakoni Savaşşahinleri",
+  "412th Cadian": "412. Cadia Alayı",
+  "51st Coronana Grenadiers": "51. Coronana Humbaracıları",
+  "252nd Kauravan Conservator": "252. Kaurava Muhafazacıları",
+  "Rough Rider": "Çetin Süvari",
+  "Rough Rider Sergeant": "Çetin Süvari Çavuşu",
+  "Ogryn": "Ogryn",
+  "Kasrkin Plasma": "Plazmalı Kasrkin",
+  "Kasrkin Flamer": "Alevsaçanlı Kasrkin",
+  "Heavy Bolter Team": "Ağır Bulonatar Timi",
+  "Lascannon Team": "Laztop Timi",
+  "Enginseer": "Makinist",
+  "General": "General",
+  "Psyker": "Ruhsezer",
+  "Headquarters": "Karargâh",
+  "Barracks": "Kışla",
+  "Tactica": "Taktika",
+  "Mars Pattern": "Mars Tasarımı",
+  "Shield": "Kalkan",
+  "Shield Large": "Büyük Kalkan",
+  "Delivery": "Teslimat",
+  "Listening Post 2": "Dinleme Karakolu 2",
+  "Listening Post 3": "Dinleme Karakolu 3",
+  "Generator": "Jeneratör",
+  "Turret": "Taret",
+  "Turret Lascannon": "Laztop Tareti",
+  "Turret Plasma": "Plazma Tareti",
+  "Turret Flamer": "Alevsaçan Tareti"
+ },
+ "borrowed": {
+  "abi_adm_datasmith_protocol_switch_attached_condition_failed": [
+   "b3b854bc",
+   "Şu birimin bağlanmış olmasını gerektirir: Zırhlı Nöbetçiler"
+  ],
+  "bdg_adm_hq_s1_description": [
+   "c8fe020d",
+   "• <indent=3%>Temel piyadeleri üretir</indent>\n• <indent=3%>Komutan üretir</indent>\n• <indent=3%>Vox Ağı yaratır</indent>"
+  ],
+  "bdg_adm_hq_s1_name": [
+   "44de8c6f",
+   "Alay Komuta Merkezi"
+  ],
+  "bdg_adm_katadelivery_s1_name": [
+   "df5bc1a8",
+   "Ağır Silah Timleri"
+  ],
+  "bdg_adm_listeningpost_s1_description": [
+   "a30d890b",
+   "• <indent=3%>İkmal sağlar</indent>\n• <indent=3%>Düşmanın ele geçirmesini önler</indent>\n• <indent=3%>Vox Ağı'nı güçlendirir</indent>"
+  ],
+  "bdg_adm_listeningpost_s1_name": [
+   "b9b88332",
+   "Dinleme Karakolu I"
+  ],
+  "bdg_adm_listeningpost_s2_description": [
+   "546eaca4",
+   "• <indent=3%>İkmal sağlar</indent>\n• <indent=3%>Ağır Bulonatar kullanır</indent>\n• <indent=3%>Vox Ağı'nı güçlendirir</indent>"
+  ],
+  "bdg_adm_listeningpost_s2_name": [
+   "3c6d5290",
+   "Dinleme Karakolu II"
+  ],
+  "bdg_adm_listeningpost_s3_description": [
+   "c30b4f27",
+   "• <indent=3%>İkmal sağlar</indent>\n• <indent=3%>İkiz Ağır Bulonatar kullanır</indent>\n• <indent=3%>Vox Ağı'nı güçlendirir</indent>"
+  ],
+  "bdg_adm_listeningpost_s3_name": [
+   "ebc99ea5",
+   "Dinleme Karakolu III"
+  ],
+  "bdg_adm_powergenerator_s1_description": [
+   "a902b308",
+   "• <indent=3%>Ek Güç sağlar</indent>\n• <indent=3%>Düşük dayanıklılığa sahiptir</indent>\n• <indent=3%>Vox Ağı'nı güçlendirir</indent>"
+  ],
+  "bdg_adm_powergenerator_s1_name": [
+   "817f4f12",
+   "Plazma Jeneratörü"
+  ],
+  "bdg_adm_production1_s1_description": [
+   "36e48636",
+   "• <indent=3%>Cadialı birimlerini üretir</indent>\n• <indent=3%>Araştırma sağlar</indent>\n• <indent=3%>Vox Ağı'nı güçlendirir</indent>"
+  ],
+  "bdg_adm_production1_s1_name": [
+   "510f9f3d",
+   "Piyade Kışlası"
+  ],
+  "bdg_adm_production2_s1_description": [
+   "b596c30f",
+   "• <indent=3%>Alay destek birimlerini üretir</indent>\n• <indent=3%>Araştırma sağlar</indent>\n• <indent=3%>Vox Ağı'nı güçlendirir</indent>"
+  ],
+  "bdg_adm_production2_s1_name": [
+   "9205f05e",
+   "Taktika Kontrol Merkezi"
+  ],
+  "bdg_adm_production3_s1_description": [
+   "4b1d60e6",
+   "• <indent=3%>Araçları üretir</indent>\n• <indent=3%>Araştırma sağlar</indent>\n• <indent=3%>Vox Ağı'nı güçlendirir</indent>"
+  ],
+  "bdg_adm_production3_s1_name": [
+   "07154a22",
+   "Araç Parkı"
+  ],
+  "bdg_adm_production4_s1_description": [
+   "017db054",
+   "• <indent=3%>Belakılıcı konuşlandırır</indent>\n• <indent=3%>Görüş alanındaki herhangi bir yere konuşlandırılabilir</indent>\n• <indent=3%>Konuşlandırılmadan önce alan hasarı verir</indent>"
+  ],
+  "bdg_adm_production4_s1_name": [
+   "b5936e27",
+   "Mars Tasarımı Komuta Merkezi"
+  ],
+  "bdg_adm_pylon_s1_description": [
+   "6b4301ce",
+   "• <indent=3%>Vox Ağı'nı genişletir</indent>\n• <indent=3%>Vox Ağı'nı güçlendirir</indent>\n• <indent=3%>Düşük dayanıklılığa sahiptir</indent>"
+  ],
+  "bdg_adm_pylon_s1_name": [
+   "47e2ba72",
+   "Vox Rölesi"
+  ],
+  "bdg_adm_pylon_s1_networked_name": [
+   "47e2ba72",
+   "Vox Rölesi"
+  ],
+  "bdg_adm_shieldlarge_s1_description": [
+   "b166cc5a",
+   "• <indent=3%>Alınan tüm menzilli saldırıları yadsır</indent>\n• <indent=3%>Menzilli saldırılar, Kalkan Gücünü azaltır</indent>\n• <indent=3%>Vox Ağı'nı güçlendirir</indent>"
+  ],
+  "bdg_adm_shieldlarge_s1_name": [
+   "e5e3dc36",
+   "Büyük Uçsuz Kalkanı Jeneratörü"
+  ],
+  "bdg_adm_shieldsmall_s1_description": [
+   "62912754",
+   "• <indent=3%>İçerideki birimlerin aldığı menzilli hasarı azaltır</indent>\n• <indent=3%>İçerideki birimlerin aldığı yakın dövüş hasarını soğurur</indent>\n• <indent=3%>Vox Ağı'nı güçlendirir</indent>"
+  ],
+  "bdg_adm_shieldsmall_s1_name": [
+   "c135b458",
+   "Uçsuz Kalkanı Jeneratörü"
+  ],
+  "bdg_adm_turretsmall_cognisflamer_s1_description": [
+   "38142433",
+   "• <indent=3%>Hafif zırhlara karşı son derece etkilidir</indent>\n• <indent=3%>Alan hasarı verir</indent>\n• <indent=3%>Vox Ağı'nı güçlendirir</indent>"
+  ],
+  "bdg_adm_turretsmall_cognisflamer_s1_name": [
+   "cab73f24",
+   "Ağır Bulonatar Mevzisi"
+  ],
+  "bdg_adm_turretsmall_cognisflamer_strat_s1_description": [
+   "38142433",
+   "• <indent=3%>Hafif zırhlara karşı son derece etkilidir</indent>\n• <indent=3%>Alan hasarı verir</indent>\n• <indent=3%>Vox Ağı'nı güçlendirir</indent>"
+  ],
+  "bdg_adm_turretsmall_cognisflamer_strat_s1_name": [
+   "cab73f24",
+   "Ağır Bulonatar Mevzisi"
+  ],
+  "bdg_adm_turretsmall_cognishvystubber_s1_description": [
+   "7ece3879",
+   "• <indent=3%>Hafif zırhlara karşı etkilidir</indent>\n• <indent=3%>Yüksek atış hızına sahiptir</indent>\n• <indent=3%>Vox Ağı'nı güçlendirir</indent>"
+  ],
+  "bdg_adm_turretsmall_cognishvystubber_s1_name": [
+   "cab73f24",
+   "Ağır Bulonatar Mevzisi"
+  ],
+  "bdg_adm_turretsmall_cognishvystubber_strat_s1_description": [
+   "7ece3879",
+   "• <indent=3%>Hafif zırhlara karşı etkilidir</indent>\n• <indent=3%>Yüksek atış hızına sahiptir</indent>\n• <indent=3%>Vox Ağı'nı güçlendirir</indent>"
+  ],
+  "bdg_adm_turretsmall_cognishvystubber_strat_s1_name": [
+   "cab73f24",
+   "Ağır Bulonatar Mevzisi"
+  ],
+  "bdg_adm_turretsmall_cognislascannon_s1_description": [
+   "9dfb9caa",
+   "• <indent=3%>Araçlara karşı son derece etkilidir</indent>\n• <indent=3%>Düşük atış hızına sahiptir</indent>\n• <indent=3%>Vox Ağı'nı güçlendirir</indent>"
+  ],
+  "bdg_adm_turretsmall_cognislascannon_s1_name": [
+   "cab73f24",
+   "Ağır Bulonatar Mevzisi"
+  ],
+  "bdg_adm_turretsmall_cognislascannon_strat_s1_description": [
+   "9dfb9caa",
+   "• <indent=3%>Araçlara karşı son derece etkilidir</indent>\n• <indent=3%>Düşük atış hızına sahiptir</indent>\n• <indent=3%>Vox Ağı'nı güçlendirir</indent>"
+  ],
+  "bdg_adm_turretsmall_cognislascannon_strat_s1_name": [
+   "cab73f24",
+   "Ağır Bulonatar Mevzisi"
+  ],
+  "bdg_adm_turretsmall_plasmaculverin_s1_description": [
+   "61351254",
+   "• <indent=3%>Ağır zırha karşı etkilidir</indent>\n• <indent=3%>İsabetliliği yüksektir</indent>\n• <indent=3%>Vox Ağı'nı güçlendirir</indent>"
+  ],
+  "bdg_adm_turretsmall_plasmaculverin_s1_name": [
+   "cab73f24",
+   "Ağır Bulonatar Mevzisi"
+  ],
+  "bdg_adm_turretsmall_plasmaculverin_strat_s1_description": [
+   "61351254",
+   "• <indent=3%>Ağır zırha karşı etkilidir</indent>\n• <indent=3%>İsabetliliği yüksektir</indent>\n• <indent=3%>Vox Ağı'nı güçlendirir</indent>"
+  ],
+  "bdg_adm_turretsmall_plasmaculverin_strat_s1_name": [
+   "cab73f24",
+   "Ağır Bulonatar Mevzisi"
+  ],
+  "noosphere_network_menu_title": [
+   "348cc07b",
+   "Vox Ağı Gücü"
+  ],
+  "rec_adm_build_production1": [
+   "fbf5b535",
+   "Piyade Kışlası İnşa Et"
+  ],
+  "rec_adm_build_production1_plain": [
+   "fa76f050",
+   "Cadialı birimlerini üretmek için inşa et"
+  ],
+  "rec_adm_build_production2": [
+   "f2012380",
+   "Taktika Kontrol Merkezi İnşa Et"
+  ],
+  "rec_adm_build_production2_plain": [
+   "eb96ad8b",
+   "Alay destek birimlerini üretmek için inşa et"
+  ],
+  "rec_adm_build_production3": [
+   "99f1a16e",
+   "Araç Parkı İnşa Et"
+  ],
+  "rec_adm_build_production4": [
+   "c15f4002",
+   "Mars Tasarımı Komuta Merkezi Mevcut"
+  ],
+  "rec_adm_build_production4_plain": [
+   "7e3129db",
+   "Belakılıcı üretmek için konuşlandır"
+  ],
+  "rec_adm_noosphere_network": [
+   "8380671c",
+   "Vox Ağı Kur"
+  ],
+  "rec_adm_noosphere_network_plain": [
+   "605b4de3",
+   "Alay Komuta Merkezi yakınına yapılar inşa et"
+  ],
+  "rec_adm_research_hq": [
+   "97a7b443",
+   "Araştırma Mevcut: Alay Komuta Merkezi"
+  ],
+  "rec_adm_research_production1": [
+   "09ba9508",
+   "Araştırma Mevcut: Piyade Kışlası"
+  ],
+  "rec_adm_research_production2": [
+   "676215c6",
+   "Araştırma Mevcut: Taktika Kontrol Merkezi"
+  ],
+  "rec_adm_research_production3": [
+   "8400c37c",
+   "Araştırma Mevcut: Araç Parkı"
+  ],
+  "res_adm_datasmith_free_1_description": [
+   "36eca93e",
+   "Sahada 2 veya daha az Teknorahip Makinist varken bu birim hızla ve bedelsiz üretilebilir."
+  ],
+  "res_adm_datasmith_free_2_description": [
+   "fb0bcfde",
+   "Sahada 4 veya daha az Teknorahip Makinist varken bu birim hızla ve bedelsiz üretilebilir."
+  ],
+  "res_adm_datasmith_free_3_description": [
+   "0d5a8cfe",
+   "Sahada 8 veya daha az Teknorahip Makinist varken bu birim hızla ve bedelsiz üretilebilir."
+  ],
+  "res_adm_fortification_price_reduction_description": [
+   "e5bc61e4",
+   "Şu yapıların üretim maliyetini azaltır:\n• <indent=3%>Vox Rölesi</indent>\n• <indent=3%>Ağır Bulonatar Mevzisi</indent>\n• <indent=3%>Uçsuz Kalkanı Jeneratörü</indent>\n• <indent=3%>Büyük Uçsuz Kalkanı Jeneratörü</indent>"
+  ],
+  "res_adm_hq_damage_cult_description": [
+   "958c0009",
+   "Taktika Kontrol Merkezlerinde üretilen birimlerin verdiği tüm hasarı artırır."
+  ],
+  "res_adm_hq_damage_skitarii_description": [
+   "3d7e40c2",
+   "Piyade Kışlalarında ve Araç Parklarında üretilen birimlerin verdiği tüm hasarı artırır."
+  ],
+  "res_adm_moremodels_electropriest_upgrade2_description": [
+   "948ded10",
+   "Ogrynler için <b>Kuvvet Ogmentasyonu II</b> Savaş Giysisini açar."
+  ],
+  "res_adm_moremodels_kastelan_upgrade1_description": [
+   "ae202b7c",
+   "Zırhlı Nöbetçiler için </b>Kuvvet Ogmentasyonu I</b> Savaş Giysisini açar."
+  ],
+  "res_adm_moremodels_kastelan_upgrade2_description": [
+   "1f7d93f6",
+   "Zırhlı Nöbetçiler için <b>Kuvvet Ogmentasyonu II</b> Savaş Giysisini açar."
+  ],
+  "res_adm_moremodels_sicarian_upgrade1_description": [
+   "4f7f77c1",
+   "Çetin Süvariler için <b>Kuvvet Ogmentasyonu I</b> Savaş Giysisini açar."
+  ],
+  "res_adm_moremodels_sicarian_upgrade1_name": [
+   "d642c940",
+   "Çetin Süvari Taburu Genişlemesi"
+  ],
+  "res_adm_moremodels_sicarian_upgrade2_description": [
+   "32fdf962",
+   "Çetin Süvariler için <b>Kuvvet Ogmentasyonu II</b> Savaş Giysisini açar."
+  ],
+  "res_adm_moremodels_sicarian_upgrade2_name": [
+   "d277c702",
+   "Büyük Çetin Süvari Taburu Genişlemesi"
+  ],
+  "res_adm_production1_ironstrider_buff_description": [
+   "ad9aed7f",
+   "Keşif Nöbetçilerinin maksimum canını artırır."
+  ],
+  "res_adm_production1_moremodels_upgrade1_description": [
+   "0fce00d2",
+   "Şu birimler için <b>Kuvvet Ogmentasyonu I</b> Savaş Giysisini açar:\n• <indent=3%>Cadialı Piyade Müfrezesi</indent>\n• <indent=3%>Cadia Şok Birlikleri</indent>"
+  ],
+  "res_adm_production1_moremodels_upgrade2_description": [
+   "947065cf",
+   "Şu birimler için <b>Kuvvet Ogmentasyonu II</b> Savaş Giysisini açar:\n• <indent=3%>Cadialı Piyade Müfrezesi</indent>\n• <indent=3%>Cadia Şok Birlikleri</indent>"
+  ],
+  "res_adm_production2_electropriest_buff_description": [
+   "9c92bdb9",
+   "Ogrynlerin maksimum canını artırır ve <b>Kuvvet Ogmentasyonu I</b> Savaş Giysisini açar."
+  ],
+  "res_adm_production2_moremodels_upgrade1_description": [
+   "3842f0d8",
+   "Şu birimler için <b>Kuvvet Ogmentasyonu I</b> Savaş Giysisini açar:\n• <indent=3%>Ağır Silah Timleri</indent>\n• <indent=3%>Kasrkin</indent>"
+  ],
+  "res_adm_production2_moremodels_upgrade2_description": [
+   "c0fb6b3b",
+   "Şu birimler için <b>Kuvvet Ogmentasyonu II</b> Savaş Giysisini açar:\n• <indent=3%>Ağır Silah Timleri</indent>\n• <indent=3%>Kasrkin</indent>"
+  ],
+  "res_adm_selfrepair_basebuilding_description": [
+   "0567fb47",
+   "Tüm yapıların can yenileme oranını artırır.\n\nAşağıdakiler için geçersizdir:\n• <indent=3%>Dinleme Karakolu</indent>\n• <indent=3%>Plazma Jeneratörü</indent>\n• <indent=3%>Uçsuz Kalkanı Jeneratörü</indent>\n• <indent=3%>Büyük Uçsuz Kalkanı Jeneratörü</indent>"
+  ],
+  "res_adm_tank_damage_description": [
+   "59512024",
+   "Şu birimlerin verdiği hasarı artırır:\n• <indent=3%>Leman Russlar</indent>\n• <indent=3%>Rogal Dorn Savaş Tankları</indent>"
+  ],
+  "res_adm_veterancy_production2_description": [
+   "5eb54a0b",
+   "Teknorahip Makinistler üretildiğinde 3. seviye Kıdemle başlar.\n\nTaktika Kontrol Merkezlerinde üretilen diğer tüm birimler 1. seviye Kıdemle başlar."
+  ],
+  "tooltip_abi_adm_datasmith_attach_character_content": [
+   "5dfbdb2a",
+   "Teknorahip Makinistler, etkinliklerini artırmak için Zırhlı Nöbetçilere bağlanabilir."
+  ],
+  "tooltip_abi_adm_datasmith_protocol_switch_content": [
+   "aa9ba72c",
+   "Bağlı Zırhlı Nöbetçilerin çatışma protokolünü değiştirir."
+  ],
+  "tooltip_abi_adm_kastelan_protocol_aegis_content": [
+   "a9f5d5dc",
+   "Bu birim hareketlidir ve <b>Gözetleme</b> kabiliyetinden yararlanmaz."
+  ],
+  "tooltip_abi_adm_kastelan_protocol_protector_title": [
+   "b1a7f735",
+   "Gözetleme"
+  ],
+  "tooltip_abi_adm_skimarshaluniq_statboost_addcharges_content": [
+   "55d2bb30",
+   "<b>Birinci Sıra, Ateş!</b> kabiliyetinin maksimum kullanım sayısını artırır."
+  ],
+  "tooltip_abi_adm_skimarshaluniq_statboost_title": [
+   "138da791",
+   "Birinci Sıra, Ateş!"
+  ],
+  "tooltip_noosphere_network_buff_content": [
+   "ca4eb607",
+   "Vox Ağı içindeki yapılara ve birimlere çeşitli avantajlar sağlanır.\n\nSağlanan avantajları artırmak için ağ içinde yapılar inşa et."
+  ],
+  "tooltip_noosphere_network_buff_title": [
+   "7b0a7015",
+   "Vox Ağı"
+  ],
+  "tooltip_noosphere_network_status_effect_level_0_content": [
+   "50d89b65",
+   "Bu yapı Vox Ağı'na bağlı değil ve avantajlarından yararlanmıyor."
+  ],
+  "tooltip_overview_noosphere_network_buff_content": [
+   "7cac3521",
+   "Vox Ağı Gücü ne kadar yüksekse içindeki yapılara ve birimlere sağlanan avantajlar da o kadar büyük olur.\n\nAğ Gücünü artırmak için ağın menzili içinde yapılar inşa et."
+  ],
+  "tooltip_overview_noosphere_network_buff_level_10_content": [
+   "e55cf5e6",
+   "Vox Ağı içindeki yapılara daha büyük avantajlar sağlar."
+  ],
+  "tooltip_overview_noosphere_network_buff_level_11_content": [
+   "e55cf5e6",
+   "Vox Ağı içindeki yapılara daha büyük avantajlar sağlar."
+  ],
+  "tooltip_overview_noosphere_network_buff_level_12_content": [
+   "e55cf5e6",
+   "Vox Ağı içindeki yapılara daha büyük avantajlar sağlar."
+  ],
+  "tooltip_overview_noosphere_network_buff_level_13_content": [
+   "e55cf5e6",
+   "Vox Ağı içindeki yapılara daha büyük avantajlar sağlar."
+  ],
+  "tooltip_overview_noosphere_network_buff_level_14_content": [
+   "e55cf5e6",
+   "Vox Ağı içindeki yapılara daha büyük avantajlar sağlar."
+  ],
+  "tooltip_overview_noosphere_network_buff_level_15_content": [
+   "e55cf5e6",
+   "Vox Ağı içindeki yapılara daha büyük avantajlar sağlar."
+  ],
+  "tooltip_overview_noosphere_network_buff_level_1_content": [
+   "e55cf5e6",
+   "Vox Ağı içindeki yapılara daha büyük avantajlar sağlar."
+  ],
+  "tooltip_overview_noosphere_network_buff_level_3_content": [
+   "e55cf5e6",
+   "Vox Ağı içindeki yapılara daha büyük avantajlar sağlar."
+  ],
+  "tooltip_overview_noosphere_network_buff_level_5_content": [
+   "d1a494dc",
+   "Vox Ağı içindeki yapılara daha büyük avantajlar sağlar.\n\nŞu birimleri açar:\n• <indent=3%>Keşif Nöbetçisi</indent>\n• <indent=3%>Zırhlı Nöbetçiler</indent>\n\nŞu yapıları açar:\n• <indent=3%>Alay Komuta Merkezi</indent>"
+  ],
+  "tooltip_overview_noosphere_network_buff_level_7_content": [
+   "f53d666d",
+   "Vox Ağı içindeki yapılara daha büyük avantajlar sağlar.\n\nŞu birimleri açar:\n• <indent=3%>Rogal Dorn Savaş Tankı</indent>"
+  ],
+  "tooltip_overview_noosphere_network_buff_level_8_content": [
+   "e55cf5e6",
+   "Vox Ağı içindeki yapılara daha büyük avantajlar sağlar."
+  ],
+  "tooltip_overview_noosphere_network_buff_level_9_content": [
+   "1164ec72",
+   "Vox Ağı içindeki yapılara daha büyük avantajlar sağlar.\n\nŞu yapıları açar:\n• <indent=3%>Büyük Uçsuz Kalkanı Jeneratörü</indent>"
+  ],
+  "tooltip_overview_noosphere_network_buff_title": [
+   "348cc07b",
+   "Vox Ağı Gücü"
+  ],
+  "tooltip_strat_adm_knight_castellan_content": [
+   "8f458345",
+   "Hedef konuma bir Belakılıcı konuşlandır ve inmeden önce alan hasarı ver."
+  ],
+  "tooltip_strat_adm_reinforce_fortification_content": [
+   "85ff9ca8",
+   "Hedef konuma bir Ağır Bulonatar Mevzisi ve bir Ağır Silah Timi birimi konuşlandır."
+  ],
+  "unit_adm_datasmith_standard_default_description": [
+   "78c73efa",
+   "• <indent=3%>Yapı inşa eder</indent>\n• <indent=3%>Onarım yapabilir</indent>\n• <indent=3%>Zırhlı Nöbetçilere bağlanabilir</indent>"
+  ],
+  "unit_adm_datasmith_standard_default_name": [
+   "42a2a318",
+   "Teknorahip Makinist"
+  ],
+  "unit_adm_dunecrawler_daedalus_name": [
+   "8f38aee6",
+   "Leman Russ"
+  ],
+  "unit_adm_dunecrawler_eradicbeamer_default_name": [
+   "8f38aee6",
+   "Leman Russ"
+  ],
+  "unit_adm_dunecrawler_neutronlaser_name": [
+   "8f38aee6",
+   "Leman Russ"
+  ],
+  "unit_adm_electropriest_gauntlets_default_name": [
+   "c573b27c",
+   "Ogrynler"
+  ],
+  "unit_adm_ironstrider_cognisauto_default_name": [
+   "1f73498e",
+   "Keşif Nöbetçisi"
+  ],
+  "unit_adm_ironstrider_cognislas_name": [
+   "1f73498e",
+   "Keşif Nöbetçisi"
+  ],
+  "unit_adm_kastelan_hvyphosphor_name": [
+   "f313fa2d",
+   "Zırhlı Nöbetçiler"
+  ],
+  "unit_adm_kastelan_incencomb_default_name": [
+   "f313fa2d",
+   "Zırhlı Nöbetçiler"
+  ],
+  "unit_adm_katabreach_hvyarcrifle_default_name": [
+   "df5bc1a8",
+   "Ağır Silah Timleri"
+  ],
+  "unit_adm_katadestroy_gravcannon_default_name": [
+   "89a37327",
+   "Kasrkin"
+  ],
+  "unit_adm_knightcastellan_standard_default_name": [
+   "17b1d4c0",
+   "Belakılıcı"
+  ],
+  "unit_adm_sicarian_blades_default_name": [
+   "2795191b",
+   "Çetin Süvariler"
+  ],
+  "unit_adm_skimarshaluniq_default_description": [
+   "2d7d86db",
+   "• <indent=3%>Ön cephe lideridir</indent>\n• <indent=3%>Müttefik birimleri güçlendirir</indent>\n• <indent=3%>Yanında Cadialı eşlikçileri bulunur</indent>"
+  ],
+  "unit_adm_skimarshaluniq_default_name": [
+   "bd2ea584",
+   "Lort General"
+  ],
+  "unit_adm_skiranger_galvrifle_default_name": [
+   "84243261",
+   "Cadialı Piyade Müfrezesi"
+  ],
+  "unit_adm_skivanguard_radium_default_name": [
+   "445e9c1d",
+   "Cadia Şok Birlikleri"
+  ],
+  "unit_adm_skorpius_belleroscannon_default_name": [
+   "105c22ac",
+   "Rogal Dorn Savaş Tankı"
+  ],
+  "unit_adm_skorpius_ferrumitecannon_name": [
+   "105c22ac",
+   "Rogal Dorn Savaş Tankı"
+  ],
+  "unit_adm_tchnoarchuniq_default_name": [
+   "68ae09a0",
+   "Primaris Ruhsezer"
+  ],
+  "unit_adm_tchnoarchuniq_mechadendrites_name": [
+   "68ae09a0",
+   "Primaris Ruhsezer"
+  ],
+  "unit_adm_tchnoarchuniq_phosphorblaster_name": [
+   "68ae09a0",
+   "Primaris Ruhsezer"
+  ],
+  "unit_adm_tchnoarchuniq_plasmacaliv_name": [
+   "68ae09a0",
+   "Primaris Ruhsezer"
+  ],
+  "unit_adm_tchpriestuniq_default_name": [
+   "42a2a318",
+   "Teknorahip Makinist"
+  ],
+  "upg_adm_datasmith_protocol_switch_description": [
+   "aa9ba72c",
+   "Bağlı Zırhlı Nöbetçilerin çatışma protokolünü değiştirir."
+  ],
+  "upg_adm_kastelan_hyvphosphor_3_name": [
+   "32b9ccd3",
+   "İkiz Ağır Bulonatar"
+  ],
+  "upg_adm_listeningpost_description": [
+   "5e62e380",
+   "• <indent=3%>Düşmanın ele geçirmesini önler</indent>\n• <indent=3%>İkmal kazancını artırır</indent>\n• <indent=3%>Vox Ağı'nı güçlendirir</indent>"
+  ],
+  "upg_adm_listeningpost_name": [
+   "b9b88332",
+   "Dinleme Karakolu I"
+  ],
+  "upg_adm_listeningpost_upgrade1_description": [
+   "b0194f11",
+   "• <indent=3%>Bu yapıya silah ekler</indent>\n• <indent=3%>İkmal kazancını artırır</indent>\n• <indent=3%>Vox Ağı'nı güçlendirir</indent>"
+  ],
+  "upg_adm_listeningpost_upgrade1_name": [
+   "3c6d5290",
+   "Dinleme Karakolu II"
+  ],
+  "upg_adm_listeningpost_upgrade2_description": [
+   "aecd3fe2",
+   "• <indent=3%>Yapının silahını geliştirir</indent>\n• <indent=3%>İkmal kazancını artırır</indent>\n• <indent=3%>Vox Ağı'nı güçlendirir</indent>"
+  ],
+  "upg_adm_listeningpost_upgrade2_name": [
+   "ebc99ea5",
+   "Dinleme Karakolu III"
+  ],
+  "upg_adm_powergenerator1_description": [
+   "b7177210",
+   "• <indent=3%>Güç Nodu'nu geliştirir</indent>\n• <indent=3%>Güç kazancını artırır</indent>\n• <indent=3%>Vox Ağı'nı güçlendirir</indent>"
+  ],
+  "upg_adm_powergenerator1_name": [
+   "817f4f12",
+   "Plazma Jeneratörü"
+  ],
+  "upg_adm_powergenerator2_description": [
+   "b7177210",
+   "• <indent=3%>Güç Nodu'nu geliştirir</indent>\n• <indent=3%>Güç kazancını artırır</indent>\n• <indent=3%>Vox Ağı'nı güçlendirir</indent>"
+  ],
+  "upg_adm_powergenerator2_name": [
+   "817f4f12",
+   "Plazma Jeneratörü"
+  ],
+  "upg_adm_powergenerator3_description": [
+   "b7177210",
+   "• <indent=3%>Güç Nodu'nu geliştirir</indent>\n• <indent=3%>Güç kazancını artırır</indent>\n• <indent=3%>Vox Ağı'nı güçlendirir</indent>"
+  ],
+  "upg_adm_powergenerator3_name": [
+   "817f4f12",
+   "Plazma Jeneratörü"
+  ],
+  "upg_adm_skimarshaluniq_statboost_addcharges_description": [
+   "55d2bb30",
+   "<b>Birinci Sıra, Ateş!</b> kabiliyetinin maksimum kullanım sayısını artırır."
+  ],
+  "upg_adm_skimarshaluniq_statboost_name": [
+   "138da791",
+   "Birinci Sıra, Ateş!"
+  ],
+  "upg_adm_skimarshaluniq_weapon_default_name": [
+   "657c2e5c",
+   "Bilek Bulonatarı"
+  ],
+  "upg_adm_skimarshaluniq_weapon_tasergoad_description": [
+   "9c4c7128",
+   "• <indent=3%>Tüm mesafelerde kullanışlıdır</indent>\n• <indent=3%>Piyadelere karşı etkilidir</indent>\n• <indent=3%><b>Bilek Bulonatarı</b>'na kıyasla artırılmış hasar verir</indent>"
+  ],
+  "upg_adm_turretsmall_cognishvystubber_name": [
+   "a9e98bca",
+   "Kavral Ağır Bulonatarlar"
+  ],
+  "upg_adm_unit_adddatasmith_description": [
+   "81bfc22c",
+   "Bu türdeki her birime bir Teknorahip Makinist ekler ve maksimum canı artırır."
+  ]
+ }
+}

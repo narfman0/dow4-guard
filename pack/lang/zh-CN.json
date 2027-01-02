@@ -1,0 +1,893 @@
+{
+ "_comment": "Translation into zh-CN, made by machine; corrections are welcome. See docs/pack-authoring.md of dow4-factions, \"Other languages\".",
+ "own": {
+  "Imperial Guard": "帝国卫队",
+  "Lord General": "领主将军",
+  "Commander of the regiment, with a plasma gunner bodyguard.": "兵团指挥官，由一名等离子枪手贴身护卫。",
+  "Primaris Psyker": "首席灵能者",
+  "Sanctioned battle psyker who throws lightning.": "可投射闪电的受许可战斗灵能者。",
+  "Command": "指挥力",
+  "Orders reach further with every Vox Relay and building the regiment holds.": "兵团每拥有一座音阵中继站或建筑，命令就能传得更远。",
+  "Cadian Castellan": "卡迪亚堡主",
+  "Regimental officer with a plasma pistol and chainsword. Joins a Cadian squad and spurs it on.": "配备等离子手枪与链锯剑的兵团军官。可加入卡迪亚小队并激励其前进。",
+  "Officer": "军官",
+  "Commissar": "政委",
+  "Political officer. Joins a Cadian squad and keeps it in the fight.": "政治军官。可加入卡迪亚小队，使其坚持战斗。",
+  "Chimera": "奇美拉运输车",
+  "Tracked carrier with a multilaser. It carries one squad on foot, an officer with it included; nobody shoots from inside.": "配备多管激光炮的履带运输车。可搭载一个徒步小队及其附编军官；车内人员无法射击。",
+  "Light vehicle": "轻型载具",
+  "Ten Cadians with lasguns. Cheap, steady line infantry; plasma guns deal with armour.": "十名配备激光枪的卡迪亚士兵。廉价可靠的前线步兵；等离子枪可对付装甲单位。",
+  "Twenty Cadians. Weak one by one, strong in a volley. Grenade launchers break up crowds.": "二十名卡迪亚士兵。单兵薄弱，齐射强大。榴弹发射器可击散成群敌人。",
+  "Cavalry with hunting lances. Fast, hits hard in the charge, dies if it stays.": "手持狩猎骑枪的骑兵。速度快，冲锋威力强，久战则亡。",
+  "Huge abhumans who hold the line in close combat.": "在近战中坚守战线的巨型亚人。",
+  "Raises the regiment's buildings and repairs vehicles.": "建造兵团建筑并维修载具。",
+  "Pair of Sentinels with plasma cannons.": "两台配备等离子炮的哨兵。",
+  "Crew-served heavy bolters, or lascannons against tanks.": "由班组操作的重型爆矢枪，或用于对付坦克的激光炮。",
+  "Elite storm troops with hot-shot weapons.": "配备热射武器的精锐风暴兵。",
+  "Light walker for scouting, with a multilaser or a missile launcher.": "用于侦察的轻型行者，配备多管激光炮或导弹发射器。",
+  "Main battle tank of the Guard. Can be refitted as a Vanquisher or a Hydra.": "帝国卫队的主战坦克。可改装为征服者型或九头蛇。",
+  "Heavy battle tank with the Oppressor cannon and a gatling cannon.": "配备压制者加农炮与加特林炮的重型主战坦克。",
+  "Self-propelled Earthshaker cannon. Long reach, helpless up close.": "自行式撼地炮。射程极远，近距离则毫无自保之力。",
+  "Super-heavy tank with eleven barrels.": "拥有十一根炮管的超重型坦克。",
+  "Void Shield Generator": "虚空护盾发生器",
+  "First Rank, Fire!": "第一排，开火！",
+  "Unlocks the <b>Full Ogryn Squad</b> Wargear for Ogryns.": "为欧格林解锁<b>满编欧格林小队</b>战甲。",
+  "Unlocks the <b>Expanded Sentinel Squadron</b> Wargear for Armoured Sentinels.": "为装甲哨兵解锁<b>扩编哨兵中队</b>战甲。",
+  "Unlocks the <b>Full Sentinel Squadron</b> Wargear for Armoured Sentinels.": "为装甲哨兵解锁<b>满编哨兵中队</b>战甲。",
+  "Unlocks the <b>Reinforced Rider Squadron</b> Wargear for Rough Riders.": "为莽骑兵解锁<b>加强骑兵中队</b>战甲。",
+  "Unlocks the <b>Full Rider Squadron</b> Wargear for Rough Riders.": "为莽骑兵解锁<b>满编骑兵中队</b>战甲。",
+  "Increases maximum HP and unlocks the <b>Reinforced Ogryn Squad</b> Wargear for Ogryns.": "增加欧格林的最大生命值，并解锁<b>加强欧格林小队</b>战甲。",
+  "Unlocks this Wargear:\n• <indent=3%><b>Reinforced Platoon</b> for Cadian Infantry Platoons</indent>\n• <indent=3%><b>Reinforced Squad</b> for Cadian Shock Troops</indent>": "解锁此战甲：\n• <indent=3%><b>加强步兵排</b>，用于卡迪亚步兵排</indent>\n• <indent=3%><b>加强小队</b>，用于卡迪亚突击军</indent>",
+  "Unlocks this Wargear:\n• <indent=3%><b>Full Platoon</b> for Cadian Infantry Platoons</indent>\n• <indent=3%><b>Full Squad</b> for Cadian Shock Troops</indent>": "解锁此战甲：\n• <indent=3%><b>满编步兵排</b>，用于卡迪亚步兵排</indent>\n• <indent=3%><b>满编小队</b>，用于卡迪亚突击军</indent>",
+  "Unlocks this Wargear:\n• <indent=3%><b>Second Gun Crew</b> for Heavy Weapons Teams</indent>\n• <indent=3%><b>Reinforced Kasrkin Squad</b> for Kasrkin</indent>": "解锁此战甲：\n• <indent=3%><b>第二炮组</b>，用于重武器小组</indent>\n• <indent=3%><b>加强卡斯尔金小队</b>，用于卡斯尔金</indent>",
+  "Unlocks this Wargear:\n• <indent=3%><b>Full Gun Battery</b> for Heavy Weapons Teams</indent>\n• <indent=3%><b>Full Kasrkin Squad</b> for Kasrkin</indent>": "解锁此战甲：\n• <indent=3%><b>满编炮组</b>，用于重武器小组</indent>\n• <indent=3%><b>满编卡斯尔金小队</b>，用于卡斯尔金</indent>",
+  "Utility Structure": "辅助建筑",
+  "Commander": "指挥官",
+  "Provides greater benefits to structures within the Vox Network.\n\nUnlocks research:\n• <indent=3%>Forward Observers</indent>\n• <indent=3%>Enginseer Detachment I</indent>\n• <indent=3%>Reinforced Squads</indent>\n• <indent=3%>Reinforced Heavy Teams</indent>\n• <indent=3%>Veteran Regiments</indent>\n• <indent=3%>Prefabricated Defences</indent>": "为音阵网络内的建筑提供更大增益。\n\n解锁研究：\n• <indent=3%>前沿观察员</indent>\n• <indent=3%>工程先知分遣队 I</indent>\n• <indent=3%>加强小队</indent>\n• <indent=3%>加强重武器小组</indent>\n• <indent=3%>老兵兵团</indent>\n• <indent=3%>预制防御设施</indent>",
+  "Provides greater benefits to structures within the Vox Network.\n\nUnlocks units:\n• <indent=3%>Ogryns</indent>\n\nUnlocks research:\n• <indent=3%>Efficient Logistics</indent>\n• <indent=3%>Enginseer Detachment II</indent>\n• <indent=3%>Dug In</indent>\n• <indent=3%>Ogryn Ration Bonus</indent>\n• <indent=3%>Full Squads</indent>\n• <indent=3%>Full Heavy Teams</indent>\n• <indent=3%>Full Ogryn Squads</indent>\n• <indent=3%>Reinforced Rider Squadrons</indent>": "为音阵网络内的建筑提供更大增益。\n\n解锁单位：\n• <indent=3%>欧格林</indent>\n\n解锁研究：\n• <indent=3%>高效后勤</indent>\n• <indent=3%>工程先知分遣队 II</indent>\n• <indent=3%>固守壕沟</indent>\n• <indent=3%>欧格林口粮加成</indent>\n• <indent=3%>满编小队</indent>\n• <indent=3%>满编重武器小组</indent>\n• <indent=3%>满编欧格林小队</indent>\n• <indent=3%>加强骑兵中队</indent>",
+  "Provides greater benefits to structures within the Vox Network.\n\nUnlocks structures:\n• <indent=3%>Motor Pool</indent>\n\nUnlocks research:\n• <indent=3%>Enginseer Detachment III</indent>\n• <indent=3%>Full Rider Squadrons</indent>\n• <indent=3%>Full Sentinel Squadrons</indent>\n• <indent=3%>Scout Sentinel Refit</indent>\n• <indent=3%>Expanded Sentinel Squadrons</indent>\n• <indent=3%>Munitorum Repair Crews</indent>": "为音阵网络内的建筑提供更大增益。\n\n解锁建筑：\n• <indent=3%>车辆调配场</indent>\n\n解锁研究：\n• <indent=3%>工程先知分遣队 III</indent>\n• <indent=3%>满编骑兵中队</indent>\n• <indent=3%>满编哨兵中队</indent>\n• <indent=3%>侦查哨兵改装</indent>\n• <indent=3%>扩编哨兵中队</indent>\n• <indent=3%>军务部维修队</indent>",
+  "Frag Grenades": "爆裂手雷",
+  "• <indent=3%>Throw a grenade at target enemy, dealing area damage</indent>\n• <indent=3%>Vehicles are hit with a krak grenade instead</indent>\n• <indent=3%>Negates cover</indent>": "• <indent=3%>朝目标敌人投掷手雷，造成范围伤害</indent>\n• <indent=3%>对载具则改用穿甲手雷</indent>\n• <indent=3%>无视掩体</indent>",
+  "Fresh Recruits": "新兵补充",
+  "Lost members of this squad are replaced one by one over time, at no cost.": "此小队失去的成员会随时间逐一补充，无需费用。",
+  "Suppressing Fire": "压制射击",
+  "Enemies in range move slower and deal less damage for a duration.": "一段时间内降低范围内敌人的移动速度与造成的伤害。",
+  "Storm Assault": "风暴突击",
+  "Increases damage dealt and Armour Penetration for a duration.": "一段时间内提升造成的伤害与穿甲。",
+  "Thick Skulls": "厚颅骨",
+  "Reduces all damage taken by this unit for a duration.": "一段时间内降低此单位受到的所有伤害。",
+  "Lance Charge": "骑枪冲锋",
+  "Charge towards target location, dealing damage to enemies hit and knocking them down.": "朝目标位置冲锋，对击中的敌人造成伤害并将其击倒。",
+  "Target Spotted": "发现目标",
+  "Mark enemies in range, increasing all damage they take for a duration.\n\nSeveral Sentinels do not add up.": "标记范围内的敌人，一段时间内提升其受到的所有伤害。\n\n多台哨兵的效果不叠加。",
+  "Overwatch": "警戒射击",
+  "Increases attack speed for a duration, but reduces movement speed.": "一段时间内提升攻击速度，但降低移动速度。",
+  "Smoke Launchers": "烟雾发射器",
+  "Reduces all damage taken by this vehicle for a duration.": "一段时间内降低此载具受到的所有伤害。",
+  "Earthshaker Salvo": "撼地炮齐射",
+  "Fire a salvo of shells at target enemy, dealing area damage.": "朝目标敌人齐射炮弹，造成范围伤害。",
+  "For Cadia!": "为了卡迪亚！",
+  "Units in range move faster and deal more damage for a duration.": "一段时间内提升范围内单位的移动速度与造成的伤害。",
+  "Lead by Example": "以身作则",
+  "While attached, the squad deals more damage and takes less damage.": "附编时，提升小队造成的伤害，并降低其受到的伤害。",
+  "Stand Fast!": "坚守阵地！",
+  "Units in range take less damage for a duration.": "一段时间内降低范围内单位受到的伤害。",
+  "Iron Discipline": "钢铁纪律",
+  "While attached, the squad resists psychic attacks and status effects.": "附编时，小队可抵抗灵能攻击与状态效果。",
+  "Overcharged Shot": "过充射击",
+  "Fire a supercharged shot at target enemy, dealing area damage.": "朝目标敌人进行超载射击，造成范围伤害。",
+  "Psychic Storm": "灵能风暴",
+  "Damage all enemies in range and stun vehicles for a duration.": "对范围内的所有敌人造成伤害，并使载具瘫痪一段时间。",
+  "Terrifying Visions": "恐怖幻象",
+  "Enemies in range deal less damage for a duration.": "一段时间内降低范围内敌人造成的伤害。",
+  "Open to the Warp": "向亚空间敞开",
+  "Toggle to increase all damage dealt and taken by the Commander.": "切换以提升指挥官造成和受到的所有伤害。",
+  "Hold the Line": "坚守防线",
+  "Reduces all damage taken by this unit.": "降低此单位受到的所有伤害。",
+  "High-Explosive Shell": "高爆炮弹",
+  "Fire a high-explosive shell at target enemy, dealing area damage.": "朝目标敌人发射高爆炮弹，造成范围伤害。",
+  "Hunter-Killer Missiles": "猎杀导弹",
+  "Fire hunter-killer missiles at target enemy, dealing heavy damage.": "朝目标敌人发射猎杀导弹，造成大量伤害。",
+  "Fire the Oppressor cannon at target enemy, dealing heavy damage.": "朝目标敌人发射压制者加农炮，造成大量伤害。",
+  "Outriders": "先遣者",
+  "This unit is invisible to enemies until it attacks, captures, or moves within detection range of an enemy.\n\nTakes reduced ranged damage when detected.": "此单位在攻击、占领或进入敌人的侦测范围之前，敌人无法看见。\n\n被检测到时降低受到的远程伤害。",
+  "• <indent=3%>Sanctioned battle psyker</indent>\n• <indent=3%>Lengthens a squad's range</indent>\n• <indent=3%>Can reveal Fog of War</indent>": "• <indent=3%>受许可的战斗灵能者</indent>\n• <indent=3%>可延长小队的射程</indent>\n• <indent=3%>可揭开战争迷雾</indent>",
+  "• <indent=3%>Sanctioned battle psyker</indent>\n• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Can reveal Fog of War</indent>": "• <indent=3%>受许可的战斗灵能者</indent>\n• <indent=3%>远近距离效果皆佳</indent>\n• <indent=3%>可揭开战争迷雾</indent>",
+  "Battle Tank": "主战坦克",
+  "Tank Hunter": "坦克猎手",
+  "Anti-Aircraft Tank": "防空坦克",
+  "Super-Heavy Tank": "超重型坦克",
+  "Heavy Walkers": "重型行者",
+  "Artillery": "火炮",
+  "Increases the range of Spotter Vision.": "提升观察员视野的范围。",
+  "Spotter Vision Range": "观察员视野范围",
+  "Vox Relay Production Costs": "音阵中继站生产成本",
+  "Witchfire": "巫火",
+  "First Rank, Fire!: Extra Charges": "第一排，开火！：额外次数",
+  "Wrist Plasma Gun": "腕载等离子枪",
+  "Warp Lash": "亚空间鞭笞",
+  "Warp Lance": "亚空间长矛",
+  "Flamers and Plasma Guns": "火焰喷射器与等离子枪",
+  "Plasma Guns and Flamers": "等离子枪与火焰喷射器",
+  "Oppressor Cannon Shot": "压制者加农炮射击",
+  "Full Ogryn Squads": "满编欧格林小队",
+  "Ride Through": "纵马突破",
+  "Expanded Sentinel Squadron (Missiles)": "扩编哨兵中队(导弹)",
+  "Lightning Claw": "闪电爪",
+  "Reinforced Squads": "加强小队",
+  "Full Squads": "满编小队",
+  "Reinforced Heavy Teams": "加强重武器小组",
+  "Full Heavy Teams": "满编重武器小组",
+  "Command Squad": "指挥小队",
+  "Wrist Storm Bolter": "腕载风暴爆矢枪",
+  "Melta Cutter": "热熔切割器",
+  "Ogryn Ration Bonus": "欧格林口粮加成",
+  "Prescience": "预知",
+  "Wrist Bolter": "腕载爆矢枪",
+  "Vox Booster": "音阵增幅器",
+  "Prefabricated Defences": "预制防御设施",
+  "Barracks Mobilisation": "兵营动员",
+  "Aimed Volleys": "瞄准齐射",
+  "Veteran Instructors": "老兵教官",
+  "Servo-Skull": "伺服头骨",
+  "Change Orders": "变更命令",
+  "Force Staff": "力场杖",
+  "Laspistol": "激光手枪",
+  "Heavy Bolter Emplacement": "重型爆矢枪炮位",
+  "Expanded Sentinel Squadrons": "扩编哨兵中队",
+  "Full Sentinel Squadrons": "满编哨兵中队",
+  "Reinforced Rider Squadrons": "加强骑兵中队",
+  "Full Rider Squadrons": "满编骑兵中队",
+  "Scout Sentinel Refit": "侦查哨兵改装",
+  "Penetrator Rounds": "穿甲弹药",
+  "Larger Command Squad": "扩编指挥小队",
+  "Lascannon Emplacement": "激光炮炮位",
+  "Sentinel Deployment": "哨兵部署",
+  "Cadian Conditioning": "卡迪亚训练",
+  "Heavy Weapons Mobilisation": "重武器动员",
+  "Munitorum Repair Crews": "军务部维修队",
+  "Plasma Emplacement": "等离子炮位",
+  "Improved Repairs": "强化维修",
+  "Kasrkin and Heavy Weapons Refit": "卡斯尔金与重武器改装",
+  "Attach Enginseer": "附编工程先知",
+  "Void Shield": "虚空护盾",
+  "Warp Flame": "亚空间之焰",
+  "Gun Platform Drop": "炮台空投",
+  "Full Ogryn Squad": "满编欧格林小队",
+  "Haywire Grenade": "电磁手雷",
+  "Rough Rider Lances": "莽骑兵骑枪",
+  "Leman Russ Vanquisher": "征服者型黎曼鲁斯坦克",
+  "Heavy Flamer Emplacement": "重型火焰喷射器炮位",
+  "Leman Russ Battle Cannon": "黎曼鲁斯坦克主战炮",
+  "Vanquisher Cannon": "征服者加农炮",
+  "Reinforced Ogryn Squad": "加强欧格林小队",
+  "Lascannon": "激光炮",
+  "Kasrkin Flamers": "卡斯尔金火焰喷射器",
+  "Command Vox": "指挥音阵",
+  "Oppressor Cannon": "压制者加农炮",
+  "Iron Will": "钢铁意志",
+  "Motor Pool Uplink": "车辆调配场上行链路",
+  "Basilisk": "石化蜥蜴自行火炮",
+  "Voice of Command": "指挥之声",
+  "Leman Russ Reinforcements": "黎曼鲁斯坦克援军",
+  "Full Kasrkin Squad": "满编卡斯尔金小队",
+  "Listening Post Reinforcement": "加固监听哨",
+  "Full Squad": "满编小队",
+  "Plasma Gun": "等离子枪",
+  "Earthshaker Cannon": "撼地炮",
+  "Warp-Charged Strikes": "亚空间充能打击",
+  "Multilaser": "多管激光炮",
+  "Sentinel Missile Launcher I": "哨兵导弹发射器 I",
+  "Sentinel Missile Launcher II": "哨兵导弹发射器 II",
+  "Sentinel Missile Launcher": "哨兵导弹发射器",
+  "Full Gun Battery": "满编炮组",
+  "Reinforced Kasrkin Squad": "加强卡斯尔金小队",
+  "Listening Post Mk II": "监听哨改良型 II",
+  "Listening Post Mk III": "监听哨改良型 III",
+  "Reinforced Squad": "加强小队",
+  "Vehicle Repair Crews": "载具维修队",
+  "Missile Launcher": "导弹发射器",
+  "Second Gun Crew": "第二炮组",
+  "Full Platoon": "满编步兵排",
+  "Conscription": "征兵",
+  "Veteran Regiments": "老兵兵团",
+  "Hydra": "九头蛇防空坦克",
+  "Hydra Autocannons": "九头蛇自动炮",
+  "Full Sentinel Squadron": "满编哨兵中队",
+  "Kasrkin Plasma Guns": "卡斯尔金等离子枪",
+  "Full Rider Squadron": "满编骑兵中队",
+  "Reinforced Platoon": "加强步兵排",
+  "Repairs": "维修",
+  "Earthshaker Barrage": "撼地炮弹幕",
+  "Expanded Sentinel Squadron": "扩编哨兵中队",
+  "Reinforced Rider Squadron": "加强骑兵中队",
+  "Not One Step Back": "绝不后退一步",
+  "Baneblade Deployment": "毒刃超重型坦克部署",
+  "Plasma Cannon": "等离子炮",
+  "Grenade Launcher": "榴弹发射器",
+  "Cadian Marksmanship": "卡迪亚枪法",
+  "Spotter Accuracy": "观察员精准度",
+  "Munitorum Efficiency": "军务部效率",
+  "Flak Armour": "防弹护甲",
+  "Vehicle Armour Plating": "载具装甲板",
+  "Void Shield Recharge": "虚空护盾充能",
+  "Baneblade": "毒刃超重型坦克",
+  "Hot-Shot Power Packs": "热射能量背包",
+  "Enginseer Detachment I": "工程先知分遣队 I",
+  "Enginseer Detachment II": "工程先知分遣队 II",
+  "Enginseer Detachment III": "工程先知分遣队 III",
+  "Vox Network Bonus": "音阵网络加成",
+  "Field Repair": "战地维修",
+  "Plasma Generator I": "等离子发电机 I",
+  "Plasma Generator II": "等离子发电机 II",
+  "Plasma Generator III": "等离子发电机 III",
+  "Dug In": "固守壕沟",
+  "Spotter Range": "观察员范围",
+  "Rapid Mobilisation": "快速动员",
+  "Vox Relay Plating": "音阵中继站装甲",
+  "Efficient Logistics": "高效后勤",
+  "Ogryns": "欧格林",
+  "Techpriest Enginseer": "技术神甫工程先知",
+  "Plasma Generator": "等离子发电机",
+  "Headquarters Auspex": "总部占卜仪",
+  "Battle Hymns": "战斗圣歌",
+  "Listening Post": "监听哨",
+  "Smoke Barrage": "烟雾弹幕",
+  "Listening Posts": "监听哨",
+  "Cadian Shock Troops": "卡迪亚突击军",
+  "Kasrkin": "卡斯尔金",
+  "Scout Sentinel": "侦查哨兵",
+  "Leman Russ": "黎曼鲁斯坦克",
+  "Valkyrie Transport": "女武神运输机",
+  "Forward Observers": "前沿观察员",
+  "Heavy Weapons Team": "重武器小组",
+  "Infantry Barracks": "步兵兵营",
+  "Tactica Control": "战术控制中心",
+  "Motor Pool": "车辆调配场",
+  "Mars Pattern Command": "火星型指挥部",
+  "Large Void Shield Generator": "大型虚空护盾发生器",
+  "Bayonet Drill": "刺刀训练",
+  "Vox Relay Range": "音阵中继站范围",
+  "Vehicle Weapon Calibration": "载具武器校准",
+  "Weapon Emplacement": "武器炮位",
+  "Cadian Infantry Platoon": "卡迪亚步兵排",
+  "Headquarters Void Shield": "总部虚空护盾",
+  "Vox Relay Boost": "音阵中继站增幅",
+  "Rough Riders": "莽骑兵",
+  "Armoured Sentinels": "装甲哨兵",
+  "Rogal Dorn Battle Tank": "罗格多恩主战坦克",
+  "Power Node": "电力节点",
+  "Vox Relay": "音阵中继站",
+  "Regimental Command": "兵团指挥部",
+  "8th Cadian": "卡迪亚第 8 团",
+  "101st Vendoland": "文多兰第 101 团",
+  "110th Cadian": "卡迪亚第 110 团",
+  "180th Cadian": "卡迪亚第 180 团",
+  "31st Harakoni Warhawks": "哈拉科尼战鹰第 31 团",
+  "412th Cadian": "卡迪亚第 412 团",
+  "51st Coronana Grenadiers": "科罗纳纳掷弹兵第 51 团",
+  "252nd Kauravan Conservator": "考拉瓦保护者第 252 团",
+  "Rough Rider": "莽骑兵",
+  "Rough Rider Sergeant": "莽骑兵军士",
+  "Ogryn": "欧格林",
+  "Kasrkin Plasma": "卡斯尔金(等离子枪)",
+  "Kasrkin Flamer": "卡斯尔金(火焰喷射器)",
+  "Heavy Bolter Team": "重型爆矢枪小组",
+  "Lascannon Team": "激光炮小组",
+  "Enginseer": "工程先知",
+  "General": "领主将军",
+  "Psyker": "灵能者",
+  "Headquarters": "总部",
+  "Barracks": "兵营",
+  "Tactica": "战术控制中心",
+  "Mars Pattern": "火星型指挥部",
+  "Shield": "护盾发生器",
+  "Shield Large": "大型护盾发生器",
+  "Delivery": "运输机",
+  "Listening Post 2": "监听哨 2",
+  "Listening Post 3": "监听哨 3",
+  "Generator": "发电机",
+  "Turret": "炮台",
+  "Turret Lascannon": "激光炮炮台",
+  "Turret Plasma": "等离子炮台",
+  "Turret Flamer": "喷火炮台"
+ },
+ "borrowed": {
+  "abi_adm_datasmith_protocol_switch_attached_condition_failed": [
+   "b3b854bc",
+   "需要附编单位：装甲哨兵"
+  ],
+  "bdg_adm_hq_s1_description": [
+   "c8fe020d",
+   "• <indent=3%>生产基本步兵</indent>\n• <indent=3%>生产指挥官</indent>\n• <indent=3%>创建音阵网络</indent>"
+  ],
+  "bdg_adm_hq_s1_name": [
+   "44de8c6f",
+   "兵团指挥部"
+  ],
+  "bdg_adm_katadelivery_s1_name": [
+   "df5bc1a8",
+   "重武器小组"
+  ],
+  "bdg_adm_listeningpost_s1_description": [
+   "a30d890b",
+   "• <indent=3%>提供军备</indent>\n• <indent=3%>防止敌人占领</indent>\n• <indent=3%>强化音阵网络</indent>"
+  ],
+  "bdg_adm_listeningpost_s1_name": [
+   "b9b88332",
+   "监听哨 I"
+  ],
+  "bdg_adm_listeningpost_s2_description": [
+   "546eaca4",
+   "• <indent=3%>提供军备</indent>\n• <indent=3%>装备重型爆矢枪</indent>\n• <indent=3%>强化音阵网络</indent>"
+  ],
+  "bdg_adm_listeningpost_s2_name": [
+   "3c6d5290",
+   "监听哨 II"
+  ],
+  "bdg_adm_listeningpost_s3_description": [
+   "c30b4f27",
+   "• <indent=3%>提供军备</indent>\n• <indent=3%>装备双联重型爆矢枪</indent>\n• <indent=3%>强化音阵网络</indent>"
+  ],
+  "bdg_adm_listeningpost_s3_name": [
+   "ebc99ea5",
+   "监听哨 III"
+  ],
+  "bdg_adm_powergenerator_s1_description": [
+   "a902b308",
+   "• <indent=3%>提供额外电力</indent>\n• <indent=3%>耐力低</indent>\n• <indent=3%>强化音阵网络</indent>"
+  ],
+  "bdg_adm_powergenerator_s1_name": [
+   "817f4f12",
+   "等离子发电机"
+  ],
+  "bdg_adm_production1_s1_description": [
+   "36e48636",
+   "• <indent=3%>生产卡迪亚单位</indent>\n• <indent=3%>提供研究</indent>\n• <indent=3%>强化音阵网络</indent>"
+  ],
+  "bdg_adm_production1_s1_name": [
+   "510f9f3d",
+   "步兵兵营"
+  ],
+  "bdg_adm_production2_s1_description": [
+   "b596c30f",
+   "• <indent=3%>生产兵团支援单位</indent>\n• <indent=3%>提供研究</indent>\n• <indent=3%>强化音阵网络</indent>"
+  ],
+  "bdg_adm_production2_s1_name": [
+   "9205f05e",
+   "战术控制中心"
+  ],
+  "bdg_adm_production3_s1_description": [
+   "4b1d60e6",
+   "• <indent=3%>生产载具</indent>\n• <indent=3%>提供研究</indent>\n• <indent=3%>强化音阵网络</indent>"
+  ],
+  "bdg_adm_production3_s1_name": [
+   "07154a22",
+   "车辆调配场"
+  ],
+  "bdg_adm_production4_s1_description": [
+   "017db054",
+   "• <indent=3%>部署毒刃超重型坦克</indent>\n• <indent=3%>可以在视野范围内的任意位置部署</indent>\n• <indent=3%>部署前造成范围伤害</indent>"
+  ],
+  "bdg_adm_production4_s1_name": [
+   "b5936e27",
+   "火星型指挥部"
+  ],
+  "bdg_adm_pylon_s1_description": [
+   "6b4301ce",
+   "• <indent=3%>延伸音阵网络</indent>\n• <indent=3%>强化音阵网络</indent>\n• <indent=3%>耐力低</indent>"
+  ],
+  "bdg_adm_pylon_s1_name": [
+   "47e2ba72",
+   "音阵中继站"
+  ],
+  "bdg_adm_pylon_s1_networked_name": [
+   "47e2ba72",
+   "音阵中继站"
+  ],
+  "bdg_adm_shieldlarge_s1_description": [
+   "b166cc5a",
+   "• <indent=3%>抵销所有来袭的远程攻击</indent>\n• <indent=3%>远程攻击会减少护盾强度</indent>\n• <indent=3%>强化音阵网络</indent>"
+  ],
+  "bdg_adm_shieldlarge_s1_name": [
+   "e5e3dc36",
+   "大型虚空护盾发生器"
+  ],
+  "bdg_adm_shieldsmall_s1_description": [
+   "62912754",
+   "• <indent=3%>降低驻防者受到的远程伤害</indent>\n• <indent=3%>吸收驻防者受到的近战伤害</indent>\n• <indent=3%>强化音阵网络</indent>"
+  ],
+  "bdg_adm_shieldsmall_s1_name": [
+   "c135b458",
+   "虚空护盾发生器"
+  ],
+  "bdg_adm_turretsmall_cognisflamer_s1_description": [
+   "38142433",
+   "• <indent=3%>对轻装甲单位效果极佳</indent>\n• <indent=3%>造成范围伤害</indent>\n• <indent=3%>强化音阵网络</indent>"
+  ],
+  "bdg_adm_turretsmall_cognisflamer_s1_name": [
+   "cab73f24",
+   "重型爆矢枪炮位"
+  ],
+  "bdg_adm_turretsmall_cognisflamer_strat_s1_description": [
+   "38142433",
+   "• <indent=3%>对轻装甲单位效果极佳</indent>\n• <indent=3%>造成范围伤害</indent>\n• <indent=3%>强化音阵网络</indent>"
+  ],
+  "bdg_adm_turretsmall_cognisflamer_strat_s1_name": [
+   "cab73f24",
+   "重型爆矢枪炮位"
+  ],
+  "bdg_adm_turretsmall_cognishvystubber_s1_description": [
+   "7ece3879",
+   "• <indent=3%>对轻装甲单位效果佳</indent>\n• <indent=3%>射速高</indent>\n• <indent=3%>强化音阵网络</indent>"
+  ],
+  "bdg_adm_turretsmall_cognishvystubber_s1_name": [
+   "cab73f24",
+   "重型爆矢枪炮位"
+  ],
+  "bdg_adm_turretsmall_cognishvystubber_strat_s1_description": [
+   "7ece3879",
+   "• <indent=3%>对轻装甲单位效果佳</indent>\n• <indent=3%>射速高</indent>\n• <indent=3%>强化音阵网络</indent>"
+  ],
+  "bdg_adm_turretsmall_cognishvystubber_strat_s1_name": [
+   "cab73f24",
+   "重型爆矢枪炮位"
+  ],
+  "bdg_adm_turretsmall_cognislascannon_s1_description": [
+   "9dfb9caa",
+   "• <indent=3%>对载具效果极佳</indent>\n• <indent=3%>射速低</indent>\n• <indent=3%>强化音阵网络</indent>"
+  ],
+  "bdg_adm_turretsmall_cognislascannon_s1_name": [
+   "cab73f24",
+   "重型爆矢枪炮位"
+  ],
+  "bdg_adm_turretsmall_cognislascannon_strat_s1_description": [
+   "9dfb9caa",
+   "• <indent=3%>对载具效果极佳</indent>\n• <indent=3%>射速低</indent>\n• <indent=3%>强化音阵网络</indent>"
+  ],
+  "bdg_adm_turretsmall_cognislascannon_strat_s1_name": [
+   "cab73f24",
+   "重型爆矢枪炮位"
+  ],
+  "bdg_adm_turretsmall_plasmaculverin_s1_description": [
+   "61351254",
+   "• <indent=3%>对重装甲单位效果佳</indent>\n• <indent=3%>命中率高</indent>\n• <indent=3%>强化音阵网络</indent>"
+  ],
+  "bdg_adm_turretsmall_plasmaculverin_s1_name": [
+   "cab73f24",
+   "重型爆矢枪炮位"
+  ],
+  "bdg_adm_turretsmall_plasmaculverin_strat_s1_description": [
+   "61351254",
+   "• <indent=3%>对重装甲单位效果佳</indent>\n• <indent=3%>命中率高</indent>\n• <indent=3%>强化音阵网络</indent>"
+  ],
+  "bdg_adm_turretsmall_plasmaculverin_strat_s1_name": [
+   "cab73f24",
+   "重型爆矢枪炮位"
+  ],
+  "noosphere_network_menu_title": [
+   "348cc07b",
+   "音阵网络强度"
+  ],
+  "rec_adm_build_production1": [
+   "fbf5b535",
+   "建造步兵兵营"
+  ],
+  "rec_adm_build_production1_plain": [
+   "fa76f050",
+   "建造以生产卡迪亚单位"
+  ],
+  "rec_adm_build_production2": [
+   "f2012380",
+   "建造战术控制中心"
+  ],
+  "rec_adm_build_production2_plain": [
+   "eb96ad8b",
+   "建造以生产兵团支援单位"
+  ],
+  "rec_adm_build_production3": [
+   "99f1a16e",
+   "建造车辆调配场"
+  ],
+  "rec_adm_build_production4": [
+   "c15f4002",
+   "有火星型指挥部可用"
+  ],
+  "rec_adm_build_production4_plain": [
+   "7e3129db",
+   "部署以生产毒刃超重型坦克"
+  ],
+  "rec_adm_noosphere_network": [
+   "8380671c",
+   "建立音阵网络"
+  ],
+  "rec_adm_noosphere_network_plain": [
+   "605b4de3",
+   "在兵团指挥部附近建造建筑"
+  ],
+  "rec_adm_research_hq": [
+   "97a7b443",
+   "可进行研究：兵团指挥部"
+  ],
+  "rec_adm_research_production1": [
+   "09ba9508",
+   "可进行研究：步兵兵营"
+  ],
+  "rec_adm_research_production2": [
+   "676215c6",
+   "可进行研究：战术控制中心"
+  ],
+  "rec_adm_research_production3": [
+   "8400c37c",
+   "可进行研究：车辆调配场"
+  ],
+  "res_adm_datasmith_free_1_description": [
+   "36eca93e",
+   "只要场上的技术神甫工程先知不超过 2 名，即可免费快速生产。"
+  ],
+  "res_adm_datasmith_free_2_description": [
+   "fb0bcfde",
+   "只要场上的技术神甫工程先知不超过 4 名，即可免费快速生产。"
+  ],
+  "res_adm_datasmith_free_3_description": [
+   "0d5a8cfe",
+   "只要场上的技术神甫工程先知不超过 8 名，即可免费快速生产。"
+  ],
+  "res_adm_fortification_price_reduction_description": [
+   "e5bc61e4",
+   "降低下列建筑的生产成本：\n• <indent=3%>音阵中继站</indent>\n• <indent=3%>重型爆矢枪炮位</indent>\n• <indent=3%>虚空护盾发生器</indent>\n• <indent=3%>大型虚空护盾发生器</indent>"
+  ],
+  "res_adm_hq_damage_cult_description": [
+   "958c0009",
+   "提升战术控制中心单位造成的所有伤害。"
+  ],
+  "res_adm_hq_damage_skitarii_description": [
+   "3d7e40c2",
+   "提升步兵兵营与车辆调配场单位造成的所有伤害。"
+  ],
+  "res_adm_moremodels_electropriest_upgrade2_description": [
+   "948ded10",
+   "为欧格林解锁<b>武力增强 II</b> 战甲。"
+  ],
+  "res_adm_moremodels_kastelan_upgrade1_description": [
+   "ae202b7c",
+   "为装甲哨兵解锁</b>武力增强 I</b> 战甲。"
+  ],
+  "res_adm_moremodels_kastelan_upgrade2_description": [
+   "1f7d93f6",
+   "为装甲哨兵解锁<b>武力增强 II</b> 战甲。"
+  ],
+  "res_adm_moremodels_sicarian_upgrade1_description": [
+   "4f7f77c1",
+   "为莽骑兵解锁<b>武力增强 I</b> 战甲。"
+  ],
+  "res_adm_moremodels_sicarian_upgrade1_name": [
+   "d642c940",
+   "莽骑兵中队扩展"
+  ],
+  "res_adm_moremodels_sicarian_upgrade2_description": [
+   "32fdf962",
+   "为莽骑兵解锁<b>武力增强 II</b> 战甲。"
+  ],
+  "res_adm_moremodels_sicarian_upgrade2_name": [
+   "d277c702",
+   "强化莽骑兵中队扩展"
+  ],
+  "res_adm_production1_ironstrider_buff_description": [
+   "ad9aed7f",
+   "增加侦查哨兵的最大生命值。"
+  ],
+  "res_adm_production1_moremodels_upgrade1_description": [
+   "0fce00d2",
+   "为下列单位解锁<b>武力增强 I</b> 战甲：\n• <indent=3%>卡迪亚步兵排</indent>\n• <indent=3%>卡迪亚突击军</indent>"
+  ],
+  "res_adm_production1_moremodels_upgrade2_description": [
+   "947065cf",
+   "为下列单位解锁<b>武力增强 II</b> 战甲：\n• <indent=3%>卡迪亚步兵排</indent>\n• <indent=3%>卡迪亚突击军</indent>"
+  ],
+  "res_adm_production2_electropriest_buff_description": [
+   "9c92bdb9",
+   "增加欧格林的最大生命值，并解锁<b>武力增强 I</b> 战甲。"
+  ],
+  "res_adm_production2_moremodels_upgrade1_description": [
+   "3842f0d8",
+   "为下列单位解锁<b>武力增强 I</b> 战甲：\n• <indent=3%>重武器小组</indent>\n• <indent=3%>卡斯尔金</indent>"
+  ],
+  "res_adm_production2_moremodels_upgrade2_description": [
+   "c0fb6b3b",
+   "为下列单位解锁<b>武力增强 II</b> 战甲：\n• <indent=3%>重武器小组</indent>\n• <indent=3%>卡斯尔金</indent>"
+  ],
+  "res_adm_selfrepair_basebuilding_description": [
+   "0567fb47",
+   "提升所有建筑的生命值补充速度。\n\n不适用于：\n• <indent=3%>监听哨</indent>\n• <indent=3%>等离子发电机</indent>\n• <indent=3%>虚空护盾发生器</indent>\n• <indent=3%>大型虚空护盾发生器</indent>"
+  ],
+  "res_adm_tank_damage_description": [
+   "59512024",
+   "提升下列单位造成的伤害：\n• <indent=3%>黎曼鲁斯坦克</indent>\n• <indent=3%>罗格多恩主战坦克</indent>"
+  ],
+  "res_adm_veterancy_production2_description": [
+   "5eb54a0b",
+   "技术神甫工程先知生产时初始老兵等级为 3。\n\n战术控制中心生产的所有其他单位初始老兵等级为 1。"
+  ],
+  "tooltip_abi_adm_datasmith_attach_character_content": [
+   "5dfbdb2a",
+   "技术神甫工程先知可附编至装甲哨兵以提升其效能。"
+  ],
+  "tooltip_abi_adm_datasmith_protocol_switch_content": [
+   "aa9ba72c",
+   "切换已附编装甲哨兵的战斗规程。"
+  ],
+  "tooltip_abi_adm_kastelan_protocol_aegis_content": [
+   "a9f5d5dc",
+   "此单位处于机动状态，无法受益于<b>警戒射击</b>。"
+  ],
+  "tooltip_abi_adm_kastelan_protocol_protector_title": [
+   "b1a7f735",
+   "警戒射击"
+  ],
+  "tooltip_abi_adm_skimarshaluniq_statboost_addcharges_content": [
+   "55d2bb30",
+   "提升<b>第一排，开火！</b>能力的最大使用次数。"
+  ],
+  "tooltip_abi_adm_skimarshaluniq_statboost_title": [
+   "138da791",
+   "第一排，开火！"
+  ],
+  "tooltip_noosphere_network_buff_content": [
+   "ca4eb607",
+   "音阵网络内的建筑与单位可获得多种增益。\n\n在网络内建造建筑可提升所获增益。"
+  ],
+  "tooltip_noosphere_network_buff_title": [
+   "7b0a7015",
+   "音阵网络"
+  ],
+  "tooltip_noosphere_network_status_effect_level_0_content": [
+   "50d89b65",
+   "此建筑未连接至音阵网络，无法获得其增益。"
+  ],
+  "tooltip_overview_noosphere_network_buff_content": [
+   "7cac3521",
+   "音阵网络强度越高，网络内建筑与单位获得的增益就越大。\n\n在网络范围内建造建筑可提升网络强度。"
+  ],
+  "tooltip_overview_noosphere_network_buff_level_10_content": [
+   "e55cf5e6",
+   "为音阵网络内的建筑提供更大增益。"
+  ],
+  "tooltip_overview_noosphere_network_buff_level_11_content": [
+   "e55cf5e6",
+   "为音阵网络内的建筑提供更大增益。"
+  ],
+  "tooltip_overview_noosphere_network_buff_level_12_content": [
+   "e55cf5e6",
+   "为音阵网络内的建筑提供更大增益。"
+  ],
+  "tooltip_overview_noosphere_network_buff_level_13_content": [
+   "e55cf5e6",
+   "为音阵网络内的建筑提供更大增益。"
+  ],
+  "tooltip_overview_noosphere_network_buff_level_14_content": [
+   "e55cf5e6",
+   "为音阵网络内的建筑提供更大增益。"
+  ],
+  "tooltip_overview_noosphere_network_buff_level_15_content": [
+   "e55cf5e6",
+   "为音阵网络内的建筑提供更大增益。"
+  ],
+  "tooltip_overview_noosphere_network_buff_level_1_content": [
+   "e55cf5e6",
+   "为音阵网络内的建筑提供更大增益。"
+  ],
+  "tooltip_overview_noosphere_network_buff_level_3_content": [
+   "e55cf5e6",
+   "为音阵网络内的建筑提供更大增益。"
+  ],
+  "tooltip_overview_noosphere_network_buff_level_5_content": [
+   "d1a494dc",
+   "为音阵网络内的建筑提供更大增益。\n\n解锁单位：\n• <indent=3%>侦查哨兵</indent>\n• <indent=3%>装甲哨兵</indent>\n\n解锁建筑：\n• <indent=3%>兵团指挥部</indent>"
+  ],
+  "tooltip_overview_noosphere_network_buff_level_7_content": [
+   "f53d666d",
+   "为音阵网络内的建筑提供更大增益。\n\n解锁单位：\n• <indent=3%>罗格多恩主战坦克</indent>"
+  ],
+  "tooltip_overview_noosphere_network_buff_level_8_content": [
+   "e55cf5e6",
+   "为音阵网络内的建筑提供更大增益。"
+  ],
+  "tooltip_overview_noosphere_network_buff_level_9_content": [
+   "1164ec72",
+   "为音阵网络内的建筑提供更大增益。\n\n解锁建筑：\n• <indent=3%>大型虚空护盾发生器</indent>"
+  ],
+  "tooltip_overview_noosphere_network_buff_title": [
+   "348cc07b",
+   "音阵网络强度"
+  ],
+  "tooltip_strat_adm_knight_castellan_content": [
+   "8f458345",
+   "将一辆毒刃超重型坦克部署至目标位置，着陆前造成范围伤害。"
+  ],
+  "tooltip_strat_adm_reinforce_fortification_content": [
+   "85ff9ca8",
+   "将一个重型爆矢枪炮位和一个重武器小组单位部署至目标位置。"
+  ],
+  "unit_adm_datasmith_standard_default_description": [
+   "78c73efa",
+   "• <indent=3%>建造建筑</indent>\n• <indent=3%>可执行维修</indent>\n• <indent=3%>可附编至装甲哨兵</indent>"
+  ],
+  "unit_adm_datasmith_standard_default_name": [
+   "42a2a318",
+   "技术神甫工程先知"
+  ],
+  "unit_adm_dunecrawler_daedalus_name": [
+   "8f38aee6",
+   "黎曼鲁斯坦克"
+  ],
+  "unit_adm_dunecrawler_eradicbeamer_default_name": [
+   "8f38aee6",
+   "黎曼鲁斯坦克"
+  ],
+  "unit_adm_dunecrawler_neutronlaser_name": [
+   "8f38aee6",
+   "黎曼鲁斯坦克"
+  ],
+  "unit_adm_electropriest_gauntlets_default_name": [
+   "c573b27c",
+   "欧格林"
+  ],
+  "unit_adm_ironstrider_cognisauto_default_name": [
+   "1f73498e",
+   "侦查哨兵"
+  ],
+  "unit_adm_ironstrider_cognislas_name": [
+   "1f73498e",
+   "侦查哨兵"
+  ],
+  "unit_adm_kastelan_hvyphosphor_name": [
+   "f313fa2d",
+   "装甲哨兵"
+  ],
+  "unit_adm_kastelan_incencomb_default_name": [
+   "f313fa2d",
+   "装甲哨兵"
+  ],
+  "unit_adm_katabreach_hvyarcrifle_default_name": [
+   "df5bc1a8",
+   "重武器小组"
+  ],
+  "unit_adm_katadestroy_gravcannon_default_name": [
+   "89a37327",
+   "卡斯尔金"
+  ],
+  "unit_adm_knightcastellan_standard_default_name": [
+   "17b1d4c0",
+   "毒刃超重型坦克"
+  ],
+  "unit_adm_sicarian_blades_default_name": [
+   "2795191b",
+   "莽骑兵"
+  ],
+  "unit_adm_skimarshaluniq_default_description": [
+   "2d7d86db",
+   "• <indent=3%>前线领袖</indent>\n• <indent=3%>增强友方单位</indent>\n• <indent=3%>由卡迪亚士兵随行</indent>"
+  ],
+  "unit_adm_skimarshaluniq_default_name": [
+   "bd2ea584",
+   "领主将军"
+  ],
+  "unit_adm_skiranger_galvrifle_default_name": [
+   "84243261",
+   "卡迪亚步兵排"
+  ],
+  "unit_adm_skivanguard_radium_default_name": [
+   "445e9c1d",
+   "卡迪亚突击军"
+  ],
+  "unit_adm_skorpius_belleroscannon_default_name": [
+   "105c22ac",
+   "罗格多恩主战坦克"
+  ],
+  "unit_adm_skorpius_ferrumitecannon_name": [
+   "105c22ac",
+   "罗格多恩主战坦克"
+  ],
+  "unit_adm_tchnoarchuniq_default_name": [
+   "68ae09a0",
+   "首席灵能者"
+  ],
+  "unit_adm_tchnoarchuniq_mechadendrites_name": [
+   "68ae09a0",
+   "首席灵能者"
+  ],
+  "unit_adm_tchnoarchuniq_phosphorblaster_name": [
+   "68ae09a0",
+   "首席灵能者"
+  ],
+  "unit_adm_tchnoarchuniq_plasmacaliv_name": [
+   "68ae09a0",
+   "首席灵能者"
+  ],
+  "unit_adm_tchpriestuniq_default_name": [
+   "42a2a318",
+   "技术神甫工程先知"
+  ],
+  "upg_adm_datasmith_protocol_switch_description": [
+   "aa9ba72c",
+   "切换已附编装甲哨兵的战斗规程。"
+  ],
+  "upg_adm_kastelan_hyvphosphor_3_name": [
+   "32b9ccd3",
+   "双联重型爆矢枪"
+  ],
+  "upg_adm_listeningpost_description": [
+   "5e62e380",
+   "• <indent=3%>防止敌人占领</indent>\n• <indent=3%>提升军备获得量</indent>\n• <indent=3%>强化音阵网络</indent>"
+  ],
+  "upg_adm_listeningpost_name": [
+   "b9b88332",
+   "监听哨 I"
+  ],
+  "upg_adm_listeningpost_upgrade1_description": [
+   "b0194f11",
+   "• <indent=3%>为此建筑增加武器</indent>\n• <indent=3%>提升军备获得量</indent>\n• <indent=3%>强化音阵网络</indent>"
+  ],
+  "upg_adm_listeningpost_upgrade1_name": [
+   "3c6d5290",
+   "监听哨 II"
+  ],
+  "upg_adm_listeningpost_upgrade2_description": [
+   "aecd3fe2",
+   "• <indent=3%>升级此建筑的武器</indent>\n• <indent=3%>提升军备获得量</indent>\n• <indent=3%>强化音阵网络</indent>"
+  ],
+  "upg_adm_listeningpost_upgrade2_name": [
+   "ebc99ea5",
+   "监听哨 III"
+  ],
+  "upg_adm_powergenerator1_description": [
+   "b7177210",
+   "• <indent=3%>升级电力节点</indent>\n• <indent=3%>提升电力获得量</indent>\n• <indent=3%>强化音阵网络</indent>"
+  ],
+  "upg_adm_powergenerator1_name": [
+   "817f4f12",
+   "等离子发电机"
+  ],
+  "upg_adm_powergenerator2_description": [
+   "b7177210",
+   "• <indent=3%>升级电力节点</indent>\n• <indent=3%>提升电力获得量</indent>\n• <indent=3%>强化音阵网络</indent>"
+  ],
+  "upg_adm_powergenerator2_name": [
+   "817f4f12",
+   "等离子发电机"
+  ],
+  "upg_adm_powergenerator3_description": [
+   "b7177210",
+   "• <indent=3%>升级电力节点</indent>\n• <indent=3%>提升电力获得量</indent>\n• <indent=3%>强化音阵网络</indent>"
+  ],
+  "upg_adm_powergenerator3_name": [
+   "817f4f12",
+   "等离子发电机"
+  ],
+  "upg_adm_skimarshaluniq_statboost_addcharges_description": [
+   "55d2bb30",
+   "提升<b>第一排，开火！</b>能力的最大使用次数。"
+  ],
+  "upg_adm_skimarshaluniq_statboost_name": [
+   "138da791",
+   "第一排，开火！"
+  ],
+  "upg_adm_skimarshaluniq_weapon_default_name": [
+   "657c2e5c",
+   "腕载爆矢枪"
+  ],
+  "upg_adm_skimarshaluniq_weapon_tasergoad_description": [
+   "9c4c7128",
+   "• <indent=3%>远近距离效果皆佳</indent>\n• <indent=3%>对步兵效果佳</indent>\n• <indent=3%>造成的伤害大于<b>腕载爆矢枪</b></indent>"
+  ],
+  "upg_adm_turretsmall_cognishvystubber_name": [
+   "a9e98bca",
+   "感知重型爆矢枪"
+  ],
+  "upg_adm_unit_adddatasmith_description": [
+   "81bfc22c",
+   "为每个此类单位增加一名技术神甫工程先知，提升最大生命值。"
+  ]
+ }
+}

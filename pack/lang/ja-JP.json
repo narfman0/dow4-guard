@@ -1,0 +1,893 @@
+{
+ "_comment": "Translation into ja-JP, made by machine; corrections are welcome. See docs/pack-authoring.md of dow4-factions, \"Other languages\".",
+ "own": {
+  "Imperial Guard": "帝国防衛軍",
+  "Lord General": "ロードジェネラル",
+  "Commander of the regiment, with a plasma gunner bodyguard.": "連隊の司令官。プラズマガンを携えた護衛を従える",
+  "Primaris Psyker": "プライマリス・サイカー",
+  "Sanctioned battle psyker who throws lightning.": "稲妻を放つ公認戦闘サイカー",
+  "Command": "指揮",
+  "Orders reach further with every Vox Relay and building the regiment holds.": "ヴォックス中継器と連隊の建造物が増えるほど、命令は遠くまで届く",
+  "Cadian Castellan": "ケイディア・キャステラン",
+  "Regimental officer with a plasma pistol and chainsword. Joins a Cadian squad and spurs it on.": "プラズマピストルとチェーンソードを携えた連隊将校。ケイディア兵の分隊に合流し、奮い立たせる",
+  "Officer": "将校",
+  "Commissar": "コミッサール",
+  "Political officer. Joins a Cadian squad and keeps it in the fight.": "政治将校。ケイディア兵の分隊に合流し、戦場に踏みとどまらせる",
+  "Chimera": "キメラ",
+  "Tracked carrier with a multilaser. It carries one squad on foot, an officer with it included; nobody shoots from inside.": "マルチレーザーを備えた装軌式輸送車両。徒歩の分隊を一個、合流中の将校ごと輸送できる。車内からは射撃できない",
+  "Light vehicle": "軽ビークル",
+  "Ten Cadians with lasguns. Cheap, steady line infantry; plasma guns deal with armour.": "ラスガンを持つ十人のケイディア兵。安価で堅実な戦列歩兵。アーマーにはプラズマガンで対処する",
+  "Twenty Cadians. Weak one by one, strong in a volley. Grenade launchers break up crowds.": "二十人のケイディア兵。一人ひとりは弱いが、一斉射撃は強力。グレネードランチャーで敵集団を蹴散らす",
+  "Cavalry with hunting lances. Fast, hits hard in the charge, dies if it stays.": "狩猟槍を構えた騎兵。素早く、突撃の威力は高いが、留まれば死ぬ",
+  "Huge abhumans who hold the line in close combat.": "近接戦闘で戦線を支える巨体の亜人",
+  "Raises the regiment's buildings and repairs vehicles.": "連隊の建造物を建て、ビークルを修理する",
+  "Pair of Sentinels with plasma cannons.": "プラズマキャノンを備えた二機のセンチネル",
+  "Crew-served heavy bolters, or lascannons against tanks.": "兵員が操作するヘヴィボルター。戦車にはラスキャノンで対抗する",
+  "Elite storm troops with hot-shot weapons.": "ホットショット兵器を備えた精鋭ストームトルーパー",
+  "Light walker for scouting, with a multilaser or a missile launcher.": "偵察用の軽ウォーカー。マルチレーザーまたはミサイルランチャーを装備",
+  "Main battle tank of the Guard. Can be refitted as a Vanquisher or a Hydra.": "帝国防衛軍の主力戦車。ヴァンキッシャーまたはハイドラに改修できる",
+  "Heavy battle tank with the Oppressor cannon and a gatling cannon.": "オプレッサー・キャノンとガトリングキャノンを備えた重戦車",
+  "Self-propelled Earthshaker cannon. Long reach, helpless up close.": "アースシェイカー・キャノンの自走砲。射程は長いが、接近されると無力",
+  "Super-heavy tank with eleven barrels.": "十一門の砲身を備えた超重戦車",
+  "Void Shield Generator": "ヴォイドシールド発生装置",
+  "First Rank, Fire!": "第一列、撃て！",
+  "Unlocks the <b>Full Ogryn Squad</b> Wargear for Ogryns.": "オグリンのウォーギア「<b>完全編成オグリン分隊</b>」が解除される",
+  "Unlocks the <b>Expanded Sentinel Squadron</b> Wargear for Armoured Sentinels.": "アーマード・センチネルのウォーギア「<b>拡張センチネル戦隊</b>」が解除される",
+  "Unlocks the <b>Full Sentinel Squadron</b> Wargear for Armoured Sentinels.": "アーマード・センチネルのウォーギア「<b>完全編成センチネル戦隊</b>」が解除される",
+  "Unlocks the <b>Reinforced Rider Squadron</b> Wargear for Rough Riders.": "ラフライダーのウォーギア「<b>増強ライダー戦隊</b>」が解除される",
+  "Unlocks the <b>Full Rider Squadron</b> Wargear for Rough Riders.": "ラフライダーのウォーギア「<b>完全編成ライダー戦隊</b>」が解除される",
+  "Increases maximum HP and unlocks the <b>Reinforced Ogryn Squad</b> Wargear for Ogryns.": "オグリンの最大HPが増加し、ウォーギア「<b>増強オグリン分隊</b>」が解除される",
+  "Unlocks this Wargear:\n• <indent=3%><b>Reinforced Platoon</b> for Cadian Infantry Platoons</indent>\n• <indent=3%><b>Reinforced Squad</b> for Cadian Shock Troops</indent>": "以下のウォーギアが解除される\n• <indent=3%><b>増強小隊</b>（ケイディア歩兵小隊）</indent>\n• <indent=3%><b>増強分隊</b>（ケイディア突撃兵）</indent>",
+  "Unlocks this Wargear:\n• <indent=3%><b>Full Platoon</b> for Cadian Infantry Platoons</indent>\n• <indent=3%><b>Full Squad</b> for Cadian Shock Troops</indent>": "以下のウォーギアが解除される\n• <indent=3%><b>完全編成小隊</b>（ケイディア歩兵小隊）</indent>\n• <indent=3%><b>完全編成分隊</b>（ケイディア突撃兵）</indent>",
+  "Unlocks this Wargear:\n• <indent=3%><b>Second Gun Crew</b> for Heavy Weapons Teams</indent>\n• <indent=3%><b>Reinforced Kasrkin Squad</b> for Kasrkin</indent>": "以下のウォーギアが解除される\n• <indent=3%><b>第二砲班</b>（ヘヴィウェポン・チーム）</indent>\n• <indent=3%><b>増強カスルキン分隊</b>（カスルキン）</indent>",
+  "Unlocks this Wargear:\n• <indent=3%><b>Full Gun Battery</b> for Heavy Weapons Teams</indent>\n• <indent=3%><b>Full Kasrkin Squad</b> for Kasrkin</indent>": "以下のウォーギアが解除される\n• <indent=3%><b>完全編成砲列</b>（ヘヴィウェポン・チーム）</indent>\n• <indent=3%><b>完全編成カスルキン分隊</b>（カスルキン）</indent>",
+  "Utility Structure": "支援建造物",
+  "Commander": "司令官",
+  "Provides greater benefits to structures within the Vox Network.\n\nUnlocks research:\n• <indent=3%>Forward Observers</indent>\n• <indent=3%>Enginseer Detachment I</indent>\n• <indent=3%>Reinforced Squads</indent>\n• <indent=3%>Reinforced Heavy Teams</indent>\n• <indent=3%>Veteran Regiments</indent>\n• <indent=3%>Prefabricated Defences</indent>": "ヴォックス・ネットワーク内の建造物により大きな恩恵を与える\n\n以下の研究が解除される\n• <indent=3%>前進観測員</indent>\n• <indent=3%>エンジンシーア分遣隊 I</indent>\n• <indent=3%>増強分隊</indent>\n• <indent=3%>増強ヘヴィチーム</indent>\n• <indent=3%>ベテラン連隊</indent>\n• <indent=3%>組み立て式防御施設</indent>",
+  "Provides greater benefits to structures within the Vox Network.\n\nUnlocks units:\n• <indent=3%>Ogryns</indent>\n\nUnlocks research:\n• <indent=3%>Efficient Logistics</indent>\n• <indent=3%>Enginseer Detachment II</indent>\n• <indent=3%>Dug In</indent>\n• <indent=3%>Ogryn Ration Bonus</indent>\n• <indent=3%>Full Squads</indent>\n• <indent=3%>Full Heavy Teams</indent>\n• <indent=3%>Full Ogryn Squads</indent>\n• <indent=3%>Reinforced Rider Squadrons</indent>": "ヴォックス・ネットワーク内の建造物により大きな恩恵を与える\n\n以下のユニットが解除される\n• <indent=3%>オグリン</indent>\n\n以下の研究が解除される\n• <indent=3%>兵站の効率化</indent>\n• <indent=3%>エンジンシーア分遣隊 II</indent>\n• <indent=3%>塹壕陣地</indent>\n• <indent=3%>オグリンの特別配給</indent>\n• <indent=3%>完全編成分隊</indent>\n• <indent=3%>完全編成ヘヴィチーム</indent>\n• <indent=3%>完全編成オグリン分隊</indent>\n• <indent=3%>増強ライダー戦隊</indent>",
+  "Provides greater benefits to structures within the Vox Network.\n\nUnlocks structures:\n• <indent=3%>Motor Pool</indent>\n\nUnlocks research:\n• <indent=3%>Enginseer Detachment III</indent>\n• <indent=3%>Full Rider Squadrons</indent>\n• <indent=3%>Full Sentinel Squadrons</indent>\n• <indent=3%>Scout Sentinel Refit</indent>\n• <indent=3%>Expanded Sentinel Squadrons</indent>\n• <indent=3%>Munitorum Repair Crews</indent>": "ヴォックス・ネットワーク内の建造物により大きな恩恵を与える\n\n以下の建造物が解除される\n• <indent=3%>車両基地</indent>\n\n以下の研究が解除される\n• <indent=3%>エンジンシーア分遣隊 III</indent>\n• <indent=3%>完全編成ライダー戦隊</indent>\n• <indent=3%>完全編成センチネル戦隊</indent>\n• <indent=3%>スカウト・センチネル改修</indent>\n• <indent=3%>拡張センチネル戦隊</indent>\n• <indent=3%>ムニトルム修理班</indent>",
+  "Frag Grenades": "フラッググレネード",
+  "• <indent=3%>Throw a grenade at target enemy, dealing area damage</indent>\n• <indent=3%>Vehicles are hit with a krak grenade instead</indent>\n• <indent=3%>Negates cover</indent>": "• <indent=3%>対象の敵にグレネードを投げ、範囲ダメージを与える</indent>\n• <indent=3%>ビークルに対してはクラックグレネードを使用する</indent>\n• <indent=3%>遮蔽物を無効化する</indent>",
+  "Fresh Recruits": "新兵補充",
+  "Lost members of this squad are replaced one by one over time, at no cost.": "この分隊の失われたメンバーが、時間経過とともに一体ずつ無償で補充される",
+  "Suppressing Fire": "制圧射撃",
+  "Enemies in range move slower and deal less damage for a duration.": "一定時間、範囲内の敵の移動速度が下がり、与ダメージが減少する",
+  "Storm Assault": "強襲突撃",
+  "Increases damage dealt and Armour Penetration for a duration.": "一定時間、与ダメージとアーマー貫通が増加する",
+  "Thick Skulls": "分厚い頭蓋骨",
+  "Reduces all damage taken by this unit for a duration.": "一定時間、このユニットのすべての被ダメージが減少する",
+  "Lance Charge": "ランス突撃",
+  "Charge towards target location, dealing damage to enemies hit and knocking them down.": "指定位置に突撃し、当たった敵にダメージを与えてノックダウンさせる",
+  "Target Spotted": "標的発見",
+  "Mark enemies in range, increasing all damage they take for a duration.\n\nSeveral Sentinels do not add up.": "一定時間、範囲内の敵を標的に定め、すべての被ダメージを増加させる\n\n複数のセンチネルがいても効果は重複しない",
+  "Overwatch": "監視射撃",
+  "Increases attack speed for a duration, but reduces movement speed.": "一定時間、攻撃速度が上がるが、移動速度が下がる",
+  "Smoke Launchers": "スモークランチャー",
+  "Reduces all damage taken by this vehicle for a duration.": "一定時間、このビークルのすべての被ダメージが減少する",
+  "Earthshaker Salvo": "アースシェイカー一斉射撃",
+  "Fire a salvo of shells at target enemy, dealing area damage.": "対象の敵に砲弾を一斉に撃ち込み、範囲ダメージを与える",
+  "For Cadia!": "ケイディアのために！",
+  "Units in range move faster and deal more damage for a duration.": "一定時間、範囲内のユニットの移動速度が上がり、与ダメージが増加する",
+  "Lead by Example": "率先垂範",
+  "While attached, the squad deals more damage and takes less damage.": "合流中は分隊の与ダメージが増加し、被ダメージが減少する",
+  "Stand Fast!": "踏みとどまれ！",
+  "Units in range take less damage for a duration.": "一定時間、範囲内のユニットの被ダメージが減少する",
+  "Iron Discipline": "鉄の規律",
+  "While attached, the squad resists psychic attacks and status effects.": "合流中は、分隊がサイキック攻撃と状態異常に耐えるようになる",
+  "Overcharged Shot": "オーバーチャージ・ショット",
+  "Fire a supercharged shot at target enemy, dealing area damage.": "対象の敵に過充填した一発を撃ち込み、範囲ダメージを与える",
+  "Psychic Storm": "サイキックストーム",
+  "Damage all enemies in range and stun vehicles for a duration.": "範囲内のすべての敵にダメージを与え、一定時間ビークルを行動不能にする",
+  "Terrifying Visions": "戦慄の幻視",
+  "Enemies in range deal less damage for a duration.": "一定時間、範囲内の敵の与ダメージが減少する",
+  "Open to the Warp": "歪みへの開門",
+  "Toggle to increase all damage dealt and taken by the Commander.": "効果のオン/オフを切り替える。オンの間は、司令官のすべての与ダメージと被ダメージが増加する",
+  "Hold the Line": "戦線を死守せよ",
+  "Reduces all damage taken by this unit.": "このユニットのすべての被ダメージが減少する",
+  "High-Explosive Shell": "榴弾",
+  "Fire a high-explosive shell at target enemy, dealing area damage.": "対象の敵に榴弾を撃ち込み、範囲ダメージを与える",
+  "Hunter-Killer Missiles": "ハンターキラー・ミサイル",
+  "Fire hunter-killer missiles at target enemy, dealing heavy damage.": "対象の敵にハンターキラー・ミサイルを発射し、大ダメージを与える",
+  "Fire the Oppressor cannon at target enemy, dealing heavy damage.": "対象の敵にオプレッサー・キャノンを撃ち込み、大ダメージを与える",
+  "Outriders": "先駆け",
+  "This unit is invisible to enemies until it attacks, captures, or moves within detection range of an enemy.\n\nTakes reduced ranged damage when detected.": "このユニットは、攻撃や制圧を行うか、敵の探知範囲に入るまで、敵から見えない\n\n探知されると、遠隔攻撃の被ダメージが減少する",
+  "• <indent=3%>Sanctioned battle psyker</indent>\n• <indent=3%>Lengthens a squad's range</indent>\n• <indent=3%>Can reveal Fog of War</indent>": "• <indent=3%>公認戦闘サイカー</indent>\n• <indent=3%>分隊の射程を伸ばす</indent>\n• <indent=3%>戦場の霧を晴らせる</indent>",
+  "• <indent=3%>Sanctioned battle psyker</indent>\n• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Can reveal Fog of War</indent>": "• <indent=3%>公認戦闘サイカー</indent>\n• <indent=3%>すべての距離を得意とする</indent>\n• <indent=3%>戦場の霧を晴らせる</indent>",
+  "Battle Tank": "バトルタンク",
+  "Tank Hunter": "対戦車ビークル",
+  "Anti-Aircraft Tank": "対空戦車",
+  "Super-Heavy Tank": "スーパーヘヴィタンク",
+  "Heavy Walkers": "ヘヴィウォーカー",
+  "Artillery": "自走砲",
+  "Increases the range of Spotter Vision.": "観測ビジョンの範囲が拡大する",
+  "Spotter Vision Range": "観測ビジョン範囲",
+  "Vox Relay Production Costs": "ヴォックス中継器の生産コスト",
+  "Witchfire": "妖火",
+  "First Rank, Fire!: Extra Charges": "第一列、撃て！：使用回数追加",
+  "Wrist Plasma Gun": "腕部プラズマガン",
+  "Warp Lash": "歪みの鞭",
+  "Warp Lance": "歪みの槍",
+  "Flamers and Plasma Guns": "フレイマー/プラズマガン",
+  "Plasma Guns and Flamers": "プラズマガン/フレイマー",
+  "Oppressor Cannon Shot": "オプレッサー・キャノン砲撃",
+  "Full Ogryn Squads": "完全編成オグリン分隊",
+  "Ride Through": "騎馬突破",
+  "Expanded Sentinel Squadron (Missiles)": "拡張センチネル戦隊（ミサイル）",
+  "Lightning Claw": "ライトニングクロー",
+  "Reinforced Squads": "増強分隊",
+  "Full Squads": "完全編成分隊",
+  "Reinforced Heavy Teams": "増強ヘヴィチーム",
+  "Full Heavy Teams": "完全編成ヘヴィチーム",
+  "Command Squad": "司令分隊",
+  "Wrist Storm Bolter": "腕部ストームボルター",
+  "Melta Cutter": "メルタカッター",
+  "Ogryn Ration Bonus": "オグリンの特別配給",
+  "Prescience": "予知",
+  "Wrist Bolter": "腕部ボルター",
+  "Vox Booster": "ヴォックス増幅器",
+  "Prefabricated Defences": "組み立て式防御施設",
+  "Barracks Mobilisation": "兵舎動員",
+  "Aimed Volleys": "照準一斉射撃",
+  "Veteran Instructors": "ベテラン教官",
+  "Servo-Skull": "サーヴォスカル",
+  "Change Orders": "命令変更",
+  "Force Staff": "フォーススタッフ",
+  "Laspistol": "ラスピストル",
+  "Heavy Bolter Emplacement": "ヘヴィボルター砲座",
+  "Expanded Sentinel Squadrons": "拡張センチネル戦隊",
+  "Full Sentinel Squadrons": "完全編成センチネル戦隊",
+  "Reinforced Rider Squadrons": "増強ライダー戦隊",
+  "Full Rider Squadrons": "完全編成ライダー戦隊",
+  "Scout Sentinel Refit": "スカウト・センチネル改修",
+  "Penetrator Rounds": "貫通弾",
+  "Larger Command Squad": "司令分隊の拡大",
+  "Lascannon Emplacement": "ラスキャノン砲座",
+  "Sentinel Deployment": "センチネル配備",
+  "Cadian Conditioning": "ケイディア式鍛錬",
+  "Heavy Weapons Mobilisation": "ヘヴィウェポン動員",
+  "Munitorum Repair Crews": "ムニトルム修理班",
+  "Plasma Emplacement": "プラズマ砲座",
+  "Improved Repairs": "修理の改良",
+  "Kasrkin and Heavy Weapons Refit": "カスルキンとヘヴィウェポンの改修",
+  "Attach Enginseer": "エンジンシーアの合流",
+  "Void Shield": "ヴォイドシールド",
+  "Warp Flame": "歪みの炎",
+  "Gun Platform Drop": "砲座投下",
+  "Full Ogryn Squad": "完全編成オグリン分隊",
+  "Haywire Grenade": "ヘイワイア・グレネード",
+  "Rough Rider Lances": "ラフライダーのランス",
+  "Leman Russ Vanquisher": "レマン・ラス・ヴァンキッシャー",
+  "Heavy Flamer Emplacement": "ヘヴィフレイマー砲座",
+  "Leman Russ Battle Cannon": "レマン・ラス・バトルキャノン",
+  "Vanquisher Cannon": "ヴァンキッシャー・キャノン",
+  "Reinforced Ogryn Squad": "増強オグリン分隊",
+  "Lascannon": "ラスキャノン",
+  "Kasrkin Flamers": "カスルキン・フレイマー",
+  "Command Vox": "司令ヴォックス",
+  "Oppressor Cannon": "オプレッサー・キャノン",
+  "Iron Will": "鉄の意志",
+  "Motor Pool Uplink": "車両基地アップリンク",
+  "Basilisk": "バシリスク",
+  "Voice of Command": "鬨の声",
+  "Leman Russ Reinforcements": "レマン・ラス増援部隊",
+  "Full Kasrkin Squad": "完全編成カスルキン分隊",
+  "Listening Post Reinforcement": "監視哨の増強",
+  "Full Squad": "完全編成分隊",
+  "Plasma Gun": "プラズマガン",
+  "Earthshaker Cannon": "アースシェイカー・キャノン",
+  "Warp-Charged Strikes": "歪みを帯びた打撃",
+  "Multilaser": "マルチレーザー",
+  "Sentinel Missile Launcher I": "センチネル・ミサイルランチャー I",
+  "Sentinel Missile Launcher II": "センチネル・ミサイルランチャー II",
+  "Sentinel Missile Launcher": "センチネル・ミサイルランチャー",
+  "Full Gun Battery": "完全編成砲列",
+  "Reinforced Kasrkin Squad": "増強カスルキン分隊",
+  "Listening Post Mk II": "監視哨Mk II",
+  "Listening Post Mk III": "監視哨Mk III",
+  "Reinforced Squad": "増強分隊",
+  "Vehicle Repair Crews": "ビークル修理班",
+  "Missile Launcher": "ミサイルランチャー",
+  "Second Gun Crew": "第二砲班",
+  "Full Platoon": "完全編成小隊",
+  "Conscription": "徴兵",
+  "Veteran Regiments": "ベテラン連隊",
+  "Hydra": "ハイドラ",
+  "Hydra Autocannons": "ハイドラ・オートキャノン",
+  "Full Sentinel Squadron": "完全編成センチネル戦隊",
+  "Kasrkin Plasma Guns": "カスルキン・プラズマガン",
+  "Full Rider Squadron": "完全編成ライダー戦隊",
+  "Reinforced Platoon": "増強小隊",
+  "Repairs": "修理",
+  "Earthshaker Barrage": "アースシェイカー弾幕",
+  "Expanded Sentinel Squadron": "拡張センチネル戦隊",
+  "Reinforced Rider Squadron": "増強ライダー戦隊",
+  "Not One Step Back": "一歩も退くな",
+  "Baneblade Deployment": "ベインブレイド配備",
+  "Plasma Cannon": "プラズマキャノン",
+  "Grenade Launcher": "グレネードランチャー",
+  "Cadian Marksmanship": "ケイディア式射撃術",
+  "Spotter Accuracy": "観測員の精度",
+  "Munitorum Efficiency": "ムニトルムの効率",
+  "Flak Armour": "フラックアーマー",
+  "Vehicle Armour Plating": "ビークル装甲板",
+  "Void Shield Recharge": "ヴォイドシールドの再充填",
+  "Baneblade": "ベインブレイド",
+  "Hot-Shot Power Packs": "ホットショット・パワーパック",
+  "Enginseer Detachment I": "エンジンシーア分遣隊 I",
+  "Enginseer Detachment II": "エンジンシーア分遣隊 II",
+  "Enginseer Detachment III": "エンジンシーア分遣隊 III",
+  "Vox Network Bonus": "ヴォックス・ネットワークの恩恵",
+  "Field Repair": "野戦修理",
+  "Plasma Generator I": "プラズマ発電機 I",
+  "Plasma Generator II": "プラズマ発電機 II",
+  "Plasma Generator III": "プラズマ発電機 III",
+  "Dug In": "塹壕陣地",
+  "Spotter Range": "観測員の範囲",
+  "Rapid Mobilisation": "急速動員",
+  "Vox Relay Plating": "ヴォックス中継器の装甲",
+  "Efficient Logistics": "兵站の効率化",
+  "Ogryns": "オグリン",
+  "Techpriest Enginseer": "テックプリースト・エンジンシーア",
+  "Plasma Generator": "プラズマ発電機",
+  "Headquarters Auspex": "本拠地アウスペックス",
+  "Battle Hymns": "戦の聖歌",
+  "Listening Post": "監視哨",
+  "Smoke Barrage": "煙幕砲撃",
+  "Listening Posts": "監視哨",
+  "Cadian Shock Troops": "ケイディア突撃兵",
+  "Kasrkin": "カスルキン",
+  "Scout Sentinel": "スカウト・センチネル",
+  "Leman Russ": "レマン・ラス",
+  "Valkyrie Transport": "ヴァルキリー輸送機",
+  "Forward Observers": "前進観測員",
+  "Heavy Weapons Team": "ヘヴィウェポン・チーム",
+  "Infantry Barracks": "歩兵兵舎",
+  "Tactica Control": "タクティカ管制所",
+  "Motor Pool": "車両基地",
+  "Mars Pattern Command": "火星型司令部",
+  "Large Void Shield Generator": "大型ヴォイドシールド発生装置",
+  "Bayonet Drill": "銃剣訓練",
+  "Vox Relay Range": "ヴォックス中継器の範囲",
+  "Vehicle Weapon Calibration": "ビークル武装の調整",
+  "Weapon Emplacement": "武装砲座",
+  "Cadian Infantry Platoon": "ケイディア歩兵小隊",
+  "Headquarters Void Shield": "本拠地ヴォイドシールド",
+  "Vox Relay Boost": "ヴォックス中継器の増幅",
+  "Rough Riders": "ラフライダー",
+  "Armoured Sentinels": "アーマード・センチネル",
+  "Rogal Dorn Battle Tank": "ローガル・ドルン・バトルタンク",
+  "Power Node": "電力ノード",
+  "Vox Relay": "ヴォックス中継器",
+  "Regimental Command": "連隊司令部",
+  "8th Cadian": "ケイディア第8連隊",
+  "101st Vendoland": "ヴェンドランド第101連隊",
+  "110th Cadian": "ケイディア第110連隊",
+  "180th Cadian": "ケイディア第180連隊",
+  "31st Harakoni Warhawks": "ハラコニ・ウォーホーク第31連隊",
+  "412th Cadian": "ケイディア第412連隊",
+  "51st Coronana Grenadiers": "コロナナ擲弾兵第51連隊",
+  "252nd Kauravan Conservator": "カウラヴァ保安兵第252連隊",
+  "Rough Rider": "ラフライダー",
+  "Rough Rider Sergeant": "ラフライダー軍曹",
+  "Ogryn": "オグリン",
+  "Kasrkin Plasma": "カスルキン（プラズマ）",
+  "Kasrkin Flamer": "カスルキン（フレイマー）",
+  "Heavy Bolter Team": "ヘヴィボルター・チーム",
+  "Lascannon Team": "ラスキャノン・チーム",
+  "Enginseer": "エンジンシーア",
+  "General": "ジェネラル",
+  "Psyker": "サイカー",
+  "Headquarters": "本拠地",
+  "Barracks": "兵舎",
+  "Tactica": "タクティカ",
+  "Mars Pattern": "火星型",
+  "Shield": "シールド",
+  "Shield Large": "シールド（大）",
+  "Delivery": "輸送機",
+  "Listening Post 2": "監視哨2",
+  "Listening Post 3": "監視哨3",
+  "Generator": "発電機",
+  "Turret": "タレット",
+  "Turret Lascannon": "タレット（ラスキャノン）",
+  "Turret Plasma": "タレット（プラズマ）",
+  "Turret Flamer": "タレット（フレイマー）"
+ },
+ "borrowed": {
+  "abi_adm_datasmith_protocol_switch_attached_condition_failed": [
+   "b3b854bc",
+   "以下の合流ユニットが必要：アーマード・センチネル"
+  ],
+  "bdg_adm_hq_s1_description": [
+   "c8fe020d",
+   "• <indent=3%>基本歩兵を生産する</indent>\n• <indent=3%>司令官を生産する</indent>\n• <indent=3%>ヴォックス・ネットワークを構築する</indent>"
+  ],
+  "bdg_adm_hq_s1_name": [
+   "44de8c6f",
+   "連隊司令部"
+  ],
+  "bdg_adm_katadelivery_s1_name": [
+   "df5bc1a8",
+   "ヘヴィウェポン・チーム"
+  ],
+  "bdg_adm_listeningpost_s1_description": [
+   "a30d890b",
+   "• <indent=3%>物資を獲得できる</indent>\n• <indent=3%>敵に制圧されない</indent>\n• <indent=3%>ヴォックス・ネットワークを強化する</indent>"
+  ],
+  "bdg_adm_listeningpost_s1_name": [
+   "b9b88332",
+   "監視哨 I"
+  ],
+  "bdg_adm_listeningpost_s2_description": [
+   "546eaca4",
+   "• <indent=3%>物資を獲得できる</indent>\n• <indent=3%>ヘヴィボルター装備</indent>\n• <indent=3%>ヴォックス・ネットワークを強化する</indent>"
+  ],
+  "bdg_adm_listeningpost_s2_name": [
+   "3c6d5290",
+   "監視哨 II"
+  ],
+  "bdg_adm_listeningpost_s3_description": [
+   "c30b4f27",
+   "• <indent=3%>物資を獲得できる</indent>\n• <indent=3%>ツイン・ヘヴィボルター装備</indent>\n• <indent=3%>ヴォックス・ネットワークを強化する</indent>"
+  ],
+  "bdg_adm_listeningpost_s3_name": [
+   "ebc99ea5",
+   "監視哨 III"
+  ],
+  "bdg_adm_powergenerator_s1_description": [
+   "a902b308",
+   "• <indent=3%>追加の電力を獲得できる</indent>\n• <indent=3%>耐久力が低い</indent>\n• <indent=3%>ヴォックス・ネットワークを強化する</indent>"
+  ],
+  "bdg_adm_powergenerator_s1_name": [
+   "817f4f12",
+   "プラズマ発電機"
+  ],
+  "bdg_adm_production1_s1_description": [
+   "36e48636",
+   "• <indent=3%>ケイディアのユニットを生産する</indent>\n• <indent=3%>研究が可能になる</indent>\n• <indent=3%>ヴォックス・ネットワークを強化する</indent>"
+  ],
+  "bdg_adm_production1_s1_name": [
+   "510f9f3d",
+   "歩兵兵舎"
+  ],
+  "bdg_adm_production2_s1_description": [
+   "b596c30f",
+   "• <indent=3%>連隊の支援ユニットを生産する</indent>\n• <indent=3%>研究が可能になる</indent>\n• <indent=3%>ヴォックス・ネットワークを強化する</indent>"
+  ],
+  "bdg_adm_production2_s1_name": [
+   "9205f05e",
+   "タクティカ管制所"
+  ],
+  "bdg_adm_production3_s1_description": [
+   "4b1d60e6",
+   "• <indent=3%>ビークルを生産する</indent>\n• <indent=3%>研究が可能になる</indent>\n• <indent=3%>ヴォックス・ネットワークを強化する</indent>"
+  ],
+  "bdg_adm_production3_s1_name": [
+   "07154a22",
+   "車両基地"
+  ],
+  "bdg_adm_production4_s1_description": [
+   "017db054",
+   "• <indent=3%>ベインブレイドを配置する</indent>\n• <indent=3%>視界内のどこにでも配置できる</indent>\n• <indent=3%>配置される前に範囲ダメージを与える</indent>"
+  ],
+  "bdg_adm_production4_s1_name": [
+   "b5936e27",
+   "火星型司令部"
+  ],
+  "bdg_adm_pylon_s1_description": [
+   "6b4301ce",
+   "• <indent=3%>ヴォックス・ネットワークを拡張する</indent>\n• <indent=3%>ヴォックス・ネットワークを強化する</indent>\n• <indent=3%>耐久力が低い</indent>"
+  ],
+  "bdg_adm_pylon_s1_name": [
+   "47e2ba72",
+   "ヴォックス中継器"
+  ],
+  "bdg_adm_pylon_s1_networked_name": [
+   "47e2ba72",
+   "ヴォックス中継器"
+  ],
+  "bdg_adm_shieldlarge_s1_description": [
+   "b166cc5a",
+   "• <indent=3%>遠隔攻撃がすべて無効化される</indent>\n• <indent=3%>遠隔攻撃を受けるとシールド強度が低下</indent>\n• <indent=3%>ヴォックス・ネットワークを強化する</indent>"
+  ],
+  "bdg_adm_shieldlarge_s1_name": [
+   "e5e3dc36",
+   "大型ヴォイドシールド発生装置"
+  ],
+  "bdg_adm_shieldsmall_s1_description": [
+   "62912754",
+   "• <indent=3%>中にいる者が受ける遠隔ダメージが減少</indent>\n• <indent=3%>中にいるものが受ける近接ダメージを吸収する</indent>\n• <indent=3%>ヴォックス・ネットワークを強化する</indent>"
+  ],
+  "bdg_adm_shieldsmall_s1_name": [
+   "c135b458",
+   "ヴォイドシールド発生装置"
+  ],
+  "bdg_adm_turretsmall_cognisflamer_s1_description": [
+   "38142433",
+   "• <indent=3%>ライトアーマーにきわめて有効</indent>\n• <indent=3%>範囲ダメージを与える</indent>\n• <indent=3%>ヴォックス・ネットワークを強化する</indent>"
+  ],
+  "bdg_adm_turretsmall_cognisflamer_s1_name": [
+   "cab73f24",
+   "ヘヴィボルター砲座"
+  ],
+  "bdg_adm_turretsmall_cognisflamer_strat_s1_description": [
+   "38142433",
+   "• <indent=3%>ライトアーマーにきわめて有効</indent>\n• <indent=3%>範囲ダメージを与える</indent>\n• <indent=3%>ヴォックス・ネットワークを強化する</indent>"
+  ],
+  "bdg_adm_turretsmall_cognisflamer_strat_s1_name": [
+   "cab73f24",
+   "ヘヴィボルター砲座"
+  ],
+  "bdg_adm_turretsmall_cognishvystubber_s1_description": [
+   "7ece3879",
+   "• <indent=3%>ライトアーマーに有効</indent>\n• <indent=3%>連射速度が高い</indent>\n• <indent=3%>ヴォックス・ネットワークを強化する</indent>"
+  ],
+  "bdg_adm_turretsmall_cognishvystubber_s1_name": [
+   "cab73f24",
+   "ヘヴィボルター砲座"
+  ],
+  "bdg_adm_turretsmall_cognishvystubber_strat_s1_description": [
+   "7ece3879",
+   "• <indent=3%>ライトアーマーに有効</indent>\n• <indent=3%>連射速度が高い</indent>\n• <indent=3%>ヴォックス・ネットワークを強化する</indent>"
+  ],
+  "bdg_adm_turretsmall_cognishvystubber_strat_s1_name": [
+   "cab73f24",
+   "ヘヴィボルター砲座"
+  ],
+  "bdg_adm_turretsmall_cognislascannon_s1_description": [
+   "9dfb9caa",
+   "• <indent=3%>ビークルにきわめて有効</indent>\n• <indent=3%>連射速度が低い</indent>\n• <indent=3%>ヴォックス・ネットワークを強化する</indent>"
+  ],
+  "bdg_adm_turretsmall_cognislascannon_s1_name": [
+   "cab73f24",
+   "ヘヴィボルター砲座"
+  ],
+  "bdg_adm_turretsmall_cognislascannon_strat_s1_description": [
+   "9dfb9caa",
+   "• <indent=3%>ビークルにきわめて有効</indent>\n• <indent=3%>連射速度が低い</indent>\n• <indent=3%>ヴォックス・ネットワークを強化する</indent>"
+  ],
+  "bdg_adm_turretsmall_cognislascannon_strat_s1_name": [
+   "cab73f24",
+   "ヘヴィボルター砲座"
+  ],
+  "bdg_adm_turretsmall_plasmaculverin_s1_description": [
+   "61351254",
+   "• <indent=3%>ヘヴィアーマーに有効</indent>\n• <indent=3%>命中精度が高い</indent>\n• <indent=3%>ヴォックス・ネットワークを強化する</indent>"
+  ],
+  "bdg_adm_turretsmall_plasmaculverin_s1_name": [
+   "cab73f24",
+   "ヘヴィボルター砲座"
+  ],
+  "bdg_adm_turretsmall_plasmaculverin_strat_s1_description": [
+   "61351254",
+   "• <indent=3%>ヘヴィアーマーに有効</indent>\n• <indent=3%>命中精度が高い</indent>\n• <indent=3%>ヴォックス・ネットワークを強化する</indent>"
+  ],
+  "bdg_adm_turretsmall_plasmaculverin_strat_s1_name": [
+   "cab73f24",
+   "ヘヴィボルター砲座"
+  ],
+  "noosphere_network_menu_title": [
+   "348cc07b",
+   "ヴォックス・ネットワーク強度"
+  ],
+  "rec_adm_build_production1": [
+   "fbf5b535",
+   "歩兵兵舎を建設する"
+  ],
+  "rec_adm_build_production1_plain": [
+   "fa76f050",
+   "建設してケイディアのユニットを生産可能にする"
+  ],
+  "rec_adm_build_production2": [
+   "f2012380",
+   "タクティカ管制所を建設する"
+  ],
+  "rec_adm_build_production2_plain": [
+   "eb96ad8b",
+   "建設して連隊の支援ユニットを生産可能にする"
+  ],
+  "rec_adm_build_production3": [
+   "99f1a16e",
+   "車両基地を建設する"
+  ],
+  "rec_adm_build_production4": [
+   "c15f4002",
+   "火星型司令部が利用可能"
+  ],
+  "rec_adm_build_production4_plain": [
+   "7e3129db",
+   "配置してベインブレイドを生産する"
+  ],
+  "rec_adm_noosphere_network": [
+   "8380671c",
+   "ヴォックス・ネットワークを確立する"
+  ],
+  "rec_adm_noosphere_network_plain": [
+   "605b4de3",
+   "連隊司令部の近くに建造物を建設する"
+  ],
+  "rec_adm_research_hq": [
+   "97a7b443",
+   "研究が利用可能：連隊司令部"
+  ],
+  "rec_adm_research_production1": [
+   "09ba9508",
+   "研究が利用可能：歩兵兵舎"
+  ],
+  "rec_adm_research_production2": [
+   "676215c6",
+   "研究が利用可能：タクティカ管制所"
+  ],
+  "rec_adm_research_production3": [
+   "8400c37c",
+   "研究が利用可能：車両基地"
+  ],
+  "res_adm_datasmith_free_1_description": [
+   "36eca93e",
+   "戦場にいるテックプリースト・エンジンシーアが2体以下の間、無償で素早く生産できる"
+  ],
+  "res_adm_datasmith_free_2_description": [
+   "fb0bcfde",
+   "戦場にいるテックプリースト・エンジンシーアが4体以下の間、無償で素早く生産できる"
+  ],
+  "res_adm_datasmith_free_3_description": [
+   "0d5a8cfe",
+   "戦場にいるテックプリースト・エンジンシーアが8体以下の間、無償で素早く生産できる"
+  ],
+  "res_adm_fortification_price_reduction_description": [
+   "e5bc61e4",
+   "以下の建造物の生産コストが減少する\n• <indent=3%>ヴォックス中継器</indent>\n• <indent=3%>ヘヴィボルター砲座</indent>\n• <indent=3%>ヴォイドシールド発生装置</indent>\n• <indent=3%>大型ヴォイドシールド発生装置</indent>"
+  ],
+  "res_adm_hq_damage_cult_description": [
+   "958c0009",
+   "タクティカ管制所が生産したユニットのすべての与ダメージが増加する"
+  ],
+  "res_adm_hq_damage_skitarii_description": [
+   "3d7e40c2",
+   "歩兵兵舎と車両基地が生産したユニットのすべての与ダメージが増加する"
+  ],
+  "res_adm_moremodels_electropriest_upgrade2_description": [
+   "948ded10",
+   "オグリンのウォーギア「<b>戦力増強II</b>」が解除される"
+  ],
+  "res_adm_moremodels_kastelan_upgrade1_description": [
+   "ae202b7c",
+   "アーマード・センチネルのウォーギア「</b>戦力増強I</b>」が解除される"
+  ],
+  "res_adm_moremodels_kastelan_upgrade2_description": [
+   "1f7d93f6",
+   "アーマード・センチネルのウォーギア「<b>戦力増強II</b>」が解除される"
+  ],
+  "res_adm_moremodels_sicarian_upgrade1_description": [
+   "4f7f77c1",
+   "ラフライダーのウォーギア「<b>戦力増強I</b>」が解除される"
+  ],
+  "res_adm_moremodels_sicarian_upgrade1_name": [
+   "d642c940",
+   "ラフライダー戦隊の拡張"
+  ],
+  "res_adm_moremodels_sicarian_upgrade2_description": [
+   "32fdf962",
+   "ラフライダーのウォーギア「<b>戦力増強II</b>」が解除される"
+  ],
+  "res_adm_moremodels_sicarian_upgrade2_name": [
+   "d277c702",
+   "ラフライダー戦隊の拡張（上級）"
+  ],
+  "res_adm_production1_ironstrider_buff_description": [
+   "ad9aed7f",
+   "スカウト・センチネルの最大HPが増加する"
+  ],
+  "res_adm_production1_moremodels_upgrade1_description": [
+   "0fce00d2",
+   "以下のユニットのウォーギア「<b>戦力増強I</b>」が解除される\n• <indent=3%>ケイディア歩兵小隊</indent>\n• <indent=3%>ケイディア突撃兵</indent>"
+  ],
+  "res_adm_production1_moremodels_upgrade2_description": [
+   "947065cf",
+   "以下のユニットのウォーギア「<b>戦力増強II</b>」が解除される\n• <indent=3%>ケイディア歩兵小隊</indent>\n• <indent=3%>ケイディア突撃兵</indent>"
+  ],
+  "res_adm_production2_electropriest_buff_description": [
+   "9c92bdb9",
+   "オグリンの最大HPが増加し、ウォーギア「<b>戦力増強I</b>」が解除される"
+  ],
+  "res_adm_production2_moremodels_upgrade1_description": [
+   "3842f0d8",
+   "以下のユニットのウォーギア「<b>戦力増強I</b>」が解除される\n• <indent=3%>ヘヴィウェポン・チーム</indent>\n• <indent=3%>カスルキン</indent>"
+  ],
+  "res_adm_production2_moremodels_upgrade2_description": [
+   "c0fb6b3b",
+   "以下のユニットのウォーギア「<b>戦力増強II</b>」が解除される\n• <indent=3%>ヘヴィウェポン・チーム</indent>\n• <indent=3%>カスルキン</indent>"
+  ],
+  "res_adm_selfrepair_basebuilding_description": [
+   "0567fb47",
+   "全建造物のHP回復速度が上がる\n\n以下には適用されない\n• <indent=3%>監視哨</indent>\n• <indent=3%>プラズマ発電機</indent>\n• <indent=3%>ヴォイドシールド発生装置</indent>\n• <indent=3%>大型ヴォイドシールド発生装置</indent>"
+  ],
+  "res_adm_tank_damage_description": [
+   "59512024",
+   "以下のユニットの与ダメージが増加する\n• <indent=3%>レマン・ラス</indent>\n• <indent=3%>ローガル・ドルン・バトルタンク</indent>"
+  ],
+  "res_adm_veterancy_production2_description": [
+   "5eb54a0b",
+   "テックプリースト・エンジンシーアがベテラン度3で登場する\n\nタクティカ管制所が生産するその他の全ユニットが、ベテラン度1で登場する"
+  ],
+  "tooltip_abi_adm_datasmith_attach_character_content": [
+   "5dfbdb2a",
+   "テックプリースト・エンジンシーアはアーマード・センチネルに合流し、その性能を高められる"
+  ],
+  "tooltip_abi_adm_datasmith_protocol_switch_content": [
+   "aa9ba72c",
+   "合流中のアーマード・センチネルの戦闘プロトコルを切り替える"
+  ],
+  "tooltip_abi_adm_kastelan_protocol_aegis_content": [
+   "a9f5d5dc",
+   "このユニットは移動できるため、「<b>監視射撃</b>」の恩恵を受けない"
+  ],
+  "tooltip_abi_adm_kastelan_protocol_protector_title": [
+   "b1a7f735",
+   "監視射撃"
+  ],
+  "tooltip_abi_adm_skimarshaluniq_statboost_addcharges_content": [
+   "55d2bb30",
+   "アビリティ「<b>第一列、撃て！</b>」の最大使用回数が増加する"
+  ],
+  "tooltip_abi_adm_skimarshaluniq_statboost_title": [
+   "138da791",
+   "第一列、撃て！"
+  ],
+  "tooltip_noosphere_network_buff_content": [
+   "ca4eb607",
+   "ヴォックス・ネットワーク内の建造物とユニットは、さまざまな恩恵を受ける\n\nネットワーク内に建造物を建設すると、得られる恩恵が向上する"
+  ],
+  "tooltip_noosphere_network_buff_title": [
+   "7b0a7015",
+   "ヴォックス・ネットワーク"
+  ],
+  "tooltip_noosphere_network_status_effect_level_0_content": [
+   "50d89b65",
+   "この建造物はヴォックス・ネットワークに接続されておらず、恩恵を受けられない"
+  ],
+  "tooltip_overview_noosphere_network_buff_content": [
+   "7cac3521",
+   "ヴォックス・ネットワーク強度が高いほど、範囲内の建造物とユニットが受ける恩恵が大きくなる\n\nネットワークの範囲内に建造物を建設すると、ネットワーク強度が上がる"
+  ],
+  "tooltip_overview_noosphere_network_buff_level_10_content": [
+   "e55cf5e6",
+   "ヴォックス・ネットワーク内の建造物により大きな恩恵を与える"
+  ],
+  "tooltip_overview_noosphere_network_buff_level_11_content": [
+   "e55cf5e6",
+   "ヴォックス・ネットワーク内の建造物により大きな恩恵を与える"
+  ],
+  "tooltip_overview_noosphere_network_buff_level_12_content": [
+   "e55cf5e6",
+   "ヴォックス・ネットワーク内の建造物により大きな恩恵を与える"
+  ],
+  "tooltip_overview_noosphere_network_buff_level_13_content": [
+   "e55cf5e6",
+   "ヴォックス・ネットワーク内の建造物により大きな恩恵を与える"
+  ],
+  "tooltip_overview_noosphere_network_buff_level_14_content": [
+   "e55cf5e6",
+   "ヴォックス・ネットワーク内の建造物により大きな恩恵を与える"
+  ],
+  "tooltip_overview_noosphere_network_buff_level_15_content": [
+   "e55cf5e6",
+   "ヴォックス・ネットワーク内の建造物により大きな恩恵を与える"
+  ],
+  "tooltip_overview_noosphere_network_buff_level_1_content": [
+   "e55cf5e6",
+   "ヴォックス・ネットワーク内の建造物により大きな恩恵を与える"
+  ],
+  "tooltip_overview_noosphere_network_buff_level_3_content": [
+   "e55cf5e6",
+   "ヴォックス・ネットワーク内の建造物により大きな恩恵を与える"
+  ],
+  "tooltip_overview_noosphere_network_buff_level_5_content": [
+   "d1a494dc",
+   "ヴォックス・ネットワーク内の建造物により大きな恩恵を与える\n\n以下のユニットが解除される\n• <indent=3%>スカウト・センチネル</indent>\n• <indent=3%>アーマード・センチネル</indent>\n\n以下の建造物が解除される\n• <indent=3%>連隊司令部</indent>"
+  ],
+  "tooltip_overview_noosphere_network_buff_level_7_content": [
+   "f53d666d",
+   "ヴォックス・ネットワーク内の建造物により大きな恩恵を与える\n\n以下のユニットが解除される\n• <indent=3%>ローガル・ドルン・バトルタンク</indent>"
+  ],
+  "tooltip_overview_noosphere_network_buff_level_8_content": [
+   "e55cf5e6",
+   "ヴォックス・ネットワーク内の建造物により大きな恩恵を与える"
+  ],
+  "tooltip_overview_noosphere_network_buff_level_9_content": [
+   "1164ec72",
+   "ヴォックス・ネットワーク内の建造物により大きな恩恵を与える\n\n以下の建造物が解除される\n• <indent=3%>大型ヴォイドシールド発生装置</indent>"
+  ],
+  "tooltip_overview_noosphere_network_buff_title": [
+   "348cc07b",
+   "ヴォックス・ネットワーク強度"
+  ],
+  "tooltip_strat_adm_knight_castellan_content": [
+   "8f458345",
+   "指定位置にベインブレイドを配置し、着地前に範囲ダメージを与える"
+  ],
+  "tooltip_strat_adm_reinforce_fortification_content": [
+   "85ff9ca8",
+   "指定位置にヘヴィボルター砲座とヘヴィウェポン・チームのユニットを配置する"
+  ],
+  "unit_adm_datasmith_standard_default_description": [
+   "78c73efa",
+   "• <indent=3%>建造物を建設する</indent>\n• <indent=3%>修理を行える</indent>\n• <indent=3%>アーマード・センチネルに合流できる</indent>"
+  ],
+  "unit_adm_datasmith_standard_default_name": [
+   "42a2a318",
+   "テックプリースト・エンジンシーア"
+  ],
+  "unit_adm_dunecrawler_daedalus_name": [
+   "8f38aee6",
+   "レマン・ラス"
+  ],
+  "unit_adm_dunecrawler_eradicbeamer_default_name": [
+   "8f38aee6",
+   "レマン・ラス"
+  ],
+  "unit_adm_dunecrawler_neutronlaser_name": [
+   "8f38aee6",
+   "レマン・ラス"
+  ],
+  "unit_adm_electropriest_gauntlets_default_name": [
+   "c573b27c",
+   "オグリン"
+  ],
+  "unit_adm_ironstrider_cognisauto_default_name": [
+   "1f73498e",
+   "スカウト・センチネル"
+  ],
+  "unit_adm_ironstrider_cognislas_name": [
+   "1f73498e",
+   "スカウト・センチネル"
+  ],
+  "unit_adm_kastelan_hvyphosphor_name": [
+   "f313fa2d",
+   "アーマード・センチネル"
+  ],
+  "unit_adm_kastelan_incencomb_default_name": [
+   "f313fa2d",
+   "アーマード・センチネル"
+  ],
+  "unit_adm_katabreach_hvyarcrifle_default_name": [
+   "df5bc1a8",
+   "ヘヴィウェポン・チーム"
+  ],
+  "unit_adm_katadestroy_gravcannon_default_name": [
+   "89a37327",
+   "カスルキン"
+  ],
+  "unit_adm_knightcastellan_standard_default_name": [
+   "17b1d4c0",
+   "ベインブレイド"
+  ],
+  "unit_adm_sicarian_blades_default_name": [
+   "2795191b",
+   "ラフライダー"
+  ],
+  "unit_adm_skimarshaluniq_default_description": [
+   "2d7d86db",
+   "• <indent=3%>前線のリーダー</indent>\n• <indent=3%>味方ユニットを強化する</indent>\n• <indent=3%>ケイディア兵が同行する</indent>"
+  ],
+  "unit_adm_skimarshaluniq_default_name": [
+   "bd2ea584",
+   "ロードジェネラル"
+  ],
+  "unit_adm_skiranger_galvrifle_default_name": [
+   "84243261",
+   "ケイディア歩兵小隊"
+  ],
+  "unit_adm_skivanguard_radium_default_name": [
+   "445e9c1d",
+   "ケイディア突撃兵"
+  ],
+  "unit_adm_skorpius_belleroscannon_default_name": [
+   "105c22ac",
+   "ローガル・ドルン・バトルタンク"
+  ],
+  "unit_adm_skorpius_ferrumitecannon_name": [
+   "105c22ac",
+   "ローガル・ドルン・バトルタンク"
+  ],
+  "unit_adm_tchnoarchuniq_default_name": [
+   "68ae09a0",
+   "プライマリス・サイカー"
+  ],
+  "unit_adm_tchnoarchuniq_mechadendrites_name": [
+   "68ae09a0",
+   "プライマリス・サイカー"
+  ],
+  "unit_adm_tchnoarchuniq_phosphorblaster_name": [
+   "68ae09a0",
+   "プライマリス・サイカー"
+  ],
+  "unit_adm_tchnoarchuniq_plasmacaliv_name": [
+   "68ae09a0",
+   "プライマリス・サイカー"
+  ],
+  "unit_adm_tchpriestuniq_default_name": [
+   "42a2a318",
+   "テックプリースト・エンジンシーア"
+  ],
+  "upg_adm_datasmith_protocol_switch_description": [
+   "aa9ba72c",
+   "合流中のアーマード・センチネルの戦闘プロトコルを切り替える"
+  ],
+  "upg_adm_kastelan_hyvphosphor_3_name": [
+   "32b9ccd3",
+   "ツイン・ヘヴィボルター"
+  ],
+  "upg_adm_listeningpost_description": [
+   "5e62e380",
+   "• <indent=3%>敵に制圧されない</indent>\n• <indent=3%>物資獲得量が増加</indent>\n• <indent=3%>ヴォックス・ネットワークを強化する</indent>"
+  ],
+  "upg_adm_listeningpost_name": [
+   "b9b88332",
+   "監視哨 I"
+  ],
+  "upg_adm_listeningpost_upgrade1_description": [
+   "b0194f11",
+   "• <indent=3%>この建造物に武器が追加される</indent>\n• <indent=3%>物資獲得量が増加</indent>\n• <indent=3%>ヴォックス・ネットワークを強化する</indent>"
+  ],
+  "upg_adm_listeningpost_upgrade1_name": [
+   "3c6d5290",
+   "監視哨 II"
+  ],
+  "upg_adm_listeningpost_upgrade2_description": [
+   "aecd3fe2",
+   "• <indent=3%>この建造物の武器がアップグレードされる</indent>\n• <indent=3%>物資獲得量が増加</indent>\n• <indent=3%>ヴォックス・ネットワークを強化する</indent>"
+  ],
+  "upg_adm_listeningpost_upgrade2_name": [
+   "ebc99ea5",
+   "監視哨 III"
+  ],
+  "upg_adm_powergenerator1_description": [
+   "b7177210",
+   "• <indent=3%>電力ノードがアップグレードされる</indent>\n• <indent=3%>電力獲得量が増加</indent>\n• <indent=3%>ヴォックス・ネットワークを強化する</indent>"
+  ],
+  "upg_adm_powergenerator1_name": [
+   "817f4f12",
+   "プラズマ発電機"
+  ],
+  "upg_adm_powergenerator2_description": [
+   "b7177210",
+   "• <indent=3%>電力ノードがアップグレードされる</indent>\n• <indent=3%>電力獲得量が増加</indent>\n• <indent=3%>ヴォックス・ネットワークを強化する</indent>"
+  ],
+  "upg_adm_powergenerator2_name": [
+   "817f4f12",
+   "プラズマ発電機"
+  ],
+  "upg_adm_powergenerator3_description": [
+   "b7177210",
+   "• <indent=3%>電力ノードがアップグレードされる</indent>\n• <indent=3%>電力獲得量が増加</indent>\n• <indent=3%>ヴォックス・ネットワークを強化する</indent>"
+  ],
+  "upg_adm_powergenerator3_name": [
+   "817f4f12",
+   "プラズマ発電機"
+  ],
+  "upg_adm_skimarshaluniq_statboost_addcharges_description": [
+   "55d2bb30",
+   "アビリティ「<b>第一列、撃て！</b>」の最大使用回数が増加する"
+  ],
+  "upg_adm_skimarshaluniq_statboost_name": [
+   "138da791",
+   "第一列、撃て！"
+  ],
+  "upg_adm_skimarshaluniq_weapon_default_name": [
+   "657c2e5c",
+   "腕部ボルター"
+  ],
+  "upg_adm_skimarshaluniq_weapon_tasergoad_description": [
+   "9c4c7128",
+   "• <indent=3%>すべての距離を得意とする</indent>\n• <indent=3%>歩兵に有効</indent>\n• <indent=3%>「<b>腕部ボルター</b>」より与ダメージが大きい</indent>"
+  ],
+  "upg_adm_turretsmall_cognishvystubber_name": [
+   "a9e98bca",
+   "コグニス・ヘヴィボルター"
+  ],
+  "upg_adm_unit_adddatasmith_description": [
+   "81bfc22c",
+   "このタイプのユニット一体につきテックプリースト・エンジンシーアが一体加わり、最大HPが増加する"
+  ]
+ }
+}

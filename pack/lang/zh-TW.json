@@ -1,0 +1,893 @@
+{
+ "_comment": "Translation into zh-TW, made by machine; corrections are welcome. See docs/pack-authoring.md of dow4-factions, \"Other languages\".",
+ "own": {
+  "Imperial Guard": "帝國衛隊",
+  "Lord General": "大將軍",
+  "Commander of the regiment, with a plasma gunner bodyguard.": "兵團指揮官，由電漿槍兵擔任護衛。",
+  "Primaris Psyker": "首席靈能者",
+  "Sanctioned battle psyker who throws lightning.": "能投擲閃電的認證戰鬥靈能者。",
+  "Command": "指揮",
+  "Orders reach further with every Vox Relay and building the regiment holds.": "兵團擁有的通訊中繼站與建築越多，命令就能傳達得越遠。",
+  "Cadian Castellan": "卡迪亞堡主",
+  "Regimental officer with a plasma pistol and chainsword. Joins a Cadian squad and spurs it on.": "配備電漿手槍與鏈鋸劍的兵團軍官。可加入卡迪亞小隊並激勵其奮戰。",
+  "Officer": "軍官",
+  "Commissar": "政委",
+  "Political officer. Joins a Cadian squad and keeps it in the fight.": "政治軍官。可加入卡迪亞小隊，使其堅持戰鬥。",
+  "Chimera": "奇美拉運兵車",
+  "Tracked carrier with a multilaser. It carries one squad on foot, an officer with it included; nobody shoots from inside.": "裝備多管雷射槍的履帶運兵車。可搭載一個步兵小隊，包含隨隊軍官；乘員無法從車內射擊。",
+  "Light vehicle": "輕型載具",
+  "Ten Cadians with lasguns. Cheap, steady line infantry; plasma guns deal with armour.": "十名手持雷射槍的卡迪亞士兵。廉價而可靠的前線步兵，以電漿槍對付裝甲單位。",
+  "Twenty Cadians. Weak one by one, strong in a volley. Grenade launchers break up crowds.": "二十名卡迪亞士兵。單兵薄弱，齊射強大。榴彈發射器可擊潰人群。",
+  "Cavalry with hunting lances. Fast, hits hard in the charge, dies if it stays.": "手持狩獵長槍的騎兵。速度快，衝鋒猛烈，但久留必死。",
+  "Huge abhumans who hold the line in close combat.": "在近戰中堅守陣線的巨大亞人。",
+  "Raises the regiment's buildings and repairs vehicles.": "建造兵團的建築並維修載具。",
+  "Pair of Sentinels with plasma cannons.": "一對裝備電漿砲的哨兵。",
+  "Crew-served heavy bolters, or lascannons against tanks.": "由多人操作的重型爆彈槍，或用於對付戰車的雷射砲。",
+  "Elite storm troops with hot-shot weapons.": "裝備熱射武器的精英風暴兵。",
+  "Light walker for scouting, with a multilaser or a missile launcher.": "偵查用輕型行者，裝備多管雷射槍或飛彈發射器。",
+  "Main battle tank of the Guard. Can be refitted as a Vanquisher or a Hydra.": "帝國衛隊的主力戰車。可改裝為征服者或九頭蛇。",
+  "Heavy battle tank with the Oppressor cannon and a gatling cannon.": "裝備壓制者加農砲與格林機砲的重型戰車。",
+  "Self-propelled Earthshaker cannon. Long reach, helpless up close.": "自走撼地者加農砲。射程極長，近距離毫無還手之力。",
+  "Super-heavy tank with eleven barrels.": "擁有十一根砲管的超重型戰車。",
+  "Void Shield Generator": "虛空護盾產生器",
+  "First Rank, Fire!": "第一列，開火！",
+  "Unlocks the <b>Full Ogryn Squad</b> Wargear for Ogryns.": "解鎖歐格林的<b>滿編歐格林小隊</b>戰甲。",
+  "Unlocks the <b>Expanded Sentinel Squadron</b> Wargear for Armoured Sentinels.": "解鎖裝甲哨兵的<b>擴編哨兵中隊</b>戰甲。",
+  "Unlocks the <b>Full Sentinel Squadron</b> Wargear for Armoured Sentinels.": "解鎖裝甲哨兵的<b>滿編哨兵中隊</b>戰甲。",
+  "Unlocks the <b>Reinforced Rider Squadron</b> Wargear for Rough Riders.": "解鎖莽騎兵的<b>加強騎兵中隊</b>戰甲。",
+  "Unlocks the <b>Full Rider Squadron</b> Wargear for Rough Riders.": "解鎖莽騎兵的<b>滿編騎兵中隊</b>戰甲。",
+  "Increases maximum HP and unlocks the <b>Reinforced Ogryn Squad</b> Wargear for Ogryns.": "增加歐格林的最大生命值，並解鎖<b>加強歐格林小隊</b>戰甲。",
+  "Unlocks this Wargear:\n• <indent=3%><b>Reinforced Platoon</b> for Cadian Infantry Platoons</indent>\n• <indent=3%><b>Reinforced Squad</b> for Cadian Shock Troops</indent>": "解鎖此戰甲：\n• <indent=3%>卡迪亞步兵排的<b>加強排</b></indent>\n• <indent=3%>卡迪亞突擊部隊的<b>加強小隊</b></indent>",
+  "Unlocks this Wargear:\n• <indent=3%><b>Full Platoon</b> for Cadian Infantry Platoons</indent>\n• <indent=3%><b>Full Squad</b> for Cadian Shock Troops</indent>": "解鎖此戰甲：\n• <indent=3%>卡迪亞步兵排的<b>滿編排</b></indent>\n• <indent=3%>卡迪亞突擊部隊的<b>滿編小隊</b></indent>",
+  "Unlocks this Wargear:\n• <indent=3%><b>Second Gun Crew</b> for Heavy Weapons Teams</indent>\n• <indent=3%><b>Reinforced Kasrkin Squad</b> for Kasrkin</indent>": "解鎖此戰甲：\n• <indent=3%>重型武器小組的<b>第二砲組</b></indent>\n• <indent=3%>卡斯爾金的<b>加強卡斯爾金小隊</b></indent>",
+  "Unlocks this Wargear:\n• <indent=3%><b>Full Gun Battery</b> for Heavy Weapons Teams</indent>\n• <indent=3%><b>Full Kasrkin Squad</b> for Kasrkin</indent>": "解鎖此戰甲：\n• <indent=3%>重型武器小組的<b>滿編砲兵連</b></indent>\n• <indent=3%>卡斯爾金的<b>滿編卡斯爾金小隊</b></indent>",
+  "Utility Structure": "輔助建築",
+  "Commander": "指揮官",
+  "Provides greater benefits to structures within the Vox Network.\n\nUnlocks research:\n• <indent=3%>Forward Observers</indent>\n• <indent=3%>Enginseer Detachment I</indent>\n• <indent=3%>Reinforced Squads</indent>\n• <indent=3%>Reinforced Heavy Teams</indent>\n• <indent=3%>Veteran Regiments</indent>\n• <indent=3%>Prefabricated Defences</indent>": "為通訊網路內的建築提供更多增益。\n\n解鎖研究：\n• <indent=3%>前線觀測員</indent>\n• <indent=3%>工程神甫分遣隊 I</indent>\n• <indent=3%>加強小隊</indent>\n• <indent=3%>加強重型小組</indent>\n• <indent=3%>老兵兵團</indent>\n• <indent=3%>預製防禦工事</indent>",
+  "Provides greater benefits to structures within the Vox Network.\n\nUnlocks units:\n• <indent=3%>Ogryns</indent>\n\nUnlocks research:\n• <indent=3%>Efficient Logistics</indent>\n• <indent=3%>Enginseer Detachment II</indent>\n• <indent=3%>Dug In</indent>\n• <indent=3%>Ogryn Ration Bonus</indent>\n• <indent=3%>Full Squads</indent>\n• <indent=3%>Full Heavy Teams</indent>\n• <indent=3%>Full Ogryn Squads</indent>\n• <indent=3%>Reinforced Rider Squadrons</indent>": "為通訊網路內的建築提供更多增益。\n\n解鎖單位：\n• <indent=3%>歐格林</indent>\n\n解鎖研究：\n• <indent=3%>高效後勤</indent>\n• <indent=3%>工程神甫分遣隊 II</indent>\n• <indent=3%>掘壕固守</indent>\n• <indent=3%>歐格林口糧加給</indent>\n• <indent=3%>滿編小隊</indent>\n• <indent=3%>滿編重型小組</indent>\n• <indent=3%>滿編歐格林小隊</indent>\n• <indent=3%>加強騎兵中隊</indent>",
+  "Provides greater benefits to structures within the Vox Network.\n\nUnlocks structures:\n• <indent=3%>Motor Pool</indent>\n\nUnlocks research:\n• <indent=3%>Enginseer Detachment III</indent>\n• <indent=3%>Full Rider Squadrons</indent>\n• <indent=3%>Full Sentinel Squadrons</indent>\n• <indent=3%>Scout Sentinel Refit</indent>\n• <indent=3%>Expanded Sentinel Squadrons</indent>\n• <indent=3%>Munitorum Repair Crews</indent>": "為通訊網路內的建築提供更多增益。\n\n解鎖建築：\n• <indent=3%>車輛調度場</indent>\n\n解鎖研究：\n• <indent=3%>工程神甫分遣隊 III</indent>\n• <indent=3%>滿編騎兵中隊</indent>\n• <indent=3%>滿編哨兵中隊</indent>\n• <indent=3%>偵查哨兵改裝</indent>\n• <indent=3%>擴編哨兵中隊</indent>\n• <indent=3%>軍務部維修班</indent>",
+  "Frag Grenades": "爆裂手榴彈",
+  "• <indent=3%>Throw a grenade at target enemy, dealing area damage</indent>\n• <indent=3%>Vehicles are hit with a krak grenade instead</indent>\n• <indent=3%>Negates cover</indent>": "• <indent=3%>朝目標敵人投擲手榴彈，造成範圍傷害</indent>\n• <indent=3%>對載具則改為投擲穿甲手榴彈</indent>\n• <indent=3%>無視掩體</indent>",
+  "Fresh Recruits": "新進補充兵",
+  "Lost members of this squad are replaced one by one over time, at no cost.": "此小隊失去的成員會隨時間逐一補充，無需費用。",
+  "Suppressing Fire": "壓制射擊",
+  "Enemies in range move slower and deal less damage for a duration.": "一段時間內，範圍內的敵人移動速度減慢，造成的傷害降低。",
+  "Storm Assault": "風暴突擊",
+  "Increases damage dealt and Armour Penetration for a duration.": "一段時間內提升造成的傷害與穿甲。",
+  "Thick Skulls": "鐵頭硬腦",
+  "Reduces all damage taken by this unit for a duration.": "一段時間內降低此單位受到的所有傷害。",
+  "Lance Charge": "長槍衝鋒",
+  "Charge towards target location, dealing damage to enemies hit and knocking them down.": "朝目標位置衝鋒，對擊中的敵人造成傷害並將其擊倒。",
+  "Target Spotted": "發現目標",
+  "Mark enemies in range, increasing all damage they take for a duration.\n\nSeveral Sentinels do not add up.": "標記範圍內的敵人，一段時間內提升其受到的所有傷害。\n\n多個哨兵的效果不會疊加。",
+  "Overwatch": "火力警戒",
+  "Increases attack speed for a duration, but reduces movement speed.": "一段時間內提升攻擊速度，但移動速度會降低。",
+  "Smoke Launchers": "煙霧發射器",
+  "Reduces all damage taken by this vehicle for a duration.": "一段時間內降低此載具受到的所有傷害。",
+  "Earthshaker Salvo": "撼地者齊射",
+  "Fire a salvo of shells at target enemy, dealing area damage.": "朝目標敵人齊射砲彈，造成範圍傷害。",
+  "For Cadia!": "為了卡迪亞！",
+  "Units in range move faster and deal more damage for a duration.": "一段時間內提升範圍內單位的移動速度與造成的傷害。",
+  "Lead by Example": "以身作則",
+  "While attached, the squad deals more damage and takes less damage.": "附編時，小隊造成的傷害提升，受到的傷害降低。",
+  "Stand Fast!": "堅守陣地！",
+  "Units in range take less damage for a duration.": "一段時間內降低範圍內單位受到的傷害。",
+  "Iron Discipline": "鋼鐵紀律",
+  "While attached, the squad resists psychic attacks and status effects.": "附編時，小隊可抵抗靈能攻擊與狀態效果。",
+  "Overcharged Shot": "超載射擊",
+  "Fire a supercharged shot at target enemy, dealing area damage.": "朝目標敵人發射超載砲彈，造成範圍傷害。",
+  "Psychic Storm": "靈能風暴",
+  "Damage all enemies in range and stun vehicles for a duration.": "對範圍內的所有敵人造成傷害，並使載具暈眩一段時間。",
+  "Terrifying Visions": "駭人幻象",
+  "Enemies in range deal less damage for a duration.": "一段時間內降低範圍內敵人造成的傷害。",
+  "Open to the Warp": "敞開心靈",
+  "Toggle to increase all damage dealt and taken by the Commander.": "切換以提升指揮官造成和受到的所有傷害。",
+  "Hold the Line": "堅守防線",
+  "Reduces all damage taken by this unit.": "降低此單位受到的所有傷害。",
+  "High-Explosive Shell": "高爆砲彈",
+  "Fire a high-explosive shell at target enemy, dealing area damage.": "朝目標敵人發射高爆砲彈，造成範圍傷害。",
+  "Hunter-Killer Missiles": "獵殺飛彈",
+  "Fire hunter-killer missiles at target enemy, dealing heavy damage.": "朝目標敵人發射獵殺飛彈，造成大量傷害。",
+  "Fire the Oppressor cannon at target enemy, dealing heavy damage.": "朝目標敵人發射壓制者加農砲，造成大量傷害。",
+  "Outriders": "先遣者",
+  "This unit is invisible to enemies until it attacks, captures, or moves within detection range of an enemy.\n\nTakes reduced ranged damage when detected.": "敵人無法看見此單位，直到其攻擊、佔領或進入敵人的偵測範圍。\n\n被偵測到時降低受到的遠程傷害。",
+  "• <indent=3%>Sanctioned battle psyker</indent>\n• <indent=3%>Lengthens a squad's range</indent>\n• <indent=3%>Can reveal Fog of War</indent>": "• <indent=3%>認證戰鬥靈能者</indent>\n• <indent=3%>增加小隊的射程</indent>\n• <indent=3%>可揭開戰爭迷霧</indent>",
+  "• <indent=3%>Sanctioned battle psyker</indent>\n• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Can reveal Fog of War</indent>": "• <indent=3%>認證戰鬥靈能者</indent>\n• <indent=3%>遠近程效果皆佳</indent>\n• <indent=3%>可揭開戰爭迷霧</indent>",
+  "Battle Tank": "主力戰車",
+  "Tank Hunter": "戰車獵手",
+  "Anti-Aircraft Tank": "防空戰車",
+  "Super-Heavy Tank": "超重型戰車",
+  "Heavy Walkers": "重型行者",
+  "Artillery": "火砲",
+  "Increases the range of Spotter Vision.": "提升觀測員視界的範圍。",
+  "Spotter Vision Range": "觀測員視界範圍",
+  "Vox Relay Production Costs": "通訊中繼站生產成本",
+  "Witchfire": "巫火",
+  "First Rank, Fire!: Extra Charges": "第一列，開火！：額外次數",
+  "Wrist Plasma Gun": "腕載電漿槍",
+  "Warp Lash": "亞空間之鞭",
+  "Warp Lance": "亞空間光矛",
+  "Flamers and Plasma Guns": "噴火器與電漿槍",
+  "Plasma Guns and Flamers": "電漿槍與噴火器",
+  "Oppressor Cannon Shot": "壓制者加農砲射擊",
+  "Full Ogryn Squads": "滿編歐格林小隊",
+  "Ride Through": "縱馬穿陣",
+  "Expanded Sentinel Squadron (Missiles)": "擴編哨兵中隊 (飛彈)",
+  "Lightning Claw": "閃電爪",
+  "Reinforced Squads": "加強小隊",
+  "Full Squads": "滿編小隊",
+  "Reinforced Heavy Teams": "加強重型小組",
+  "Full Heavy Teams": "滿編重型小組",
+  "Command Squad": "指揮小隊",
+  "Wrist Storm Bolter": "腕載風暴爆彈槍",
+  "Melta Cutter": "熱熔切割器",
+  "Ogryn Ration Bonus": "歐格林口糧加給",
+  "Prescience": "預視",
+  "Wrist Bolter": "腕載爆彈槍",
+  "Vox Booster": "通訊增幅器",
+  "Prefabricated Defences": "預製防禦工事",
+  "Barracks Mobilisation": "兵營動員",
+  "Aimed Volleys": "瞄準齊射",
+  "Veteran Instructors": "老兵教官",
+  "Servo-Skull": "伺服頭骨",
+  "Change Orders": "變更命令",
+  "Force Staff": "力場杖",
+  "Laspistol": "雷射手槍",
+  "Heavy Bolter Emplacement": "重型爆彈槍砲台",
+  "Expanded Sentinel Squadrons": "擴編哨兵中隊",
+  "Full Sentinel Squadrons": "滿編哨兵中隊",
+  "Reinforced Rider Squadrons": "加強騎兵中隊",
+  "Full Rider Squadrons": "滿編騎兵中隊",
+  "Scout Sentinel Refit": "偵查哨兵改裝",
+  "Penetrator Rounds": "穿透彈",
+  "Larger Command Squad": "大型指揮小隊",
+  "Lascannon Emplacement": "雷射砲砲台",
+  "Sentinel Deployment": "哨兵部署",
+  "Cadian Conditioning": "卡迪亞磨練",
+  "Heavy Weapons Mobilisation": "重型武器動員",
+  "Munitorum Repair Crews": "軍務部維修班",
+  "Plasma Emplacement": "電漿砲台",
+  "Improved Repairs": "強化維修",
+  "Kasrkin and Heavy Weapons Refit": "卡斯爾金與重型武器改裝",
+  "Attach Enginseer": "附編工程神甫",
+  "Void Shield": "虛空護盾",
+  "Warp Flame": "亞空間烈焰",
+  "Gun Platform Drop": "火砲平台空投",
+  "Full Ogryn Squad": "滿編歐格林小隊",
+  "Haywire Grenade": "電磁手榴彈",
+  "Rough Rider Lances": "莽騎兵長槍",
+  "Leman Russ Vanquisher": "黎曼魯斯征服者戰車",
+  "Heavy Flamer Emplacement": "重型噴火器砲台",
+  "Leman Russ Battle Cannon": "黎曼魯斯戰車加農砲",
+  "Vanquisher Cannon": "征服者加農砲",
+  "Reinforced Ogryn Squad": "加強歐格林小隊",
+  "Lascannon": "雷射砲",
+  "Kasrkin Flamers": "卡斯爾金噴火器",
+  "Command Vox": "指揮通訊器",
+  "Oppressor Cannon": "壓制者加農砲",
+  "Iron Will": "鋼鐵意志",
+  "Motor Pool Uplink": "車輛調度場上行鏈路",
+  "Basilisk": "石化蜥蜴自走砲",
+  "Voice of Command": "指揮之聲",
+  "Leman Russ Reinforcements": "黎曼魯斯戰車援軍",
+  "Full Kasrkin Squad": "滿編卡斯爾金小隊",
+  "Listening Post Reinforcement": "監聽站強化",
+  "Full Squad": "滿編小隊",
+  "Plasma Gun": "電漿槍",
+  "Earthshaker Cannon": "撼地者加農砲",
+  "Warp-Charged Strikes": "亞空間充能打擊",
+  "Multilaser": "多管雷射槍",
+  "Sentinel Missile Launcher I": "哨兵飛彈發射器 I",
+  "Sentinel Missile Launcher II": "哨兵飛彈發射器 II",
+  "Sentinel Missile Launcher": "哨兵飛彈發射器",
+  "Full Gun Battery": "滿編砲兵連",
+  "Reinforced Kasrkin Squad": "加強卡斯爾金小隊",
+  "Listening Post Mk II": "監聽站 II",
+  "Listening Post Mk III": "監聽站 III",
+  "Reinforced Squad": "加強小隊",
+  "Vehicle Repair Crews": "載具維修班",
+  "Missile Launcher": "飛彈發射器",
+  "Second Gun Crew": "第二砲組",
+  "Full Platoon": "滿編排",
+  "Conscription": "徵兵",
+  "Veteran Regiments": "老兵兵團",
+  "Hydra": "九頭蛇防空戰車",
+  "Hydra Autocannons": "九頭蛇自動砲",
+  "Full Sentinel Squadron": "滿編哨兵中隊",
+  "Kasrkin Plasma Guns": "卡斯爾金電漿槍",
+  "Full Rider Squadron": "滿編騎兵中隊",
+  "Reinforced Platoon": "加強排",
+  "Repairs": "維修",
+  "Earthshaker Barrage": "撼地者彈幕",
+  "Expanded Sentinel Squadron": "擴編哨兵中隊",
+  "Reinforced Rider Squadron": "加強騎兵中隊",
+  "Not One Step Back": "一步不退",
+  "Baneblade Deployment": "毒刃部署",
+  "Plasma Cannon": "電漿砲",
+  "Grenade Launcher": "榴彈發射器",
+  "Cadian Marksmanship": "卡迪亞射術",
+  "Spotter Accuracy": "觀測員準度",
+  "Munitorum Efficiency": "軍務部效率",
+  "Flak Armour": "防彈護甲",
+  "Vehicle Armour Plating": "載具裝甲板",
+  "Void Shield Recharge": "虛空護盾充能",
+  "Baneblade": "毒刃超重型戰車",
+  "Hot-Shot Power Packs": "熱射能量背包",
+  "Enginseer Detachment I": "工程神甫分遣隊 I",
+  "Enginseer Detachment II": "工程神甫分遣隊 II",
+  "Enginseer Detachment III": "工程神甫分遣隊 III",
+  "Vox Network Bonus": "通訊網路加成",
+  "Field Repair": "野戰維修",
+  "Plasma Generator I": "電漿發電機 I",
+  "Plasma Generator II": "電漿發電機 II",
+  "Plasma Generator III": "電漿發電機 III",
+  "Dug In": "掘壕固守",
+  "Spotter Range": "觀測員範圍",
+  "Rapid Mobilisation": "快速動員",
+  "Vox Relay Plating": "通訊中繼站裝甲",
+  "Efficient Logistics": "高效後勤",
+  "Ogryns": "歐格林",
+  "Techpriest Enginseer": "工程技術神甫",
+  "Plasma Generator": "電漿發電機",
+  "Headquarters Auspex": "總部偵蒐儀",
+  "Battle Hymns": "戰鬥聖歌",
+  "Listening Post": "監聽站",
+  "Smoke Barrage": "煙幕彈幕",
+  "Listening Posts": "監聽站",
+  "Cadian Shock Troops": "卡迪亞突擊部隊",
+  "Kasrkin": "卡斯爾金",
+  "Scout Sentinel": "偵查哨兵",
+  "Leman Russ": "黎曼魯斯戰車",
+  "Valkyrie Transport": "女武神運輸機",
+  "Forward Observers": "前線觀測員",
+  "Heavy Weapons Team": "重型武器小組",
+  "Infantry Barracks": "步兵兵營",
+  "Tactica Control": "戰術管制站",
+  "Motor Pool": "車輛調度場",
+  "Mars Pattern Command": "火星型指揮所",
+  "Large Void Shield Generator": "大型虛空護盾產生器",
+  "Bayonet Drill": "刺刀操練",
+  "Vox Relay Range": "通訊中繼站範圍",
+  "Vehicle Weapon Calibration": "載具武器校準",
+  "Weapon Emplacement": "武器砲台",
+  "Cadian Infantry Platoon": "卡迪亞步兵排",
+  "Headquarters Void Shield": "總部虛空護盾",
+  "Vox Relay Boost": "通訊中繼站強化",
+  "Rough Riders": "莽騎兵",
+  "Armoured Sentinels": "裝甲哨兵",
+  "Rogal Dorn Battle Tank": "羅格爾多恩戰車",
+  "Power Node": "電力節點",
+  "Vox Relay": "通訊中繼站",
+  "Regimental Command": "兵團指揮所",
+  "8th Cadian": "卡迪亞第 8 團",
+  "101st Vendoland": "文多蘭第 101 團",
+  "110th Cadian": "卡迪亞第 110 團",
+  "180th Cadian": "卡迪亞第 180 團",
+  "31st Harakoni Warhawks": "哈拉孔尼戰鷹第 31 團",
+  "412th Cadian": "卡迪亞第 412 團",
+  "51st Coronana Grenadiers": "科羅納納擲彈兵第 51 團",
+  "252nd Kauravan Conservator": "考拉瓦護衛者第 252 團",
+  "Rough Rider": "莽騎兵",
+  "Rough Rider Sergeant": "莽騎兵士官",
+  "Ogryn": "歐格林",
+  "Kasrkin Plasma": "卡斯爾金電漿槍",
+  "Kasrkin Flamer": "卡斯爾金噴火器",
+  "Heavy Bolter Team": "重型爆彈槍小組",
+  "Lascannon Team": "雷射砲小組",
+  "Enginseer": "工程神甫",
+  "General": "將軍",
+  "Psyker": "靈能者",
+  "Headquarters": "總部",
+  "Barracks": "兵營",
+  "Tactica": "戰術管制站",
+  "Mars Pattern": "火星型指揮所",
+  "Shield": "護盾",
+  "Shield Large": "大型護盾",
+  "Delivery": "空投",
+  "Listening Post 2": "監聽站 2",
+  "Listening Post 3": "監聽站 3",
+  "Generator": "發電機",
+  "Turret": "砲塔",
+  "Turret Lascannon": "雷射砲砲塔",
+  "Turret Plasma": "電漿砲塔",
+  "Turret Flamer": "噴火器砲塔"
+ },
+ "borrowed": {
+  "abi_adm_datasmith_protocol_switch_attached_condition_failed": [
+   "b3b854bc",
+   "需要附編單位：裝甲哨兵"
+  ],
+  "bdg_adm_hq_s1_description": [
+   "c8fe020d",
+   "• <indent=3%>生產基本步兵</indent>\n• <indent=3%>生產指揮官</indent>\n• <indent=3%>建立通訊網路</indent>"
+  ],
+  "bdg_adm_hq_s1_name": [
+   "44de8c6f",
+   "兵團指揮所"
+  ],
+  "bdg_adm_katadelivery_s1_name": [
+   "df5bc1a8",
+   "重型武器小組"
+  ],
+  "bdg_adm_listeningpost_s1_description": [
+   "a30d890b",
+   "• <indent=3%>提供軍備</indent>\n• <indent=3%>防止敵人佔領</indent>\n• <indent=3%>強化通訊網路</indent>"
+  ],
+  "bdg_adm_listeningpost_s1_name": [
+   "b9b88332",
+   "監聽站 I"
+  ],
+  "bdg_adm_listeningpost_s2_description": [
+   "546eaca4",
+   "• <indent=3%>提供軍備</indent>\n• <indent=3%>裝備重型爆彈槍</indent>\n• <indent=3%>強化通訊網路</indent>"
+  ],
+  "bdg_adm_listeningpost_s2_name": [
+   "3c6d5290",
+   "監聽站 II"
+  ],
+  "bdg_adm_listeningpost_s3_description": [
+   "c30b4f27",
+   "• <indent=3%>提供軍備</indent>\n• <indent=3%>裝備雙聯重型爆彈槍</indent>\n• <indent=3%>強化通訊網路</indent>"
+  ],
+  "bdg_adm_listeningpost_s3_name": [
+   "ebc99ea5",
+   "監聽站 III"
+  ],
+  "bdg_adm_powergenerator_s1_description": [
+   "a902b308",
+   "• <indent=3%>提供額外電力</indent>\n• <indent=3%>耐力低</indent>\n• <indent=3%>強化通訊網路</indent>"
+  ],
+  "bdg_adm_powergenerator_s1_name": [
+   "817f4f12",
+   "電漿發電機"
+  ],
+  "bdg_adm_production1_s1_description": [
+   "36e48636",
+   "• <indent=3%>生產卡迪亞單位</indent>\n• <indent=3%>提供研究</indent>\n• <indent=3%>強化通訊網路</indent>"
+  ],
+  "bdg_adm_production1_s1_name": [
+   "510f9f3d",
+   "步兵兵營"
+  ],
+  "bdg_adm_production2_s1_description": [
+   "b596c30f",
+   "• <indent=3%>生產兵團支援單位</indent>\n• <indent=3%>提供研究</indent>\n• <indent=3%>強化通訊網路</indent>"
+  ],
+  "bdg_adm_production2_s1_name": [
+   "9205f05e",
+   "戰術管制站"
+  ],
+  "bdg_adm_production3_s1_description": [
+   "4b1d60e6",
+   "• <indent=3%>生產載具</indent>\n• <indent=3%>提供研究</indent>\n• <indent=3%>強化通訊網路</indent>"
+  ],
+  "bdg_adm_production3_s1_name": [
+   "07154a22",
+   "車輛調度場"
+  ],
+  "bdg_adm_production4_s1_description": [
+   "017db054",
+   "• <indent=3%>部署毒刃超重型戰車</indent>\n• <indent=3%>可以在視野範圍內的任意位置部署</indent>\n• <indent=3%>部署前造成範圍傷害</indent>"
+  ],
+  "bdg_adm_production4_s1_name": [
+   "b5936e27",
+   "火星型指揮所"
+  ],
+  "bdg_adm_pylon_s1_description": [
+   "6b4301ce",
+   "• <indent=3%>延伸通訊網路</indent>\n• <indent=3%>強化通訊網路</indent>\n• <indent=3%>耐力低</indent>"
+  ],
+  "bdg_adm_pylon_s1_name": [
+   "47e2ba72",
+   "通訊中繼站"
+  ],
+  "bdg_adm_pylon_s1_networked_name": [
+   "47e2ba72",
+   "通訊中繼站"
+  ],
+  "bdg_adm_shieldlarge_s1_description": [
+   "b166cc5a",
+   "• <indent=3%>無視所有來襲的遠程攻擊</indent>\n• <indent=3%>遠程攻擊會減少護盾強度</indent>\n• <indent=3%>強化通訊網路</indent>"
+  ],
+  "bdg_adm_shieldlarge_s1_name": [
+   "e5e3dc36",
+   "大型虛空護盾產生器"
+  ],
+  "bdg_adm_shieldsmall_s1_description": [
+   "62912754",
+   "• <indent=3%>降低駐防者受到的遠程傷害</indent>\n• <indent=3%>吸收駐防者受到的近戰傷害</indent>\n• <indent=3%>強化通訊網路</indent>"
+  ],
+  "bdg_adm_shieldsmall_s1_name": [
+   "c135b458",
+   "虛空護盾產生器"
+  ],
+  "bdg_adm_turretsmall_cognisflamer_s1_description": [
+   "38142433",
+   "• <indent=3%>對輕裝甲單位效果極佳</indent>\n• <indent=3%>造成範圍傷害</indent>\n• <indent=3%>強化通訊網路</indent>"
+  ],
+  "bdg_adm_turretsmall_cognisflamer_s1_name": [
+   "cab73f24",
+   "重型爆彈槍砲台"
+  ],
+  "bdg_adm_turretsmall_cognisflamer_strat_s1_description": [
+   "38142433",
+   "• <indent=3%>對輕裝甲單位效果極佳</indent>\n• <indent=3%>造成範圍傷害</indent>\n• <indent=3%>強化通訊網路</indent>"
+  ],
+  "bdg_adm_turretsmall_cognisflamer_strat_s1_name": [
+   "cab73f24",
+   "重型爆彈槍砲台"
+  ],
+  "bdg_adm_turretsmall_cognishvystubber_s1_description": [
+   "7ece3879",
+   "• <indent=3%>對輕裝甲單位效果佳</indent>\n• <indent=3%>射速高</indent>\n• <indent=3%>強化通訊網路</indent>"
+  ],
+  "bdg_adm_turretsmall_cognishvystubber_s1_name": [
+   "cab73f24",
+   "重型爆彈槍砲台"
+  ],
+  "bdg_adm_turretsmall_cognishvystubber_strat_s1_description": [
+   "7ece3879",
+   "• <indent=3%>對輕裝甲單位效果佳</indent>\n• <indent=3%>射速高</indent>\n• <indent=3%>強化通訊網路</indent>"
+  ],
+  "bdg_adm_turretsmall_cognishvystubber_strat_s1_name": [
+   "cab73f24",
+   "重型爆彈槍砲台"
+  ],
+  "bdg_adm_turretsmall_cognislascannon_s1_description": [
+   "9dfb9caa",
+   "• <indent=3%>對載具效果極佳</indent>\n• <indent=3%>射速低</indent>\n• <indent=3%>強化通訊網路</indent>"
+  ],
+  "bdg_adm_turretsmall_cognislascannon_s1_name": [
+   "cab73f24",
+   "重型爆彈槍砲台"
+  ],
+  "bdg_adm_turretsmall_cognislascannon_strat_s1_description": [
+   "9dfb9caa",
+   "• <indent=3%>對載具效果極佳</indent>\n• <indent=3%>射速低</indent>\n• <indent=3%>強化通訊網路</indent>"
+  ],
+  "bdg_adm_turretsmall_cognislascannon_strat_s1_name": [
+   "cab73f24",
+   "重型爆彈槍砲台"
+  ],
+  "bdg_adm_turretsmall_plasmaculverin_s1_description": [
+   "61351254",
+   "• <indent=3%>對重裝甲單位效果佳</indent>\n• <indent=3%>命中率高</indent>\n• <indent=3%>強化通訊網路</indent>"
+  ],
+  "bdg_adm_turretsmall_plasmaculverin_s1_name": [
+   "cab73f24",
+   "重型爆彈槍砲台"
+  ],
+  "bdg_adm_turretsmall_plasmaculverin_strat_s1_description": [
+   "61351254",
+   "• <indent=3%>對重裝甲單位效果佳</indent>\n• <indent=3%>命中率高</indent>\n• <indent=3%>強化通訊網路</indent>"
+  ],
+  "bdg_adm_turretsmall_plasmaculverin_strat_s1_name": [
+   "cab73f24",
+   "重型爆彈槍砲台"
+  ],
+  "noosphere_network_menu_title": [
+   "348cc07b",
+   "通訊網路強度"
+  ],
+  "rec_adm_build_production1": [
+   "fbf5b535",
+   "建造步兵兵營"
+  ],
+  "rec_adm_build_production1_plain": [
+   "fa76f050",
+   "建造以生產卡迪亞單位"
+  ],
+  "rec_adm_build_production2": [
+   "f2012380",
+   "建造戰術管制站"
+  ],
+  "rec_adm_build_production2_plain": [
+   "eb96ad8b",
+   "建造以生產兵團支援單位"
+  ],
+  "rec_adm_build_production3": [
+   "99f1a16e",
+   "建造車輛調度場"
+  ],
+  "rec_adm_build_production4": [
+   "c15f4002",
+   "有火星型指揮所可用"
+  ],
+  "rec_adm_build_production4_plain": [
+   "7e3129db",
+   "部署以生產毒刃超重型戰車"
+  ],
+  "rec_adm_noosphere_network": [
+   "8380671c",
+   "建立通訊網路"
+  ],
+  "rec_adm_noosphere_network_plain": [
+   "605b4de3",
+   "在兵團指揮所附近建造建築"
+  ],
+  "rec_adm_research_hq": [
+   "97a7b443",
+   "可進行研究：兵團指揮所"
+  ],
+  "rec_adm_research_production1": [
+   "09ba9508",
+   "可進行研究：步兵兵營"
+  ],
+  "rec_adm_research_production2": [
+   "676215c6",
+   "可進行研究：戰術管制站"
+  ],
+  "rec_adm_research_production3": [
+   "8400c37c",
+   "可進行研究：車輛調度場"
+  ],
+  "res_adm_datasmith_free_1_description": [
+   "36eca93e",
+   "只要戰場上的工程技術神甫為 2 名以下，即可免費快速生產。"
+  ],
+  "res_adm_datasmith_free_2_description": [
+   "fb0bcfde",
+   "只要戰場上的工程技術神甫為 4 名以下，即可免費快速生產。"
+  ],
+  "res_adm_datasmith_free_3_description": [
+   "0d5a8cfe",
+   "只要戰場上的工程技術神甫為 8 名以下，即可免費快速生產。"
+  ],
+  "res_adm_fortification_price_reduction_description": [
+   "e5bc61e4",
+   "降低下列建築的生產成本：\n• <indent=3%>通訊中繼站</indent>\n• <indent=3%>重型爆彈槍砲台</indent>\n• <indent=3%>虛空護盾產生器</indent>\n• <indent=3%>大型虛空護盾產生器</indent>"
+  ],
+  "res_adm_hq_damage_cult_description": [
+   "958c0009",
+   "提升戰術管制站單位造成的所有傷害。"
+  ],
+  "res_adm_hq_damage_skitarii_description": [
+   "3d7e40c2",
+   "提升步兵兵營與車輛調度場單位造成的所有傷害。"
+  ],
+  "res_adm_moremodels_electropriest_upgrade2_description": [
+   "948ded10",
+   "解鎖歐格林的<b>武力增強 II</b> 戰甲。"
+  ],
+  "res_adm_moremodels_kastelan_upgrade1_description": [
+   "ae202b7c",
+   "解鎖裝甲哨兵的</b>武力增強 I</b> 戰甲。"
+  ],
+  "res_adm_moremodels_kastelan_upgrade2_description": [
+   "1f7d93f6",
+   "解鎖裝甲哨兵的<b>武力增強 II</b> 戰甲。"
+  ],
+  "res_adm_moremodels_sicarian_upgrade1_description": [
+   "4f7f77c1",
+   "解鎖莽騎兵的<b>武力增強 I</b> 戰甲。"
+  ],
+  "res_adm_moremodels_sicarian_upgrade1_name": [
+   "d642c940",
+   "莽騎兵中隊擴展"
+  ],
+  "res_adm_moremodels_sicarian_upgrade2_description": [
+   "32fdf962",
+   "解鎖莽騎兵的<b>武力增強 II</b> 戰甲。"
+  ],
+  "res_adm_moremodels_sicarian_upgrade2_name": [
+   "d277c702",
+   "強化莽騎兵中隊擴展"
+  ],
+  "res_adm_production1_ironstrider_buff_description": [
+   "ad9aed7f",
+   "增加偵查哨兵的最大生命值。"
+  ],
+  "res_adm_production1_moremodels_upgrade1_description": [
+   "0fce00d2",
+   "解鎖下列單位的<b>武力增強 I</b> 戰甲：\n• <indent=3%>卡迪亞步兵排</indent>\n• <indent=3%>卡迪亞突擊部隊</indent>"
+  ],
+  "res_adm_production1_moremodels_upgrade2_description": [
+   "947065cf",
+   "解鎖下列單位的<b>武力增強 II</b> 戰甲：\n• <indent=3%>卡迪亞步兵排</indent>\n• <indent=3%>卡迪亞突擊部隊</indent>"
+  ],
+  "res_adm_production2_electropriest_buff_description": [
+   "9c92bdb9",
+   "增加歐格林的最大生命值，並解鎖<b>武力增強 I</b> 戰甲。"
+  ],
+  "res_adm_production2_moremodels_upgrade1_description": [
+   "3842f0d8",
+   "解鎖下列單位的<b>武力增強 I</b> 戰甲：\n• <indent=3%>重型武器小組</indent>\n• <indent=3%>卡斯爾金</indent>"
+  ],
+  "res_adm_production2_moremodels_upgrade2_description": [
+   "c0fb6b3b",
+   "解鎖下列單位的<b>武力增強 II</b> 戰甲：\n• <indent=3%>重型武器小組</indent>\n• <indent=3%>卡斯爾金</indent>"
+  ],
+  "res_adm_selfrepair_basebuilding_description": [
+   "0567fb47",
+   "提升所有建築的生命值補充速度。\n\n不適用於：\n• <indent=3%>監聽站</indent>\n• <indent=3%>電漿發電機</indent>\n• <indent=3%>虛空護盾產生器</indent>\n• <indent=3%>大型虛空護盾產生器</indent>"
+  ],
+  "res_adm_tank_damage_description": [
+   "59512024",
+   "提升下列單位造成的傷害：\n• <indent=3%>黎曼魯斯戰車</indent>\n• <indent=3%>羅格爾多恩戰車</indent>"
+  ],
+  "res_adm_veterancy_production2_description": [
+   "5eb54a0b",
+   "工程技術神甫生產時初始即為老兵等級 3。\n\n戰術管制站生產的所有其他單位初始即為老兵等級 1。"
+  ],
+  "tooltip_abi_adm_datasmith_attach_character_content": [
+   "5dfbdb2a",
+   "工程技術神甫可附編至裝甲哨兵，提升其戰鬥效能。"
+  ],
+  "tooltip_abi_adm_datasmith_protocol_switch_content": [
+   "aa9ba72c",
+   "切換附編裝甲哨兵的戰鬥程序。"
+  ],
+  "tooltip_abi_adm_kastelan_protocol_aegis_content": [
+   "a9f5d5dc",
+   "此單位可移動，無法獲得<b>火力警戒</b>的增益。"
+  ],
+  "tooltip_abi_adm_kastelan_protocol_protector_title": [
+   "b1a7f735",
+   "火力警戒"
+  ],
+  "tooltip_abi_adm_skimarshaluniq_statboost_addcharges_content": [
+   "55d2bb30",
+   "增加<b>第一列，開火！</b>能力的最大使用次數。"
+  ],
+  "tooltip_abi_adm_skimarshaluniq_statboost_title": [
+   "138da791",
+   "第一列，開火！"
+  ],
+  "tooltip_noosphere_network_buff_content": [
+   "ca4eb607",
+   "通訊網路內的建築與單位可獲得多種增益。\n\n在網路內建造建築可提升獲得的增益。"
+  ],
+  "tooltip_noosphere_network_buff_title": [
+   "7b0a7015",
+   "通訊網路"
+  ],
+  "tooltip_noosphere_network_status_effect_level_0_content": [
+   "50d89b65",
+   "此建築未連接至通訊網路，無法獲得其增益。"
+  ],
+  "tooltip_overview_noosphere_network_buff_content": [
+   "7cac3521",
+   "通訊網路強度越高，其中的建築與單位獲得的增益就越大。\n\n在網路範圍內建造建築以提升網路強度。"
+  ],
+  "tooltip_overview_noosphere_network_buff_level_10_content": [
+   "e55cf5e6",
+   "為通訊網路內的建築提供更多增益。"
+  ],
+  "tooltip_overview_noosphere_network_buff_level_11_content": [
+   "e55cf5e6",
+   "為通訊網路內的建築提供更多增益。"
+  ],
+  "tooltip_overview_noosphere_network_buff_level_12_content": [
+   "e55cf5e6",
+   "為通訊網路內的建築提供更多增益。"
+  ],
+  "tooltip_overview_noosphere_network_buff_level_13_content": [
+   "e55cf5e6",
+   "為通訊網路內的建築提供更多增益。"
+  ],
+  "tooltip_overview_noosphere_network_buff_level_14_content": [
+   "e55cf5e6",
+   "為通訊網路內的建築提供更多增益。"
+  ],
+  "tooltip_overview_noosphere_network_buff_level_15_content": [
+   "e55cf5e6",
+   "為通訊網路內的建築提供更多增益。"
+  ],
+  "tooltip_overview_noosphere_network_buff_level_1_content": [
+   "e55cf5e6",
+   "為通訊網路內的建築提供更多增益。"
+  ],
+  "tooltip_overview_noosphere_network_buff_level_3_content": [
+   "e55cf5e6",
+   "為通訊網路內的建築提供更多增益。"
+  ],
+  "tooltip_overview_noosphere_network_buff_level_5_content": [
+   "d1a494dc",
+   "為通訊網路內的建築提供更多增益。\n\n解鎖單位：\n• <indent=3%>偵查哨兵</indent>\n• <indent=3%>裝甲哨兵</indent>\n\n解鎖建築：\n• <indent=3%>兵團指揮所</indent>"
+  ],
+  "tooltip_overview_noosphere_network_buff_level_7_content": [
+   "f53d666d",
+   "為通訊網路內的建築提供更多增益。\n\n解鎖單位：\n• <indent=3%>羅格爾多恩戰車</indent>"
+  ],
+  "tooltip_overview_noosphere_network_buff_level_8_content": [
+   "e55cf5e6",
+   "為通訊網路內的建築提供更多增益。"
+  ],
+  "tooltip_overview_noosphere_network_buff_level_9_content": [
+   "1164ec72",
+   "為通訊網路內的建築提供更多增益。\n\n解鎖建築：\n• <indent=3%>大型虛空護盾產生器</indent>"
+  ],
+  "tooltip_overview_noosphere_network_buff_title": [
+   "348cc07b",
+   "通訊網路強度"
+  ],
+  "tooltip_strat_adm_knight_castellan_content": [
+   "8f458345",
+   "將毒刃超重型戰車部署至目標位置，並在落地前造成範圍傷害。"
+  ],
+  "tooltip_strat_adm_reinforce_fortification_content": [
+   "85ff9ca8",
+   "將一座重型爆彈槍砲台與一個重型武器小組單位部署至目標位置。"
+  ],
+  "unit_adm_datasmith_standard_default_description": [
+   "78c73efa",
+   "• <indent=3%>建造建築</indent>\n• <indent=3%>可執行維修</indent>\n• <indent=3%>可附編至裝甲哨兵</indent>"
+  ],
+  "unit_adm_datasmith_standard_default_name": [
+   "42a2a318",
+   "工程技術神甫"
+  ],
+  "unit_adm_dunecrawler_daedalus_name": [
+   "8f38aee6",
+   "黎曼魯斯戰車"
+  ],
+  "unit_adm_dunecrawler_eradicbeamer_default_name": [
+   "8f38aee6",
+   "黎曼魯斯戰車"
+  ],
+  "unit_adm_dunecrawler_neutronlaser_name": [
+   "8f38aee6",
+   "黎曼魯斯戰車"
+  ],
+  "unit_adm_electropriest_gauntlets_default_name": [
+   "c573b27c",
+   "歐格林"
+  ],
+  "unit_adm_ironstrider_cognisauto_default_name": [
+   "1f73498e",
+   "偵查哨兵"
+  ],
+  "unit_adm_ironstrider_cognislas_name": [
+   "1f73498e",
+   "偵查哨兵"
+  ],
+  "unit_adm_kastelan_hvyphosphor_name": [
+   "f313fa2d",
+   "裝甲哨兵"
+  ],
+  "unit_adm_kastelan_incencomb_default_name": [
+   "f313fa2d",
+   "裝甲哨兵"
+  ],
+  "unit_adm_katabreach_hvyarcrifle_default_name": [
+   "df5bc1a8",
+   "重型武器小組"
+  ],
+  "unit_adm_katadestroy_gravcannon_default_name": [
+   "89a37327",
+   "卡斯爾金"
+  ],
+  "unit_adm_knightcastellan_standard_default_name": [
+   "17b1d4c0",
+   "毒刃超重型戰車"
+  ],
+  "unit_adm_sicarian_blades_default_name": [
+   "2795191b",
+   "莽騎兵"
+  ],
+  "unit_adm_skimarshaluniq_default_description": [
+   "2d7d86db",
+   "• <indent=3%>前線領袖</indent>\n• <indent=3%>增強友方單位</indent>\n• <indent=3%>由卡迪亞士兵隨行</indent>"
+  ],
+  "unit_adm_skimarshaluniq_default_name": [
+   "bd2ea584",
+   "大將軍"
+  ],
+  "unit_adm_skiranger_galvrifle_default_name": [
+   "84243261",
+   "卡迪亞步兵排"
+  ],
+  "unit_adm_skivanguard_radium_default_name": [
+   "445e9c1d",
+   "卡迪亞突擊部隊"
+  ],
+  "unit_adm_skorpius_belleroscannon_default_name": [
+   "105c22ac",
+   "羅格爾多恩戰車"
+  ],
+  "unit_adm_skorpius_ferrumitecannon_name": [
+   "105c22ac",
+   "羅格爾多恩戰車"
+  ],
+  "unit_adm_tchnoarchuniq_default_name": [
+   "68ae09a0",
+   "首席靈能者"
+  ],
+  "unit_adm_tchnoarchuniq_mechadendrites_name": [
+   "68ae09a0",
+   "首席靈能者"
+  ],
+  "unit_adm_tchnoarchuniq_phosphorblaster_name": [
+   "68ae09a0",
+   "首席靈能者"
+  ],
+  "unit_adm_tchnoarchuniq_plasmacaliv_name": [
+   "68ae09a0",
+   "首席靈能者"
+  ],
+  "unit_adm_tchpriestuniq_default_name": [
+   "42a2a318",
+   "工程技術神甫"
+  ],
+  "upg_adm_datasmith_protocol_switch_description": [
+   "aa9ba72c",
+   "切換附編裝甲哨兵的戰鬥程序。"
+  ],
+  "upg_adm_kastelan_hyvphosphor_3_name": [
+   "32b9ccd3",
+   "雙聯重型爆彈槍"
+  ],
+  "upg_adm_listeningpost_description": [
+   "5e62e380",
+   "• <indent=3%>防止敵人佔領</indent>\n• <indent=3%>提升軍備獲得量</indent>\n• <indent=3%>強化通訊網路</indent>"
+  ],
+  "upg_adm_listeningpost_name": [
+   "b9b88332",
+   "監聽站 I"
+  ],
+  "upg_adm_listeningpost_upgrade1_description": [
+   "b0194f11",
+   "• <indent=3%>為此建築增加武器</indent>\n• <indent=3%>提升軍備獲得量</indent>\n• <indent=3%>強化通訊網路</indent>"
+  ],
+  "upg_adm_listeningpost_upgrade1_name": [
+   "3c6d5290",
+   "監聽站 II"
+  ],
+  "upg_adm_listeningpost_upgrade2_description": [
+   "aecd3fe2",
+   "• <indent=3%>升級此建築的武器</indent>\n• <indent=3%>提升軍備獲得量</indent>\n• <indent=3%>強化通訊網路</indent>"
+  ],
+  "upg_adm_listeningpost_upgrade2_name": [
+   "ebc99ea5",
+   "監聽站 III"
+  ],
+  "upg_adm_powergenerator1_description": [
+   "b7177210",
+   "• <indent=3%>升級電力節點</indent>\n• <indent=3%>提升電力獲得量</indent>\n• <indent=3%>強化通訊網路</indent>"
+  ],
+  "upg_adm_powergenerator1_name": [
+   "817f4f12",
+   "電漿發電機"
+  ],
+  "upg_adm_powergenerator2_description": [
+   "b7177210",
+   "• <indent=3%>升級電力節點</indent>\n• <indent=3%>提升電力獲得量</indent>\n• <indent=3%>強化通訊網路</indent>"
+  ],
+  "upg_adm_powergenerator2_name": [
+   "817f4f12",
+   "電漿發電機"
+  ],
+  "upg_adm_powergenerator3_description": [
+   "b7177210",
+   "• <indent=3%>升級電力節點</indent>\n• <indent=3%>提升電力獲得量</indent>\n• <indent=3%>強化通訊網路</indent>"
+  ],
+  "upg_adm_powergenerator3_name": [
+   "817f4f12",
+   "電漿發電機"
+  ],
+  "upg_adm_skimarshaluniq_statboost_addcharges_description": [
+   "55d2bb30",
+   "增加<b>第一列，開火！</b>能力的最大使用次數。"
+  ],
+  "upg_adm_skimarshaluniq_statboost_name": [
+   "138da791",
+   "第一列，開火！"
+  ],
+  "upg_adm_skimarshaluniq_weapon_default_name": [
+   "657c2e5c",
+   "腕載爆彈槍"
+  ],
+  "upg_adm_skimarshaluniq_weapon_tasergoad_description": [
+   "9c4c7128",
+   "• <indent=3%>遠近程效果皆佳</indent>\n• <indent=3%>對步兵效果佳</indent>\n• <indent=3%>造成的傷害大於<b>腕載爆彈槍</b></indent>"
+  ],
+  "upg_adm_turretsmall_cognishvystubber_name": [
+   "a9e98bca",
+   "感知重型爆彈槍"
+  ],
+  "upg_adm_unit_adddatasmith_description": [
+   "81bfc22c",
+   "為每個此類單位增加一名工程技術神甫，增加最大生命值。"
+  ]
+ }
+}

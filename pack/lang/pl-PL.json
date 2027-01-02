@@ -1,0 +1,893 @@
+{
+ "_comment": "Translation into pl-PL, made by machine; corrections are welcome. See docs/pack-authoring.md of dow4-factions, \"Other languages\".",
+ "own": {
+  "Imperial Guard": "Gwardia Imperialna",
+  "Lord General": "Lord Generał",
+  "Commander of the regiment, with a plasma gunner bodyguard.": "Dowódca regimentu z ochroniarzem uzbrojonym w karabin plazmowy.",
+  "Primaris Psyker": "Psionik Primaris",
+  "Sanctioned battle psyker who throws lightning.": "Sankcjonowany psionik bitewny, który ciska błyskawicami.",
+  "Command": "Dowodzenie",
+  "Orders reach further with every Vox Relay and building the regiment holds.": "Rozkazy sięgają dalej z każdym Przekaźnikiem Vox i budynkiem utrzymanym przez regiment.",
+  "Cadian Castellan": "Cadiański Kasztelan",
+  "Regimental officer with a plasma pistol and chainsword. Joins a Cadian squad and spurs it on.": "Oficer regimentu z pistoletem plazmowym i mieczem łańcuchowym. Dołącza do oddziału Cadian i zagrzewa go do walki.",
+  "Officer": "Oficer",
+  "Commissar": "Komisarz",
+  "Political officer. Joins a Cadian squad and keeps it in the fight.": "Oficer polityczny. Dołącza do oddziału Cadian i nie pozwala mu opuścić walki.",
+  "Chimera": "Chimera",
+  "Tracked carrier with a multilaser. It carries one squad on foot, an officer with it included; nobody shoots from inside.": "Gąsienicowy transporter z multilaserem. Przewozi jeden pieszy oddział wraz z dołączonym oficerem; z wnętrza nikt nie strzela.",
+  "Light vehicle": "Lekki Pojazd",
+  "Ten Cadians with lasguns. Cheap, steady line infantry; plasma guns deal with armour.": "Dziesięciu Cadian z karabinami laserowymi. Tania, niezawodna piechota liniowa; z pancerzem radzą sobie karabiny plazmowe.",
+  "Twenty Cadians. Weak one by one, strong in a volley. Grenade launchers break up crowds.": "Dwudziestu Cadian. Pojedynczo słabi, silni w salwie. Granatniki rozbijają tłumy.",
+  "Cavalry with hunting lances. Fast, hits hard in the charge, dies if it stays.": "Kawaleria z lancami myśliwskimi. Szybka, mocno uderza w szarży, ginie, jeśli zostanie w miejscu.",
+  "Huge abhumans who hold the line in close combat.": "Ogromni abludzie, którzy utrzymują linię w walce wręcz.",
+  "Raises the regiment's buildings and repairs vehicles.": "Wznosi budynki regimentu i naprawia pojazdy.",
+  "Pair of Sentinels with plasma cannons.": "Para Sentineli z działami plazmowymi.",
+  "Crew-served heavy bolters, or lascannons against tanks.": "Ciężkie boltery z obsługą lub działa laserowe przeciwko czołgom.",
+  "Elite storm troops with hot-shot weapons.": "Elitarni szturmowcy z bronią laserową wysokiej mocy.",
+  "Light walker for scouting, with a multilaser or a missile launcher.": "Lekka zwiadowcza maszyna krocząca z multilaserem lub wyrzutnią rakiet.",
+  "Main battle tank of the Guard. Can be refitted as a Vanquisher or a Hydra.": "Podstawowy czołg bitewny Gwardii. Można go przebudować na Vanquishera lub Hydrę.",
+  "Heavy battle tank with the Oppressor cannon and a gatling cannon.": "Ciężki czołg bitewny z Działem Ciemiężcy i działkiem obrotowym.",
+  "Self-propelled Earthshaker cannon. Long reach, helpless up close.": "Samobieżne działo „Wstrząs Ziemi”. Daleki zasięg, bezbronne z bliska.",
+  "Super-heavy tank with eleven barrels.": "Superciężki czołg z jedenastoma lufami.",
+  "Void Shield Generator": "Generator Tarczy Pustki",
+  "First Rank, Fire!": "Pierwszy Szereg, Ognia!",
+  "Unlocks the <b>Full Ogryn Squad</b> Wargear for Ogryns.": "Odblokowuje wyposażenie <b>Pełny Oddział Ogrynów</b> dla Ogrynów.",
+  "Unlocks the <b>Expanded Sentinel Squadron</b> Wargear for Armoured Sentinels.": "Odblokowuje wyposażenie <b>Rozszerzony Szwadron Sentineli</b> dla Opancerzonych Sentineli.",
+  "Unlocks the <b>Full Sentinel Squadron</b> Wargear for Armoured Sentinels.": "Odblokowuje wyposażenie <b>Pełny Szwadron Sentineli</b> dla Opancerzonych Sentineli.",
+  "Unlocks the <b>Reinforced Rider Squadron</b> Wargear for Rough Riders.": "Odblokowuje wyposażenie <b>Wzmocniony Szwadron Jeźdźców</b> dla Dzikich Jeźdźców.",
+  "Unlocks the <b>Full Rider Squadron</b> Wargear for Rough Riders.": "Odblokowuje wyposażenie <b>Pełny Szwadron Jeźdźców</b> dla Dzikich Jeźdźców.",
+  "Increases maximum HP and unlocks the <b>Reinforced Ogryn Squad</b> Wargear for Ogryns.": "Zwiększa maksymalną liczbę PZ i odblokowuje wyposażenie <b>Wzmocniony Oddział Ogrynów</b> dla Ogrynów.",
+  "Unlocks this Wargear:\n• <indent=3%><b>Reinforced Platoon</b> for Cadian Infantry Platoons</indent>\n• <indent=3%><b>Reinforced Squad</b> for Cadian Shock Troops</indent>": "Odblokowuje to wyposażenie:\n• <indent=3%><b>Wzmocniony Pluton</b> dla Cadiańskich Plutonów Piechoty</indent>\n• <indent=3%><b>Wzmocniony Oddział</b> dla Oddziałów Uderzeniowych Cadii</indent>",
+  "Unlocks this Wargear:\n• <indent=3%><b>Full Platoon</b> for Cadian Infantry Platoons</indent>\n• <indent=3%><b>Full Squad</b> for Cadian Shock Troops</indent>": "Odblokowuje to wyposażenie:\n• <indent=3%><b>Pełny Pluton</b> dla Cadiańskich Plutonów Piechoty</indent>\n• <indent=3%><b>Pełny Oddział</b> dla Oddziałów Uderzeniowych Cadii</indent>",
+  "Unlocks this Wargear:\n• <indent=3%><b>Second Gun Crew</b> for Heavy Weapons Teams</indent>\n• <indent=3%><b>Reinforced Kasrkin Squad</b> for Kasrkin</indent>": "Odblokowuje to wyposażenie:\n• <indent=3%><b>Druga Obsługa Broni</b> dla Drużyn Broni Ciężkiej</indent>\n• <indent=3%><b>Wzmocniony Oddział Kasrkinów</b> dla Kasrkinów</indent>",
+  "Unlocks this Wargear:\n• <indent=3%><b>Full Gun Battery</b> for Heavy Weapons Teams</indent>\n• <indent=3%><b>Full Kasrkin Squad</b> for Kasrkin</indent>": "Odblokowuje to wyposażenie:\n• <indent=3%><b>Pełna Bateria Broni</b> dla Drużyn Broni Ciężkiej</indent>\n• <indent=3%><b>Pełny Oddział Kasrkinów</b> dla Kasrkinów</indent>",
+  "Utility Structure": "Konstrukcja Użytkowa",
+  "Commander": "Dowódca",
+  "Provides greater benefits to structures within the Vox Network.\n\nUnlocks research:\n• <indent=3%>Forward Observers</indent>\n• <indent=3%>Enginseer Detachment I</indent>\n• <indent=3%>Reinforced Squads</indent>\n• <indent=3%>Reinforced Heavy Teams</indent>\n• <indent=3%>Veteran Regiments</indent>\n• <indent=3%>Prefabricated Defences</indent>": "Zapewnia większe korzyści konstrukcjom w Sieci Vox.\n\nOdblokowuje badania:\n• <indent=3%>Wysunięci Obserwatorzy</indent>\n• <indent=3%>Oddelegowani Enginseerzy I</indent>\n• <indent=3%>Wzmocnione Oddziały</indent>\n• <indent=3%>Wzmocnione Ciężkie Drużyny</indent>\n• <indent=3%>Regimenty Weteranów</indent>\n• <indent=3%>Prefabrykowane Umocnienia</indent>",
+  "Provides greater benefits to structures within the Vox Network.\n\nUnlocks units:\n• <indent=3%>Ogryns</indent>\n\nUnlocks research:\n• <indent=3%>Efficient Logistics</indent>\n• <indent=3%>Enginseer Detachment II</indent>\n• <indent=3%>Dug In</indent>\n• <indent=3%>Ogryn Ration Bonus</indent>\n• <indent=3%>Full Squads</indent>\n• <indent=3%>Full Heavy Teams</indent>\n• <indent=3%>Full Ogryn Squads</indent>\n• <indent=3%>Reinforced Rider Squadrons</indent>": "Zapewnia większe korzyści konstrukcjom w Sieci Vox.\n\nOdblokowuje jednostki:\n• <indent=3%>Ogryni</indent>\n\nOdblokowuje badania:\n• <indent=3%>Wydajna Logistyka</indent>\n• <indent=3%>Oddelegowani Enginseerzy II</indent>\n• <indent=3%>Okopani</indent>\n• <indent=3%>Dodatkowe Racje dla Ogrynów</indent>\n• <indent=3%>Pełne Oddziały</indent>\n• <indent=3%>Pełne Ciężkie Drużyny</indent>\n• <indent=3%>Pełne Oddziały Ogrynów</indent>\n• <indent=3%>Wzmocnione Szwadrony Jeźdźców</indent>",
+  "Provides greater benefits to structures within the Vox Network.\n\nUnlocks structures:\n• <indent=3%>Motor Pool</indent>\n\nUnlocks research:\n• <indent=3%>Enginseer Detachment III</indent>\n• <indent=3%>Full Rider Squadrons</indent>\n• <indent=3%>Full Sentinel Squadrons</indent>\n• <indent=3%>Scout Sentinel Refit</indent>\n• <indent=3%>Expanded Sentinel Squadrons</indent>\n• <indent=3%>Munitorum Repair Crews</indent>": "Zapewnia większe korzyści konstrukcjom w Sieci Vox.\n\nOdblokowuje konstrukcje:\n• <indent=3%>Park Maszynowy</indent>\n\nOdblokowuje badania:\n• <indent=3%>Oddelegowani Enginseerzy III</indent>\n• <indent=3%>Pełne Szwadrony Jeźdźców</indent>\n• <indent=3%>Pełne Szwadrony Sentineli</indent>\n• <indent=3%>Przebudowa Sentineli Zwiadowczych</indent>\n• <indent=3%>Rozszerzone Szwadrony Sentineli</indent>\n• <indent=3%>Ekipy Naprawcze Munitorum</indent>",
+  "Frag Grenades": "Granaty Odłamkowe",
+  "• <indent=3%>Throw a grenade at target enemy, dealing area damage</indent>\n• <indent=3%>Vehicles are hit with a krak grenade instead</indent>\n• <indent=3%>Negates cover</indent>": "• <indent=3%>Rzuć granat we wrogi cel, zadając obrażenia obszarowe</indent>\n• <indent=3%>Pojazdy trafia zamiast tego granat przeciwpancerny</indent>\n• <indent=3%>Ignoruje osłony</indent>",
+  "Fresh Recruits": "Świeży Rekruci",
+  "Lost members of this squad are replaced one by one over time, at no cost.": "Utraceni członkowie tego oddziału są z czasem zastępowani jeden po drugim, bez żadnych kosztów.",
+  "Suppressing Fire": "Ogień Zaporowy",
+  "Enemies in range move slower and deal less damage for a duration.": "Przez pewien czas wrogowie w zasięgu poruszają się wolniej i zadają mniejsze obrażenia.",
+  "Storm Assault": "Szturm",
+  "Increases damage dealt and Armour Penetration for a duration.": "Przez pewien czas zwiększa zadawane obrażenia i penetrację pancerza.",
+  "Thick Skulls": "Grube Czaszki",
+  "Reduces all damage taken by this unit for a duration.": "Przez pewien czas zmniejsza wszystkie obrażenia odnoszone przez tę jednostkę.",
+  "Lance Charge": "Szarża z Lancami",
+  "Charge towards target location, dealing damage to enemies hit and knocking them down.": "Zaszarżuj w stronę wybranej lokalizacji, zadając obrażenia trafionym wrogom i powalając ich.",
+  "Target Spotted": "Cel Wykryty",
+  "Mark enemies in range, increasing all damage they take for a duration.\n\nSeveral Sentinels do not add up.": "Oznacz wrogów w zasięgu, na pewien czas zwiększając wszystkie odnoszone przez nich obrażenia.\n\nEfekty kilku Sentineli nie sumują się.",
+  "Overwatch": "Ognista Straż",
+  "Increases attack speed for a duration, but reduces movement speed.": "Przez pewien czas zwiększa szybkość ataku, ale zmniejsza prędkość ruchu.",
+  "Smoke Launchers": "Wyrzutnie Dymu",
+  "Reduces all damage taken by this vehicle for a duration.": "Przez pewien czas zmniejsza wszystkie obrażenia odnoszone przez ten pojazd.",
+  "Earthshaker Salvo": "Salwa „Wstrząs Ziemi”",
+  "Fire a salvo of shells at target enemy, dealing area damage.": "Wystrzel salwę pocisków we wrogi cel, zadając obrażenia obszarowe.",
+  "For Cadia!": "Za Cadię!",
+  "Units in range move faster and deal more damage for a duration.": "Przez pewien czas jednostki w zasięgu poruszają się szybciej i zadają większe obrażenia.",
+  "Lead by Example": "Przykład Dowódcy",
+  "While attached, the squad deals more damage and takes less damage.": "Po dołączeniu oddział zadaje większe obrażenia i odnosi mniejsze.",
+  "Stand Fast!": "Trwać na Posterunku!",
+  "Units in range take less damage for a duration.": "Przez pewien czas jednostki w zasięgu odnoszą mniejsze obrażenia.",
+  "Iron Discipline": "Żelazna Dyscyplina",
+  "While attached, the squad resists psychic attacks and status effects.": "Po dołączeniu oddział jest odporny na ataki psioniczne i efekty statusu.",
+  "Overcharged Shot": "Przeciążony Strzał",
+  "Fire a supercharged shot at target enemy, dealing area damage.": "Oddaj przeciążony strzał we wrogi cel, zadając obrażenia obszarowe.",
+  "Psychic Storm": "Burza Psioniczna",
+  "Damage all enemies in range and stun vehicles for a duration.": "Zadaj obrażenia wszystkim wrogom w zasięgu i na pewien czas ogłusz pojazdy.",
+  "Terrifying Visions": "Przerażające Wizje",
+  "Enemies in range deal less damage for a duration.": "Przez pewien czas wrogowie w zasięgu zadają mniejsze obrażenia.",
+  "Open to the Warp": "Otwarcie na Osnowę",
+  "Toggle to increase all damage dealt and taken by the Commander.": "Przełącz, aby zwiększyć wszystkie obrażenia zadawane i odnoszone przez Dowódcę.",
+  "Hold the Line": "Utrzymać Linię",
+  "Reduces all damage taken by this unit.": "Zmniejsza wszystkie obrażenia odnoszone przez tę jednostkę.",
+  "High-Explosive Shell": "Pocisk Burzący",
+  "Fire a high-explosive shell at target enemy, dealing area damage.": "Wystrzel pocisk burzący we wrogi cel, zadając obrażenia obszarowe.",
+  "Hunter-Killer Missiles": "Rakiety Łowcy-Zabójcy",
+  "Fire hunter-killer missiles at target enemy, dealing heavy damage.": "Wystrzel rakiety łowcy-zabójcy we wrogi cel, zadając wysokie obrażenia.",
+  "Fire the Oppressor cannon at target enemy, dealing heavy damage.": "Wystrzel z Działa Ciemiężcy we wrogi cel, zadając wysokie obrażenia.",
+  "Outriders": "Zwiad",
+  "This unit is invisible to enemies until it attacks, captures, or moves within detection range of an enemy.\n\nTakes reduced ranged damage when detected.": "Ta jednostka jest niewidzialna dla wrogów, dopóki nie zaatakuje, nie zacznie przejmować punktu lub nie znajdzie się w zasięgu wykrywania wroga.\n\nPo wykryciu odnosi mniejsze obrażenia dystansowe.",
+  "• <indent=3%>Sanctioned battle psyker</indent>\n• <indent=3%>Lengthens a squad's range</indent>\n• <indent=3%>Can reveal Fog of War</indent>": "• <indent=3%>Sankcjonowany psionik bitewny</indent>\n• <indent=3%>Zwiększa zasięg oddziału</indent>\n• <indent=3%>Może usuwać mgłę wojny</indent>",
+  "• <indent=3%>Sanctioned battle psyker</indent>\n• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Can reveal Fog of War</indent>": "• <indent=3%>Sankcjonowany psionik bitewny</indent>\n• <indent=3%>Skuteczność na wszystkich dystansach</indent>\n• <indent=3%>Może usuwać mgłę wojny</indent>",
+  "Battle Tank": "Czołg Bitewny",
+  "Tank Hunter": "Łowca Czołgów",
+  "Anti-Aircraft Tank": "Czołg Przeciwlotniczy",
+  "Super-Heavy Tank": "Superciężki Czołg",
+  "Heavy Walkers": "Ciężkie Maszyny Kroczące",
+  "Artillery": "Artyleria",
+  "Increases the range of Spotter Vision.": "Zwiększa zasięg Wizji Obserwatorów.",
+  "Spotter Vision Range": "Zasięg Wizji Obserwatorów",
+  "Vox Relay Production Costs": "Koszty produkcji Przekaźnika Vox",
+  "Witchfire": "Wiedźmi Ogień",
+  "First Rank, Fire!: Extra Charges": "Pierwszy Szereg, Ognia!: Dodatkowe Ładunki",
+  "Wrist Plasma Gun": "Naręczny Karabin Plazmowy",
+  "Warp Lash": "Bicz Osnowy",
+  "Warp Lance": "Lanca Osnowy",
+  "Flamers and Plasma Guns": "Miotacze Ognia i Karabiny Plazmowe",
+  "Plasma Guns and Flamers": "Karabiny Plazmowe i Miotacze Ognia",
+  "Oppressor Cannon Shot": "Strzał z Działa Ciemiężcy",
+  "Full Ogryn Squads": "Pełne Oddziały Ogrynów",
+  "Ride Through": "Przejazd przez Szeregi",
+  "Expanded Sentinel Squadron (Missiles)": "Rozszerzony Szwadron Sentineli (Rakiety)",
+  "Lightning Claw": "Szpon Błyskawic",
+  "Reinforced Squads": "Wzmocnione Oddziały",
+  "Full Squads": "Pełne Oddziały",
+  "Reinforced Heavy Teams": "Wzmocnione Ciężkie Drużyny",
+  "Full Heavy Teams": "Pełne Ciężkie Drużyny",
+  "Command Squad": "Oddział Dowodzenia",
+  "Wrist Storm Bolter": "Naręczny Bolter Szturmowy",
+  "Melta Cutter": "Przecinak Melta",
+  "Ogryn Ration Bonus": "Dodatkowe Racje dla Ogrynów",
+  "Prescience": "Prekognicja",
+  "Wrist Bolter": "Naręczny Bolter",
+  "Vox Booster": "Wzmacniacz Vox",
+  "Prefabricated Defences": "Prefabrykowane Umocnienia",
+  "Barracks Mobilisation": "Mobilizacja Koszar",
+  "Aimed Volleys": "Mierzone Salwy",
+  "Veteran Instructors": "Instruktorzy Weterani",
+  "Servo-Skull": "Serwoczaszka",
+  "Change Orders": "Zmiana Rozkazów",
+  "Force Staff": "Kostur Mocy",
+  "Laspistol": "Pistolet Laserowy",
+  "Heavy Bolter Emplacement": "Stanowisko Ciężkiego Boltera",
+  "Expanded Sentinel Squadrons": "Rozszerzone Szwadrony Sentineli",
+  "Full Sentinel Squadrons": "Pełne Szwadrony Sentineli",
+  "Reinforced Rider Squadrons": "Wzmocnione Szwadrony Jeźdźców",
+  "Full Rider Squadrons": "Pełne Szwadrony Jeźdźców",
+  "Scout Sentinel Refit": "Przebudowa Sentineli Zwiadowczych",
+  "Penetrator Rounds": "Pociski Penetrujące",
+  "Larger Command Squad": "Większy Oddział Dowodzenia",
+  "Lascannon Emplacement": "Stanowisko Działa Laserowego",
+  "Sentinel Deployment": "Rozmieszczenie Sentineli",
+  "Cadian Conditioning": "Cadiański Trening",
+  "Heavy Weapons Mobilisation": "Mobilizacja Broni Ciężkiej",
+  "Munitorum Repair Crews": "Ekipy Naprawcze Munitorum",
+  "Plasma Emplacement": "Stanowisko Plazmowe",
+  "Improved Repairs": "Ulepszone Naprawy",
+  "Kasrkin and Heavy Weapons Refit": "Przezbrojenie Kasrkinów i Broni Ciężkiej",
+  "Attach Enginseer": "Dołącz Enginseera",
+  "Void Shield": "Tarcza Pustki",
+  "Warp Flame": "Płomień Osnowy",
+  "Gun Platform Drop": "Zrzut Platformy Ogniowej",
+  "Full Ogryn Squad": "Pełny Oddział Ogrynów",
+  "Haywire Grenade": "Granat Elektromagnetyczny",
+  "Rough Rider Lances": "Lance Dzikich Jeźdźców",
+  "Leman Russ Vanquisher": "Leman Russ Vanquisher",
+  "Heavy Flamer Emplacement": "Stanowisko Ciężkiego Miotacza Ognia",
+  "Leman Russ Battle Cannon": "Działo Bitewne Leman Russa",
+  "Vanquisher Cannon": "Działo Vanquishera",
+  "Reinforced Ogryn Squad": "Wzmocniony Oddział Ogrynów",
+  "Lascannon": "Działo Laserowe",
+  "Kasrkin Flamers": "Miotacze Ognia Kasrkinów",
+  "Command Vox": "Vox Dowódczy",
+  "Oppressor Cannon": "Działo Ciemiężcy",
+  "Iron Will": "Żelazna Wola",
+  "Motor Pool Uplink": "Łącze Parku Maszynowego",
+  "Basilisk": "Bazyliszek",
+  "Voice of Command": "Głos Dowódcy",
+  "Leman Russ Reinforcements": "Wsparcie Leman Russów",
+  "Full Kasrkin Squad": "Pełny Oddział Kasrkinów",
+  "Listening Post Reinforcement": "Wzmocnienie Posterunku Nasłuchowego",
+  "Full Squad": "Pełny Oddział",
+  "Plasma Gun": "Karabin Plazmowy",
+  "Earthshaker Cannon": "Działo „Wstrząs Ziemi”",
+  "Warp-Charged Strikes": "Ciosy Naładowane Osnową",
+  "Multilaser": "Multilaser",
+  "Sentinel Missile Launcher I": "Wyrzutnia Rakiet Sentinela I",
+  "Sentinel Missile Launcher II": "Wyrzutnia Rakiet Sentinela II",
+  "Sentinel Missile Launcher": "Wyrzutnia Rakiet Sentinela",
+  "Full Gun Battery": "Pełna Bateria Broni",
+  "Reinforced Kasrkin Squad": "Wzmocniony Oddział Kasrkinów",
+  "Listening Post Mk II": "Posterunek Nasłuchowy Mk II",
+  "Listening Post Mk III": "Posterunek Nasłuchowy Mk III",
+  "Reinforced Squad": "Wzmocniony Oddział",
+  "Vehicle Repair Crews": "Ekipy Naprawy Pojazdów",
+  "Missile Launcher": "Wyrzutnia Rakiet",
+  "Second Gun Crew": "Druga Obsługa Broni",
+  "Full Platoon": "Pełny Pluton",
+  "Conscription": "Pobór",
+  "Veteran Regiments": "Regimenty Weteranów",
+  "Hydra": "Hydra",
+  "Hydra Autocannons": "Działa Automatyczne Hydry",
+  "Full Sentinel Squadron": "Pełny Szwadron Sentineli",
+  "Kasrkin Plasma Guns": "Karabiny Plazmowe Kasrkinów",
+  "Full Rider Squadron": "Pełny Szwadron Jeźdźców",
+  "Reinforced Platoon": "Wzmocniony Pluton",
+  "Repairs": "Naprawy",
+  "Earthshaker Barrage": "Ostrzał „Wstrząs Ziemi”",
+  "Expanded Sentinel Squadron": "Rozszerzony Szwadron Sentineli",
+  "Reinforced Rider Squadron": "Wzmocniony Szwadron Jeźdźców",
+  "Not One Step Back": "Ani Kroku Wstecz",
+  "Baneblade Deployment": "Rozmieszczenie Baneblade'a",
+  "Plasma Cannon": "Działo Plazmowe",
+  "Grenade Launcher": "Granatnik",
+  "Cadian Marksmanship": "Cadiańskie Strzelectwo",
+  "Spotter Accuracy": "Celność Obserwatorów",
+  "Munitorum Efficiency": "Wydajność Munitorum",
+  "Flak Armour": "Pancerz Przeciwodłamkowy",
+  "Vehicle Armour Plating": "Opancerzenie Pojazdów",
+  "Void Shield Recharge": "Ładowanie Tarczy Pustki",
+  "Baneblade": "Baneblade",
+  "Hot-Shot Power Packs": "Ogniwa Wysokiej Mocy",
+  "Enginseer Detachment I": "Oddelegowani Enginseerzy I",
+  "Enginseer Detachment II": "Oddelegowani Enginseerzy II",
+  "Enginseer Detachment III": "Oddelegowani Enginseerzy III",
+  "Vox Network Bonus": "Premia Sieci Vox",
+  "Field Repair": "Naprawa Polowa",
+  "Plasma Generator I": "Generator Plazmy I",
+  "Plasma Generator II": "Generator Plazmy II",
+  "Plasma Generator III": "Generator Plazmy III",
+  "Dug In": "Okopani",
+  "Spotter Range": "Zasięg Obserwatorów",
+  "Rapid Mobilisation": "Błyskawiczna Mobilizacja",
+  "Vox Relay Plating": "Opancerzenie Przekaźników Vox",
+  "Efficient Logistics": "Wydajna Logistyka",
+  "Ogryns": "Ogryni",
+  "Techpriest Enginseer": "Techkapłan Enginseer",
+  "Plasma Generator": "Generator Plazmy",
+  "Headquarters Auspex": "Auspex Kwatery Głównej",
+  "Battle Hymns": "Hymny Bitewne",
+  "Listening Post": "Posterunek Nasłuchowy",
+  "Smoke Barrage": "Zasłona Dymna",
+  "Listening Posts": "Posterunki Nasłuchowe",
+  "Cadian Shock Troops": "Oddziały Uderzeniowe Cadii",
+  "Kasrkin": "Kasrkini",
+  "Scout Sentinel": "Sentinel Zwiadowczy",
+  "Leman Russ": "Leman Russ",
+  "Valkyrie Transport": "Transporter Walkiria",
+  "Forward Observers": "Wysunięci Obserwatorzy",
+  "Heavy Weapons Team": "Drużyna Broni Ciężkiej",
+  "Infantry Barracks": "Koszary Piechoty",
+  "Tactica Control": "Centrum Tactica",
+  "Motor Pool": "Park Maszynowy",
+  "Mars Pattern Command": "Dowództwo Wzoru Mars",
+  "Large Void Shield Generator": "Duży Generator Tarczy Pustki",
+  "Bayonet Drill": "Musztra Bagnetowa",
+  "Vox Relay Range": "Zasięg Przekaźników Vox",
+  "Vehicle Weapon Calibration": "Kalibracja Broni Pojazdów",
+  "Weapon Emplacement": "Stanowisko Broni",
+  "Cadian Infantry Platoon": "Cadiański Pluton Piechoty",
+  "Headquarters Void Shield": "Tarcza Pustki Kwatery Głównej",
+  "Vox Relay Boost": "Wzmocnienie Przekaźników Vox",
+  "Rough Riders": "Dzicy Jeźdźcy",
+  "Armoured Sentinels": "Opancerzone Sentinele",
+  "Rogal Dorn Battle Tank": "Czołg Bitewny Rogal Dorn",
+  "Power Node": "Węzeł Energetyczny",
+  "Vox Relay": "Przekaźnik Vox",
+  "Regimental Command": "Dowództwo Regimentu",
+  "8th Cadian": "8. Cadiański",
+  "101st Vendoland": "101. Vendolandzki",
+  "110th Cadian": "110. Cadiański",
+  "180th Cadian": "180. Cadiański",
+  "31st Harakoni Warhawks": "31. Harakońskie Jastrzębie Wojny",
+  "412th Cadian": "412. Cadiański",
+  "51st Coronana Grenadiers": "51. Coronańscy Grenadierzy",
+  "252nd Kauravan Conservator": "252. Kauravańscy Konserwatorzy",
+  "Rough Rider": "Dziki Jeździec",
+  "Rough Rider Sergeant": "Sierżant Dzikich Jeźdźców",
+  "Ogryn": "Ogryn",
+  "Kasrkin Plasma": "Kasrkin z Karabinem Plazmowym",
+  "Kasrkin Flamer": "Kasrkin z Miotaczem Ognia",
+  "Heavy Bolter Team": "Drużyna z Ciężkim Bolterem",
+  "Lascannon Team": "Drużyna z Działem Laserowym",
+  "Enginseer": "Enginseer",
+  "General": "Generał",
+  "Psyker": "Psionik",
+  "Headquarters": "Kwatera Główna",
+  "Barracks": "Koszary",
+  "Tactica": "Centrum Tactica",
+  "Mars Pattern": "Wzór Mars",
+  "Shield": "Tarcza",
+  "Shield Large": "Duża Tarcza",
+  "Delivery": "Zrzut",
+  "Listening Post 2": "Posterunek Nasłuchowy 2",
+  "Listening Post 3": "Posterunek Nasłuchowy 3",
+  "Generator": "Generator",
+  "Turret": "Wieża",
+  "Turret Lascannon": "Wieża z Działem Laserowym",
+  "Turret Plasma": "Wieża Plazmowa",
+  "Turret Flamer": "Wieża z Miotaczem Ognia"
+ },
+ "borrowed": {
+  "abi_adm_datasmith_protocol_switch_attached_condition_failed": [
+   "b3b854bc",
+   "Wymaga dołączonej jednostki: Opancerzone Sentinele"
+  ],
+  "bdg_adm_hq_s1_description": [
+   "c8fe020d",
+   "• <indent=3%>Produkuje podstawową piechotę</indent>\n• <indent=3%>Produkuje Dowódców</indent>\n• <indent=3%>Tworzy Sieć Vox</indent>"
+  ],
+  "bdg_adm_hq_s1_name": [
+   "44de8c6f",
+   "Dowództwo Regimentu"
+  ],
+  "bdg_adm_katadelivery_s1_name": [
+   "df5bc1a8",
+   "Drużyny Broni Ciężkiej"
+  ],
+  "bdg_adm_listeningpost_s1_description": [
+   "a30d890b",
+   "• <indent=3%>Zapewnia rekwizycję</indent>\n• <indent=3%>Zapobiega przejęciu przez wroga</indent>\n• <indent=3%>Zwiększa moc Sieci Vox</indent>"
+  ],
+  "bdg_adm_listeningpost_s1_name": [
+   "b9b88332",
+   "Posterunek Nasłuchowy I"
+  ],
+  "bdg_adm_listeningpost_s2_description": [
+   "546eaca4",
+   "• <indent=3%>Zapewnia rekwizycję</indent>\n• <indent=3%>Ma Ciężki Bolter</indent>\n• <indent=3%>Zwiększa moc Sieci Vox</indent>"
+  ],
+  "bdg_adm_listeningpost_s2_name": [
+   "3c6d5290",
+   "Posterunek Nasłuchowy II"
+  ],
+  "bdg_adm_listeningpost_s3_description": [
+   "c30b4f27",
+   "• <indent=3%>Zapewnia rekwizycję</indent>\n• <indent=3%>Ma Podwójny Ciężki Bolter</indent>\n• <indent=3%>Zwiększa moc Sieci Vox</indent>"
+  ],
+  "bdg_adm_listeningpost_s3_name": [
+   "ebc99ea5",
+   "Posterunek Nasłuchowy III"
+  ],
+  "bdg_adm_powergenerator_s1_description": [
+   "a902b308",
+   "• <indent=3%>Zapewnia dodatkową energię</indent>\n• <indent=3%>Niska wytrzymałość</indent>\n• <indent=3%>Zwiększa moc Sieci Vox</indent>"
+  ],
+  "bdg_adm_powergenerator_s1_name": [
+   "817f4f12",
+   "Generator Plazmy"
+  ],
+  "bdg_adm_production1_s1_description": [
+   "36e48636",
+   "• <indent=3%>Produkuje jednostki Cadian</indent>\n• <indent=3%>Zapewnia badania</indent>\n• <indent=3%>Zwiększa moc Sieci Vox</indent>"
+  ],
+  "bdg_adm_production1_s1_name": [
+   "510f9f3d",
+   "Koszary Piechoty"
+  ],
+  "bdg_adm_production2_s1_description": [
+   "b596c30f",
+   "• <indent=3%>Produkuje jednostki wsparcia regimentu</indent>\n• <indent=3%>Zapewnia badania</indent>\n• <indent=3%>Zwiększa moc Sieci Vox</indent>"
+  ],
+  "bdg_adm_production2_s1_name": [
+   "9205f05e",
+   "Centrum Tactica"
+  ],
+  "bdg_adm_production3_s1_description": [
+   "4b1d60e6",
+   "• <indent=3%>Produkuje pojazdy</indent>\n• <indent=3%>Zapewnia badania</indent>\n• <indent=3%>Zwiększa moc Sieci Vox</indent>"
+  ],
+  "bdg_adm_production3_s1_name": [
+   "07154a22",
+   "Park Maszynowy"
+  ],
+  "bdg_adm_production4_s1_description": [
+   "017db054",
+   "• <indent=3%>Rozmieszcza Baneblade'a</indent>\n• <indent=3%>Można rozmieścić wszędzie w polu widzenia</indent>\n• <indent=3%>Zadaje obrażenia obszarowe przed rozmieszczeniem</indent>"
+  ],
+  "bdg_adm_production4_s1_name": [
+   "b5936e27",
+   "Dowództwo Wzoru Mars"
+  ],
+  "bdg_adm_pylon_s1_description": [
+   "6b4301ce",
+   "• <indent=3%>Rozbudowuje Sieć Vox</indent>\n• <indent=3%>Zwiększa moc Sieci Vox</indent>\n• <indent=3%>Niska wytrzymałość</indent>"
+  ],
+  "bdg_adm_pylon_s1_name": [
+   "47e2ba72",
+   "Przekaźnik Vox"
+  ],
+  "bdg_adm_pylon_s1_networked_name": [
+   "47e2ba72",
+   "Przekaźnik Vox"
+  ],
+  "bdg_adm_shieldlarge_s1_description": [
+   "b166cc5a",
+   "• <indent=3%>Neutralizuje wszystkie nadchodzące ataki dystansowe</indent>\n• <indent=3%>Ataki dystansowe zmniejszają siłę osłony</indent>\n• <indent=3%>Zwiększa moc Sieci Vox</indent>"
+  ],
+  "bdg_adm_shieldlarge_s1_name": [
+   "e5e3dc36",
+   "Duży Generator Tarczy Pustki"
+  ],
+  "bdg_adm_shieldsmall_s1_description": [
+   "62912754",
+   "• <indent=3%>Zmniejsza obrażenia dystansowe odnoszone przez przebywające tu jednostki</indent>\n• <indent=3%>Pochłania obrażenia zadawane przebywającym tu jednostkom w trakcie walki wręcz</indent>\n• <indent=3%>Zwiększa moc Sieci Vox</indent>"
+  ],
+  "bdg_adm_shieldsmall_s1_name": [
+   "c135b458",
+   "Generator Tarczy Pustki"
+  ],
+  "bdg_adm_turretsmall_cognisflamer_s1_description": [
+   "38142433",
+   "• <indent=3%>Wyjątkowa skuteczność przeciwko lekkim pancerzom</indent>\n• <indent=3%>Zadaje obrażenia obszarowe</indent>\n• <indent=3%>Zwiększa moc Sieci Vox</indent>"
+  ],
+  "bdg_adm_turretsmall_cognisflamer_s1_name": [
+   "cab73f24",
+   "Stanowisko Ciężkiego Boltera"
+  ],
+  "bdg_adm_turretsmall_cognisflamer_strat_s1_description": [
+   "38142433",
+   "• <indent=3%>Wyjątkowa skuteczność przeciwko lekkim pancerzom</indent>\n• <indent=3%>Zadaje obrażenia obszarowe</indent>\n• <indent=3%>Zwiększa moc Sieci Vox</indent>"
+  ],
+  "bdg_adm_turretsmall_cognisflamer_strat_s1_name": [
+   "cab73f24",
+   "Stanowisko Ciężkiego Boltera"
+  ],
+  "bdg_adm_turretsmall_cognishvystubber_s1_description": [
+   "7ece3879",
+   "• <indent=3%>Dobra skuteczność przeciwko lekkim pancerzom</indent>\n• <indent=3%>Wysoka szybkostrzelność</indent>\n• <indent=3%>Zwiększa moc Sieci Vox</indent>"
+  ],
+  "bdg_adm_turretsmall_cognishvystubber_s1_name": [
+   "cab73f24",
+   "Stanowisko Ciężkiego Boltera"
+  ],
+  "bdg_adm_turretsmall_cognishvystubber_strat_s1_description": [
+   "7ece3879",
+   "• <indent=3%>Dobra skuteczność przeciwko lekkim pancerzom</indent>\n• <indent=3%>Wysoka szybkostrzelność</indent>\n• <indent=3%>Zwiększa moc Sieci Vox</indent>"
+  ],
+  "bdg_adm_turretsmall_cognishvystubber_strat_s1_name": [
+   "cab73f24",
+   "Stanowisko Ciężkiego Boltera"
+  ],
+  "bdg_adm_turretsmall_cognislascannon_s1_description": [
+   "9dfb9caa",
+   "• <indent=3%>Wyjątkowa skuteczność przeciwko pojazdom</indent>\n• <indent=3%>Niska szybkostrzelność</indent>\n• <indent=3%>Zwiększa moc Sieci Vox</indent>"
+  ],
+  "bdg_adm_turretsmall_cognislascannon_s1_name": [
+   "cab73f24",
+   "Stanowisko Ciężkiego Boltera"
+  ],
+  "bdg_adm_turretsmall_cognislascannon_strat_s1_description": [
+   "9dfb9caa",
+   "• <indent=3%>Wyjątkowa skuteczność przeciwko pojazdom</indent>\n• <indent=3%>Niska szybkostrzelność</indent>\n• <indent=3%>Zwiększa moc Sieci Vox</indent>"
+  ],
+  "bdg_adm_turretsmall_cognislascannon_strat_s1_name": [
+   "cab73f24",
+   "Stanowisko Ciężkiego Boltera"
+  ],
+  "bdg_adm_turretsmall_plasmaculverin_s1_description": [
+   "61351254",
+   "• <indent=3%>Dobra skuteczność przeciwko ciężko opancerzonym celom</indent>\n• <indent=3%>Wysoka celność</indent>\n• <indent=3%>Zwiększa moc Sieci Vox</indent>"
+  ],
+  "bdg_adm_turretsmall_plasmaculverin_s1_name": [
+   "cab73f24",
+   "Stanowisko Ciężkiego Boltera"
+  ],
+  "bdg_adm_turretsmall_plasmaculverin_strat_s1_description": [
+   "61351254",
+   "• <indent=3%>Dobra skuteczność przeciwko ciężko opancerzonym celom</indent>\n• <indent=3%>Wysoka celność</indent>\n• <indent=3%>Zwiększa moc Sieci Vox</indent>"
+  ],
+  "bdg_adm_turretsmall_plasmaculverin_strat_s1_name": [
+   "cab73f24",
+   "Stanowisko Ciężkiego Boltera"
+  ],
+  "noosphere_network_menu_title": [
+   "348cc07b",
+   "Moc Sieci Vox"
+  ],
+  "rec_adm_build_production1": [
+   "fbf5b535",
+   "Zbuduj Koszary Piechoty"
+  ],
+  "rec_adm_build_production1_plain": [
+   "fa76f050",
+   "Zbuduj, aby produkować jednostki Cadian"
+  ],
+  "rec_adm_build_production2": [
+   "f2012380",
+   "Zbuduj Centrum Tactica"
+  ],
+  "rec_adm_build_production2_plain": [
+   "eb96ad8b",
+   "Zbuduj, aby produkować jednostki wsparcia regimentu"
+  ],
+  "rec_adm_build_production3": [
+   "99f1a16e",
+   "Zbuduj Park Maszynowy"
+  ],
+  "rec_adm_build_production4": [
+   "c15f4002",
+   "Dostępne Dowództwo Wzoru Mars"
+  ],
+  "rec_adm_build_production4_plain": [
+   "7e3129db",
+   "Rozmieść, aby wyprodukować Baneblade'a"
+  ],
+  "rec_adm_noosphere_network": [
+   "8380671c",
+   "Stwórz Sieć Vox"
+  ],
+  "rec_adm_noosphere_network_plain": [
+   "605b4de3",
+   "Buduj konstrukcje w pobliżu Dowództwa Regimentu"
+  ],
+  "rec_adm_research_hq": [
+   "97a7b443",
+   "Dostępne badania: Dowództwo Regimentu"
+  ],
+  "rec_adm_research_production1": [
+   "09ba9508",
+   "Dostępne badania: Koszary Piechoty"
+  ],
+  "rec_adm_research_production2": [
+   "676215c6",
+   "Dostępne badania: Centrum Tactica"
+  ],
+  "rec_adm_research_production3": [
+   "8400c37c",
+   "Dostępne badania: Park Maszynowy"
+  ],
+  "res_adm_datasmith_free_1_description": [
+   "36eca93e",
+   "Techkapłani Enginseerzy mogą być szybko produkowani za darmo, dopóki na polu walki jest ich najwyżej 2."
+  ],
+  "res_adm_datasmith_free_2_description": [
+   "fb0bcfde",
+   "Techkapłani Enginseerzy mogą być szybko produkowani za darmo, dopóki na polu walki jest ich najwyżej 4."
+  ],
+  "res_adm_datasmith_free_3_description": [
+   "0d5a8cfe",
+   "Techkapłani Enginseerzy mogą być szybko produkowani za darmo, dopóki na polu walki jest ich najwyżej 8."
+  ],
+  "res_adm_fortification_price_reduction_description": [
+   "e5bc61e4",
+   "Obniża koszty produkcji następujących konstrukcji:\n• <indent=3%>Przekaźnik Vox</indent>\n• <indent=3%>Stanowisko Ciężkiego Boltera</indent>\n• <indent=3%>Generator Tarczy Pustki</indent>\n• <indent=3%>Duży Generator Tarczy Pustki</indent>"
+  ],
+  "res_adm_hq_damage_cult_description": [
+   "958c0009",
+   "Zwiększa wszystkie obrażenia zadawane przez jednostki z Centrów Tactica."
+  ],
+  "res_adm_hq_damage_skitarii_description": [
+   "3d7e40c2",
+   "Zwiększa wszystkie obrażenia zadawane przez jednostki z Koszar Piechoty i Parków Maszynowych."
+  ],
+  "res_adm_moremodels_electropriest_upgrade2_description": [
+   "948ded10",
+   "Odblokowuje wyposażenie <b>Wzmocnienie Sił II</b> dla Ogrynów."
+  ],
+  "res_adm_moremodels_kastelan_upgrade1_description": [
+   "ae202b7c",
+   "Odblokowuje wyposażenie </b>Wzmocnienie Sił I</b> dla Opancerzonych Sentineli."
+  ],
+  "res_adm_moremodels_kastelan_upgrade2_description": [
+   "1f7d93f6",
+   "Odblokowuje wyposażenie <b>Wzmocnienie Sił II</b> dla Opancerzonych Sentineli."
+  ],
+  "res_adm_moremodels_sicarian_upgrade1_description": [
+   "4f7f77c1",
+   "Odblokowuje wyposażenie <b>Wzmocnienie Sił I</b> dla Dzikich Jeźdźców."
+  ],
+  "res_adm_moremodels_sicarian_upgrade1_name": [
+   "d642c940",
+   "Rozbudowa Kohorty Dzikich Jeźdźców"
+  ],
+  "res_adm_moremodels_sicarian_upgrade2_description": [
+   "32fdf962",
+   "Odblokowuje wyposażenie <b>Wzmocnienie Sił II</b> dla Dzikich Jeźdźców."
+  ],
+  "res_adm_moremodels_sicarian_upgrade2_name": [
+   "d277c702",
+   "Większa Rozbudowa Kohorty Dzikich Jeźdźców"
+  ],
+  "res_adm_production1_ironstrider_buff_description": [
+   "ad9aed7f",
+   "Zwiększa maksymalną liczbę PZ Sentineli Zwiadowczych."
+  ],
+  "res_adm_production1_moremodels_upgrade1_description": [
+   "0fce00d2",
+   "Odblokowuje wyposażenie <b>Wzmocnienie Sił I</b> dla następujących jednostek:\n• <indent=3%>Cadiański Pluton Piechoty</indent>\n• <indent=3%>Oddziały Uderzeniowe Cadii</indent>"
+  ],
+  "res_adm_production1_moremodels_upgrade2_description": [
+   "947065cf",
+   "Odblokowuje wyposażenie <b>Wzmocnienie Sił II</b> dla następujących jednostek:\n• <indent=3%>Cadiański Pluton Piechoty</indent>\n• <indent=3%>Oddziały Uderzeniowe Cadii</indent>"
+  ],
+  "res_adm_production2_electropriest_buff_description": [
+   "9c92bdb9",
+   "Zwiększa maksymalną liczbę PZ i odblokowuje wyposażenie <b>Wzmocnienie Sił I</b> dla Ogrynów."
+  ],
+  "res_adm_production2_moremodels_upgrade1_description": [
+   "3842f0d8",
+   "Odblokowuje wyposażenie <b>Wzmocnienie Sił I</b> dla następujących jednostek:\n• <indent=3%>Drużyny Broni Ciężkiej</indent>\n• <indent=3%>Kasrkini</indent>"
+  ],
+  "res_adm_production2_moremodels_upgrade2_description": [
+   "c0fb6b3b",
+   "Odblokowuje wyposażenie <b>Wzmocnienie Sił II</b> dla następujących jednostek:\n• <indent=3%>Drużyny Broni Ciężkiej</indent>\n• <indent=3%>Kasrkini</indent>"
+  ],
+  "res_adm_selfrepair_basebuilding_description": [
+   "0567fb47",
+   "Zwiększa tempo regeneracji PZ wszystkich konstrukcji.\n\nNie dotyczy następujących konstrukcji:\n• <indent=3%>Posterunek Nasłuchowy</indent>\n• <indent=3%>Generator Plazmy</indent>\n• <indent=3%>Generator Tarczy Pustki</indent>\n• <indent=3%>Duży Generator Tarczy Pustki</indent>"
+  ],
+  "res_adm_tank_damage_description": [
+   "59512024",
+   "Zwiększa obrażenia zadawane przez następujące jednostki:\n• <indent=3%>Leman Russy</indent>\n• <indent=3%>Czołgi Bitewne Rogal Dorn</indent>"
+  ],
+  "res_adm_veterancy_production2_description": [
+   "5eb54a0b",
+   "Techkapłani Enginseerzy zaraz po wyprodukowaniu mają biegłość bojową na poziomie 3.\n\nWszystkie inne jednostki z Centrów Tactica zaczynają z biegłością bojową na poziomie 1."
+  ],
+  "tooltip_abi_adm_datasmith_attach_character_content": [
+   "5dfbdb2a",
+   "Techkapłani Enginseerzy mogą przyłączać się do Opancerzonych Sentineli, zwiększając ich skuteczność."
+  ],
+  "tooltip_abi_adm_datasmith_protocol_switch_content": [
+   "aa9ba72c",
+   "Przełącz protokół bojowy dołączonych Opancerzonych Sentineli."
+  ],
+  "tooltip_abi_adm_kastelan_protocol_aegis_content": [
+   "a9f5d5dc",
+   "Ta jednostka jest mobilna i nie korzysta ze zdolności <b>Ognista Straż</b>."
+  ],
+  "tooltip_abi_adm_kastelan_protocol_protector_title": [
+   "b1a7f735",
+   "Ognista Straż"
+  ],
+  "tooltip_abi_adm_skimarshaluniq_statboost_addcharges_content": [
+   "55d2bb30",
+   "Zwiększa maksymalną liczbę ładunków zdolności <b>Pierwszy Szereg, Ognia!</b>."
+  ],
+  "tooltip_abi_adm_skimarshaluniq_statboost_title": [
+   "138da791",
+   "Pierwszy Szereg, Ognia!"
+  ],
+  "tooltip_noosphere_network_buff_content": [
+   "ca4eb607",
+   "Konstrukcje i jednostki w Sieci Vox zyskują różne korzyści.\n\nBuduj konstrukcje w obrębie sieci, aby zwiększyć zapewniane korzyści."
+  ],
+  "tooltip_noosphere_network_buff_title": [
+   "7b0a7015",
+   "Sieć Vox"
+  ],
+  "tooltip_noosphere_network_status_effect_level_0_content": [
+   "50d89b65",
+   "Ta konstrukcja nie jest połączona z Siecią Vox i nie czerpie z niej korzyści."
+  ],
+  "tooltip_overview_noosphere_network_buff_content": [
+   "7cac3521",
+   "Im większa moc Sieci Vox, tym większe korzyści zyskują znajdujące się w niej konstrukcje i jednostki.\n\nBuduj konstrukcje w zasięgu sieci, aby zwiększyć moc sieci."
+  ],
+  "tooltip_overview_noosphere_network_buff_level_10_content": [
+   "e55cf5e6",
+   "Zapewnia większe korzyści konstrukcjom w Sieci Vox."
+  ],
+  "tooltip_overview_noosphere_network_buff_level_11_content": [
+   "e55cf5e6",
+   "Zapewnia większe korzyści konstrukcjom w Sieci Vox."
+  ],
+  "tooltip_overview_noosphere_network_buff_level_12_content": [
+   "e55cf5e6",
+   "Zapewnia większe korzyści konstrukcjom w Sieci Vox."
+  ],
+  "tooltip_overview_noosphere_network_buff_level_13_content": [
+   "e55cf5e6",
+   "Zapewnia większe korzyści konstrukcjom w Sieci Vox."
+  ],
+  "tooltip_overview_noosphere_network_buff_level_14_content": [
+   "e55cf5e6",
+   "Zapewnia większe korzyści konstrukcjom w Sieci Vox."
+  ],
+  "tooltip_overview_noosphere_network_buff_level_15_content": [
+   "e55cf5e6",
+   "Zapewnia większe korzyści konstrukcjom w Sieci Vox."
+  ],
+  "tooltip_overview_noosphere_network_buff_level_1_content": [
+   "e55cf5e6",
+   "Zapewnia większe korzyści konstrukcjom w Sieci Vox."
+  ],
+  "tooltip_overview_noosphere_network_buff_level_3_content": [
+   "e55cf5e6",
+   "Zapewnia większe korzyści konstrukcjom w Sieci Vox."
+  ],
+  "tooltip_overview_noosphere_network_buff_level_5_content": [
+   "d1a494dc",
+   "Zapewnia większe korzyści konstrukcjom w Sieci Vox.\n\nOdblokowuje jednostki:\n• <indent=3%>Sentinel Zwiadowczy</indent>\n• <indent=3%>Opancerzone Sentinele</indent>\n\nOdblokowuje konstrukcje:\n• <indent=3%>Dowództwo Regimentu</indent>"
+  ],
+  "tooltip_overview_noosphere_network_buff_level_7_content": [
+   "f53d666d",
+   "Zapewnia większe korzyści konstrukcjom w Sieci Vox.\n\nOdblokowuje jednostki:\n• <indent=3%>Czołg Bitewny Rogal Dorn</indent>"
+  ],
+  "tooltip_overview_noosphere_network_buff_level_8_content": [
+   "e55cf5e6",
+   "Zapewnia większe korzyści konstrukcjom w Sieci Vox."
+  ],
+  "tooltip_overview_noosphere_network_buff_level_9_content": [
+   "1164ec72",
+   "Zapewnia większe korzyści konstrukcjom w Sieci Vox.\n\nOdblokowuje konstrukcje:\n• <indent=3%>Duży Generator Tarczy Pustki</indent>"
+  ],
+  "tooltip_overview_noosphere_network_buff_title": [
+   "348cc07b",
+   "Moc Sieci Vox"
+  ],
+  "tooltip_strat_adm_knight_castellan_content": [
+   "8f458345",
+   "Rozmieść Baneblade'a w wybranej lokalizacji, przed lądowaniem zadając obrażenia obszarowe."
+  ],
+  "tooltip_strat_adm_reinforce_fortification_content": [
+   "85ff9ca8",
+   "Rozmieść Stanowisko Ciężkiego Boltera i jednostkę Drużyny Broni Ciężkiej w wybranej lokalizacji."
+  ],
+  "unit_adm_datasmith_standard_default_description": [
+   "78c73efa",
+   "• <indent=3%>Buduje konstrukcje</indent>\n• <indent=3%>Może dokonywać napraw</indent>\n• <indent=3%>Może przyłączać się do Opancerzonych Sentineli</indent>"
+  ],
+  "unit_adm_datasmith_standard_default_name": [
+   "42a2a318",
+   "Techkapłan Enginseer"
+  ],
+  "unit_adm_dunecrawler_daedalus_name": [
+   "8f38aee6",
+   "Leman Russ"
+  ],
+  "unit_adm_dunecrawler_eradicbeamer_default_name": [
+   "8f38aee6",
+   "Leman Russ"
+  ],
+  "unit_adm_dunecrawler_neutronlaser_name": [
+   "8f38aee6",
+   "Leman Russ"
+  ],
+  "unit_adm_electropriest_gauntlets_default_name": [
+   "c573b27c",
+   "Ogryni"
+  ],
+  "unit_adm_ironstrider_cognisauto_default_name": [
+   "1f73498e",
+   "Sentinel Zwiadowczy"
+  ],
+  "unit_adm_ironstrider_cognislas_name": [
+   "1f73498e",
+   "Sentinel Zwiadowczy"
+  ],
+  "unit_adm_kastelan_hvyphosphor_name": [
+   "f313fa2d",
+   "Opancerzone Sentinele"
+  ],
+  "unit_adm_kastelan_incencomb_default_name": [
+   "f313fa2d",
+   "Opancerzone Sentinele"
+  ],
+  "unit_adm_katabreach_hvyarcrifle_default_name": [
+   "df5bc1a8",
+   "Drużyny Broni Ciężkiej"
+  ],
+  "unit_adm_katadestroy_gravcannon_default_name": [
+   "89a37327",
+   "Kasrkini"
+  ],
+  "unit_adm_knightcastellan_standard_default_name": [
+   "17b1d4c0",
+   "Baneblade"
+  ],
+  "unit_adm_sicarian_blades_default_name": [
+   "2795191b",
+   "Dzicy Jeźdźcy"
+  ],
+  "unit_adm_skimarshaluniq_default_description": [
+   "2d7d86db",
+   "• <indent=3%>Dowódca na linii frontu</indent>\n• <indent=3%>Wzmacnia sojusznicze jednostki</indent>\n• <indent=3%>Jednostce towarzyszą Cadianie</indent>"
+  ],
+  "unit_adm_skimarshaluniq_default_name": [
+   "bd2ea584",
+   "Lord Generał"
+  ],
+  "unit_adm_skiranger_galvrifle_default_name": [
+   "84243261",
+   "Cadiański Pluton Piechoty"
+  ],
+  "unit_adm_skivanguard_radium_default_name": [
+   "445e9c1d",
+   "Oddziały Uderzeniowe Cadii"
+  ],
+  "unit_adm_skorpius_belleroscannon_default_name": [
+   "105c22ac",
+   "Czołg Bitewny Rogal Dorn"
+  ],
+  "unit_adm_skorpius_ferrumitecannon_name": [
+   "105c22ac",
+   "Czołg Bitewny Rogal Dorn"
+  ],
+  "unit_adm_tchnoarchuniq_default_name": [
+   "68ae09a0",
+   "Psionik Primaris"
+  ],
+  "unit_adm_tchnoarchuniq_mechadendrites_name": [
+   "68ae09a0",
+   "Psionik Primaris"
+  ],
+  "unit_adm_tchnoarchuniq_phosphorblaster_name": [
+   "68ae09a0",
+   "Psionik Primaris"
+  ],
+  "unit_adm_tchnoarchuniq_plasmacaliv_name": [
+   "68ae09a0",
+   "Psionik Primaris"
+  ],
+  "unit_adm_tchpriestuniq_default_name": [
+   "42a2a318",
+   "Techkapłan Enginseer"
+  ],
+  "upg_adm_datasmith_protocol_switch_description": [
+   "aa9ba72c",
+   "Przełącz protokół bojowy dołączonych Opancerzonych Sentineli."
+  ],
+  "upg_adm_kastelan_hyvphosphor_3_name": [
+   "32b9ccd3",
+   "Podwójny Ciężki Bolter"
+  ],
+  "upg_adm_listeningpost_description": [
+   "5e62e380",
+   "• <indent=3%>Zapobiega przejęciu przez wroga</indent>\n• <indent=3%>Zapewnia więcej rekwizycji</indent>\n• <indent=3%>Zwiększa moc Sieci Vox</indent>"
+  ],
+  "upg_adm_listeningpost_name": [
+   "b9b88332",
+   "Posterunek Nasłuchowy I"
+  ],
+  "upg_adm_listeningpost_upgrade1_description": [
+   "b0194f11",
+   "• <indent=3%>Dodaje uzbrojenie do tej konstrukcji</indent>\n• <indent=3%>Zapewnia więcej rekwizycji</indent>\n• <indent=3%>Zwiększa moc Sieci Vox</indent>"
+  ],
+  "upg_adm_listeningpost_upgrade1_name": [
+   "3c6d5290",
+   "Posterunek Nasłuchowy II"
+  ],
+  "upg_adm_listeningpost_upgrade2_description": [
+   "aecd3fe2",
+   "• <indent=3%>Ulepsza uzbrojenie tej konstrukcji</indent>\n• <indent=3%>Zapewnia więcej rekwizycji</indent>\n• <indent=3%>Zwiększa moc Sieci Vox</indent>"
+  ],
+  "upg_adm_listeningpost_upgrade2_name": [
+   "ebc99ea5",
+   "Posterunek Nasłuchowy III"
+  ],
+  "upg_adm_powergenerator1_description": [
+   "b7177210",
+   "• <indent=3%>Ulepsza Węzeł Energetyczny</indent>\n• <indent=3%>Zwiększa ilość zdobywanej energii</indent>\n• <indent=3%>Zwiększa moc Sieci Vox</indent>"
+  ],
+  "upg_adm_powergenerator1_name": [
+   "817f4f12",
+   "Generator Plazmy"
+  ],
+  "upg_adm_powergenerator2_description": [
+   "b7177210",
+   "• <indent=3%>Ulepsza Węzeł Energetyczny</indent>\n• <indent=3%>Zwiększa ilość zdobywanej energii</indent>\n• <indent=3%>Zwiększa moc Sieci Vox</indent>"
+  ],
+  "upg_adm_powergenerator2_name": [
+   "817f4f12",
+   "Generator Plazmy"
+  ],
+  "upg_adm_powergenerator3_description": [
+   "b7177210",
+   "• <indent=3%>Ulepsza Węzeł Energetyczny</indent>\n• <indent=3%>Zwiększa ilość zdobywanej energii</indent>\n• <indent=3%>Zwiększa moc Sieci Vox</indent>"
+  ],
+  "upg_adm_powergenerator3_name": [
+   "817f4f12",
+   "Generator Plazmy"
+  ],
+  "upg_adm_skimarshaluniq_statboost_addcharges_description": [
+   "55d2bb30",
+   "Zwiększa maksymalną liczbę ładunków zdolności <b>Pierwszy Szereg, Ognia!</b>."
+  ],
+  "upg_adm_skimarshaluniq_statboost_name": [
+   "138da791",
+   "Pierwszy Szereg, Ognia!"
+  ],
+  "upg_adm_skimarshaluniq_weapon_default_name": [
+   "657c2e5c",
+   "Naręczny Bolter"
+  ],
+  "upg_adm_skimarshaluniq_weapon_tasergoad_description": [
+   "9c4c7128",
+   "• <indent=3%>Skuteczność na wszystkich dystansach</indent>\n• <indent=3%>Dobra skuteczność przeciwko piechocie</indent>\n• <indent=3%>Zwiększone obrażenia w porównaniu z: <b>Naręczny Bolter</b></indent>"
+  ],
+  "upg_adm_turretsmall_cognishvystubber_name": [
+   "a9e98bca",
+   "Świadome Ciężkie Boltery"
+  ],
+  "upg_adm_unit_adddatasmith_description": [
+   "81bfc22c",
+   "Dodaje Techkapłana Enginseera do każdej jednostki tego typu, zwiększając maksymalną liczbę PZ."
+  ]
+ }
+}

@@ -1,0 +1,893 @@
+{
+ "_comment": "Translation into fr-FR, made by machine; corrections are welcome. See docs/pack-authoring.md of dow4-factions, \"Other languages\".",
+ "own": {
+  "Imperial Guard": "Garde Impériale",
+  "Lord General": "Seigneur Général",
+  "Commander of the regiment, with a plasma gunner bodyguard.": "Commandant du régiment, avec un garde du corps armé d'un fusil à plasma.",
+  "Primaris Psyker": "Psyker Primaris",
+  "Sanctioned battle psyker who throws lightning.": "Psyker de bataille sanctionné qui projette la foudre.",
+  "Command": "Commandement",
+  "Orders reach further with every Vox Relay and building the regiment holds.": "Les ordres portent plus loin avec chaque Relais vox et chaque structure tenus par le régiment.",
+  "Cadian Castellan": "Castellan Cadien",
+  "Regimental officer with a plasma pistol and chainsword. Joins a Cadian squad and spurs it on.": "Officier du régiment armé d'un pistolet à plasma et d'une épée tronçonneuse. Rejoint une escouade cadienne et la galvanise.",
+  "Officer": "Officier",
+  "Commissar": "Commissaire",
+  "Political officer. Joins a Cadian squad and keeps it in the fight.": "Officier politique. Rejoint une escouade cadienne et la maintient au combat.",
+  "Chimera": "Chimère",
+  "Tracked carrier with a multilaser. It carries one squad on foot, an officer with it included; nobody shoots from inside.": "Transport chenillé armé d'un multilaser. Embarque une escouade à pied, officier compris ; personne ne tire depuis l'intérieur.",
+  "Light vehicle": "Véhicule léger",
+  "Ten Cadians with lasguns. Cheap, steady line infantry; plasma guns deal with armour.": "Dix Cadiens armés de fusils laser. Une infanterie de ligne fiable et peu coûteuse ; les fusils à plasma s'occupent des blindages.",
+  "Twenty Cadians. Weak one by one, strong in a volley. Grenade launchers break up crowds.": "Vingt Cadiens. Faibles seuls, redoutables en salve. Les lance-grenades dispersent les masses.",
+  "Cavalry with hunting lances. Fast, hits hard in the charge, dies if it stays.": "Cavalerie armée de lances de chasse. Rapide, frappe fort en chargeant, meurt si elle s'attarde.",
+  "Huge abhumans who hold the line in close combat.": "Énormes abhumains qui tiennent la ligne au corps-à-corps.",
+  "Raises the regiment's buildings and repairs vehicles.": "Érige les structures du régiment et répare les véhicules.",
+  "Pair of Sentinels with plasma cannons.": "Paire de Sentinels armés de canons à plasma.",
+  "Crew-served heavy bolters, or lascannons against tanks.": "Bolters lourds servis par une équipe, ou canons laser contre les chars.",
+  "Elite storm troops with hot-shot weapons.": "Troupes de choc d'élite dotées d'armes radiantes.",
+  "Light walker for scouting, with a multilaser or a missile launcher.": "Marcheur léger de reconnaissance, armé d'un multilaser ou d'un lance-missiles.",
+  "Main battle tank of the Guard. Can be refitted as a Vanquisher or a Hydra.": "Char de combat principal de la Garde. Peut être converti en Vanquisher ou en Hydre.",
+  "Heavy battle tank with the Oppressor cannon and a gatling cannon.": "Char de combat lourd armé du canon Oppressor et d'un canon gatling.",
+  "Self-propelled Earthshaker cannon. Long reach, helpless up close.": "Canon Earthshaker automoteur. Longue portée, sans défense de près.",
+  "Super-heavy tank with eleven barrels.": "Char très lourd doté de onze canons.",
+  "Void Shield Generator": "Générateur de Bouclier Void",
+  "First Rank, Fire!": "Premier rang, feu !",
+  "Unlocks the <b>Full Ogryn Squad</b> Wargear for Ogryns.": "Déverrouille l'équipement de guerre <b>Escouade d'Ogryns complète</b> pour les Ogryns.",
+  "Unlocks the <b>Expanded Sentinel Squadron</b> Wargear for Armoured Sentinels.": "Déverrouille l'équipement de guerre <b>Escadron de Sentinels agrandi</b> pour les Sentinels Blindés.",
+  "Unlocks the <b>Full Sentinel Squadron</b> Wargear for Armoured Sentinels.": "Déverrouille l'équipement de guerre <b>Escadron de Sentinels complet</b> pour les Sentinels Blindés.",
+  "Unlocks the <b>Reinforced Rider Squadron</b> Wargear for Rough Riders.": "Déverrouille l'équipement de guerre <b>Escadron de cavaliers renforcé</b> pour les Rough Riders.",
+  "Unlocks the <b>Full Rider Squadron</b> Wargear for Rough Riders.": "Déverrouille l'équipement de guerre <b>Escadron de cavaliers complet</b> pour les Rough Riders.",
+  "Increases maximum HP and unlocks the <b>Reinforced Ogryn Squad</b> Wargear for Ogryns.": "Augmente les PV maximums et déverrouille l'équipement de guerre <b>Escouade d'Ogryns renforcée</b> pour les Ogryns.",
+  "Unlocks this Wargear:\n• <indent=3%><b>Reinforced Platoon</b> for Cadian Infantry Platoons</indent>\n• <indent=3%><b>Reinforced Squad</b> for Cadian Shock Troops</indent>": "Déverrouille cet équipement de guerre :\n• <indent=3%><b>Peloton renforcé</b> pour les Pelotons d'Infanterie Cadienne</indent>\n• <indent=3%><b>Escouade renforcée</b> pour les Troupes de Choc Cadiennes</indent>",
+  "Unlocks this Wargear:\n• <indent=3%><b>Full Platoon</b> for Cadian Infantry Platoons</indent>\n• <indent=3%><b>Full Squad</b> for Cadian Shock Troops</indent>": "Déverrouille cet équipement de guerre :\n• <indent=3%><b>Peloton complet</b> pour les Pelotons d'Infanterie Cadienne</indent>\n• <indent=3%><b>Escouade complète</b> pour les Troupes de Choc Cadiennes</indent>",
+  "Unlocks this Wargear:\n• <indent=3%><b>Second Gun Crew</b> for Heavy Weapons Teams</indent>\n• <indent=3%><b>Reinforced Kasrkin Squad</b> for Kasrkin</indent>": "Déverrouille cet équipement de guerre :\n• <indent=3%><b>Seconde équipe de pièce</b> pour les Équipes d'Armes Lourdes</indent>\n• <indent=3%><b>Escouade de Kasrkin renforcée</b> pour les Kasrkin</indent>",
+  "Unlocks this Wargear:\n• <indent=3%><b>Full Gun Battery</b> for Heavy Weapons Teams</indent>\n• <indent=3%><b>Full Kasrkin Squad</b> for Kasrkin</indent>": "Déverrouille cet équipement de guerre :\n• <indent=3%><b>Batterie de pièces complète</b> pour les Équipes d'Armes Lourdes</indent>\n• <indent=3%><b>Escouade de Kasrkin complète</b> pour les Kasrkin</indent>",
+  "Utility Structure": "Structure utilitaire",
+  "Commander": "Commandant",
+  "Provides greater benefits to structures within the Vox Network.\n\nUnlocks research:\n• <indent=3%>Forward Observers</indent>\n• <indent=3%>Enginseer Detachment I</indent>\n• <indent=3%>Reinforced Squads</indent>\n• <indent=3%>Reinforced Heavy Teams</indent>\n• <indent=3%>Veteran Regiments</indent>\n• <indent=3%>Prefabricated Defences</indent>": "Procure davantage d'avantages aux structures du Réseau vox.\n\nDébloque les recherches :\n• <indent=3%>Observateurs avancés</indent>\n• <indent=3%>Détachement d'Enginseers I</indent>\n• <indent=3%>Escouades renforcées</indent>\n• <indent=3%>Équipes lourdes renforcées</indent>\n• <indent=3%>Régiments vétérans</indent>\n• <indent=3%>Défenses préfabriquées</indent>",
+  "Provides greater benefits to structures within the Vox Network.\n\nUnlocks units:\n• <indent=3%>Ogryns</indent>\n\nUnlocks research:\n• <indent=3%>Efficient Logistics</indent>\n• <indent=3%>Enginseer Detachment II</indent>\n• <indent=3%>Dug In</indent>\n• <indent=3%>Ogryn Ration Bonus</indent>\n• <indent=3%>Full Squads</indent>\n• <indent=3%>Full Heavy Teams</indent>\n• <indent=3%>Full Ogryn Squads</indent>\n• <indent=3%>Reinforced Rider Squadrons</indent>": "Procure davantage d'avantages aux structures du Réseau vox.\n\nDébloque les unités :\n• <indent=3%>Ogryns</indent>\n\nDébloque les recherches :\n• <indent=3%>Logistique efficace</indent>\n• <indent=3%>Détachement d'Enginseers II</indent>\n• <indent=3%>Retranchés</indent>\n• <indent=3%>Supplément de rations pour Ogryns</indent>\n• <indent=3%>Escouades complètes</indent>\n• <indent=3%>Équipes lourdes complètes</indent>\n• <indent=3%>Escouades d'Ogryns complètes</indent>\n• <indent=3%>Escadrons de cavaliers renforcés</indent>",
+  "Provides greater benefits to structures within the Vox Network.\n\nUnlocks structures:\n• <indent=3%>Motor Pool</indent>\n\nUnlocks research:\n• <indent=3%>Enginseer Detachment III</indent>\n• <indent=3%>Full Rider Squadrons</indent>\n• <indent=3%>Full Sentinel Squadrons</indent>\n• <indent=3%>Scout Sentinel Refit</indent>\n• <indent=3%>Expanded Sentinel Squadrons</indent>\n• <indent=3%>Munitorum Repair Crews</indent>": "Procure davantage d'avantages aux structures du Réseau vox.\n\nDébloque les structures :\n• <indent=3%>Parc de véhicules</indent>\n\nDébloque les recherches :\n• <indent=3%>Détachement d'Enginseers III</indent>\n• <indent=3%>Escadrons de cavaliers complets</indent>\n• <indent=3%>Escadrons de Sentinels complets</indent>\n• <indent=3%>Rééquipement des Sentinels Scouts</indent>\n• <indent=3%>Escadrons de Sentinels agrandis</indent>\n• <indent=3%>Équipes de réparation du Munitorum</indent>",
+  "Frag Grenades": "Grenades frag",
+  "• <indent=3%>Throw a grenade at target enemy, dealing area damage</indent>\n• <indent=3%>Vehicles are hit with a krak grenade instead</indent>\n• <indent=3%>Negates cover</indent>": "• <indent=3%>Lance une grenade sur l'ennemi ciblé et inflige des dégâts de zone</indent>\n• <indent=3%>Les véhicules reçoivent une grenade krak à la place</indent>\n• <indent=3%>Annule la couverture</indent>",
+  "Fresh Recruits": "Nouvelles recrues",
+  "Lost members of this squad are replaced one by one over time, at no cost.": "Les membres perdus de cette escouade sont remplacés un à un au fil du temps, gratuitement.",
+  "Suppressing Fire": "Tir de suppression",
+  "Enemies in range move slower and deal less damage for a duration.": "Réduit temporairement la vitesse de déplacement des ennemis à portée et les dégâts qu'ils infligent.",
+  "Storm Assault": "Assaut de choc",
+  "Increases damage dealt and Armour Penetration for a duration.": "Augmente temporairement les dégâts infligés et la pénétration d'armure.",
+  "Thick Skulls": "Crânes épais",
+  "Reduces all damage taken by this unit for a duration.": "Réduit temporairement tous les dégâts subis par cette unité.",
+  "Lance Charge": "Charge à la lance",
+  "Charge towards target location, dealing damage to enemies hit and knocking them down.": "Charge vers l'emplacement ciblé, inflige des dégâts aux ennemis touchés et les renverse.",
+  "Target Spotted": "Cible repérée",
+  "Mark enemies in range, increasing all damage they take for a duration.\n\nSeveral Sentinels do not add up.": "Marque les ennemis à portée et augmente temporairement tous les dégâts qu'ils subissent.\n\nLes effets de plusieurs Sentinels ne se cumulent pas.",
+  "Overwatch": "Tir de couverture",
+  "Increases attack speed for a duration, but reduces movement speed.": "Augmente temporairement la vitesse d'attaque, mais réduit la vitesse de déplacement.",
+  "Smoke Launchers": "Lance-fumigènes",
+  "Reduces all damage taken by this vehicle for a duration.": "Réduit temporairement tous les dégâts subis par ce véhicule.",
+  "Earthshaker Salvo": "Salve Earthshaker",
+  "Fire a salvo of shells at target enemy, dealing area damage.": "Tire une salve d'obus sur l'ennemi ciblé et inflige des dégâts de zone.",
+  "For Cadia!": "Pour Cadia !",
+  "Units in range move faster and deal more damage for a duration.": "Augmente temporairement la vitesse de déplacement et les dégâts infligés des unités à portée.",
+  "Lead by Example": "Montrer l'exemple",
+  "While attached, the squad deals more damage and takes less damage.": "Tant qu'il est attaché, l'escouade inflige davantage de dégâts et en subit moins.",
+  "Stand Fast!": "Tenez bon !",
+  "Units in range take less damage for a duration.": "Réduit temporairement les dégâts subis par les unités à portée.",
+  "Iron Discipline": "Discipline de fer",
+  "While attached, the squad resists psychic attacks and status effects.": "Tant qu'il est attaché, l'escouade résiste aux attaques psychiques et aux effets de statut.",
+  "Overcharged Shot": "Tir surchargé",
+  "Fire a supercharged shot at target enemy, dealing area damage.": "Effectue un tir surchargé sur l'ennemi ciblé et inflige des dégâts de zone.",
+  "Psychic Storm": "Tempête psychique",
+  "Damage all enemies in range and stun vehicles for a duration.": "Inflige des dégâts à tous les ennemis à portée et étourdit temporairement les véhicules.",
+  "Terrifying Visions": "Visions terrifiantes",
+  "Enemies in range deal less damage for a duration.": "Réduit temporairement les dégâts infligés par les ennemis à portée.",
+  "Open to the Warp": "Ouvert au Warp",
+  "Toggle to increase all damage dealt and taken by the Commander.": "Activez pour augmenter tous les dégâts infligés et subis par le commandant.",
+  "Hold the Line": "Tenir la ligne",
+  "Reduces all damage taken by this unit.": "Réduit tous les dégâts subis par cette unité.",
+  "High-Explosive Shell": "Obus explosif",
+  "Fire a high-explosive shell at target enemy, dealing area damage.": "Tire un obus explosif sur l'ennemi ciblé et inflige des dégâts de zone.",
+  "Hunter-Killer Missiles": "Missiles traqueurs",
+  "Fire hunter-killer missiles at target enemy, dealing heavy damage.": "Tire des missiles traqueurs sur l'ennemi ciblé et inflige de lourds dégâts.",
+  "Fire the Oppressor cannon at target enemy, dealing heavy damage.": "Tire au canon Oppressor sur l'ennemi ciblé et inflige de lourds dégâts.",
+  "Outriders": "Éclaireurs montés",
+  "This unit is invisible to enemies until it attacks, captures, or moves within detection range of an enemy.\n\nTakes reduced ranged damage when detected.": "Cette unité est invisible pour les ennemis jusqu'à ce qu'elle attaque, capture ou entre dans la portée de détection d'un ennemi.\n\nRéduit les dégâts à distance subis quand elle est détectée.",
+  "• <indent=3%>Sanctioned battle psyker</indent>\n• <indent=3%>Lengthens a squad's range</indent>\n• <indent=3%>Can reveal Fog of War</indent>": "• <indent=3%>Psyker de bataille sanctionné</indent>\n• <indent=3%>Augmente la portée d'une escouade</indent>\n• <indent=3%>Peut dissiper le brouillard de guerre</indent>",
+  "• <indent=3%>Sanctioned battle psyker</indent>\n• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Can reveal Fog of War</indent>": "• <indent=3%>Psyker de bataille sanctionné</indent>\n• <indent=3%>Efficace à toutes portées</indent>\n• <indent=3%>Peut dissiper le brouillard de guerre</indent>",
+  "Battle Tank": "Char de combat",
+  "Tank Hunter": "Chasseur de chars",
+  "Anti-Aircraft Tank": "Char antiaérien",
+  "Super-Heavy Tank": "Char très lourd",
+  "Heavy Walkers": "Marcheurs lourds",
+  "Artillery": "Artillerie",
+  "Increases the range of Spotter Vision.": "Augmente la portée de la Vision d'observateur.",
+  "Spotter Vision Range": "Portée de la Vision d'observateur",
+  "Vox Relay Production Costs": "Coûts de production des Relais vox",
+  "Witchfire": "Feu sorcier",
+  "First Rank, Fire!: Extra Charges": "Premier rang, feu ! (charges supplémentaires)",
+  "Wrist Plasma Gun": "Fusil à plasma de poignet",
+  "Warp Lash": "Fouet du Warp",
+  "Warp Lance": "Lance du Warp",
+  "Flamers and Plasma Guns": "Lance-flammes/Fusils à plasma",
+  "Plasma Guns and Flamers": "Fusils à plasma/Lance-flammes",
+  "Oppressor Cannon Shot": "Tir de canon Oppressor",
+  "Full Ogryn Squads": "Escouades d'Ogryns complètes",
+  "Ride Through": "Percée à cheval",
+  "Expanded Sentinel Squadron (Missiles)": "Escadron de Sentinels agrandi (missiles)",
+  "Lightning Claw": "Griffe Éclair",
+  "Reinforced Squads": "Escouades renforcées",
+  "Full Squads": "Escouades complètes",
+  "Reinforced Heavy Teams": "Équipes lourdes renforcées",
+  "Full Heavy Teams": "Équipes lourdes complètes",
+  "Command Squad": "Escouade de commandement",
+  "Wrist Storm Bolter": "Bolter Storm de poignet",
+  "Melta Cutter": "Découpeur à fusion",
+  "Ogryn Ration Bonus": "Supplément de rations pour Ogryns",
+  "Prescience": "Prescience",
+  "Wrist Bolter": "Bolter de poignet",
+  "Vox Booster": "Amplificateur vox",
+  "Prefabricated Defences": "Défenses préfabriquées",
+  "Barracks Mobilisation": "Mobilisation de la caserne",
+  "Aimed Volleys": "Volées ajustées",
+  "Veteran Instructors": "Instructeurs vétérans",
+  "Servo-Skull": "Servocrâne",
+  "Change Orders": "Changement d'ordres",
+  "Force Staff": "Bâton de force",
+  "Laspistol": "Pistolet laser",
+  "Heavy Bolter Emplacement": "Emplacement de bolter lourd",
+  "Expanded Sentinel Squadrons": "Escadrons de Sentinels agrandis",
+  "Full Sentinel Squadrons": "Escadrons de Sentinels complets",
+  "Reinforced Rider Squadrons": "Escadrons de cavaliers renforcés",
+  "Full Rider Squadrons": "Escadrons de cavaliers complets",
+  "Scout Sentinel Refit": "Rééquipement des Sentinels Scouts",
+  "Penetrator Rounds": "Munitions perforantes",
+  "Larger Command Squad": "Escouade de commandement agrandie",
+  "Lascannon Emplacement": "Emplacement de canon laser",
+  "Sentinel Deployment": "Déploiement de Sentinels",
+  "Cadian Conditioning": "Conditionnement cadien",
+  "Heavy Weapons Mobilisation": "Mobilisation des armes lourdes",
+  "Munitorum Repair Crews": "Équipes de réparation du Munitorum",
+  "Plasma Emplacement": "Emplacement à plasma",
+  "Improved Repairs": "Réparations améliorées",
+  "Kasrkin and Heavy Weapons Refit": "Rééquipement des Kasrkin et des armes lourdes",
+  "Attach Enginseer": "Attacher un Enginseer",
+  "Void Shield": "Bouclier Void",
+  "Warp Flame": "Flamme du Warp",
+  "Gun Platform Drop": "Largage de plateforme d'arme",
+  "Full Ogryn Squad": "Escouade d'Ogryns complète",
+  "Haywire Grenade": "Grenade disruptrice",
+  "Rough Rider Lances": "Lances de Rough Riders",
+  "Leman Russ Vanquisher": "Leman Russ Vanquisher",
+  "Heavy Flamer Emplacement": "Emplacement de lance-flammes lourd",
+  "Leman Russ Battle Cannon": "Obusier de Leman Russ",
+  "Vanquisher Cannon": "Canon Vanquisher",
+  "Reinforced Ogryn Squad": "Escouade d'Ogryns renforcée",
+  "Lascannon": "Canon laser",
+  "Kasrkin Flamers": "Lance-flammes de Kasrkin",
+  "Command Vox": "Vox de commandement",
+  "Oppressor Cannon": "Canon Oppressor",
+  "Iron Will": "Volonté de fer",
+  "Motor Pool Uplink": "Liaison du parc de véhicules",
+  "Basilisk": "Basilisk",
+  "Voice of Command": "Voix de commandement",
+  "Leman Russ Reinforcements": "Renforts de Leman Russ",
+  "Full Kasrkin Squad": "Escouade de Kasrkin complète",
+  "Listening Post Reinforcement": "Renforcement du poste d'écoute",
+  "Full Squad": "Escouade complète",
+  "Plasma Gun": "Fusil à plasma",
+  "Earthshaker Cannon": "Canon Earthshaker",
+  "Warp-Charged Strikes": "Frappes chargées de Warp",
+  "Multilaser": "Multilaser",
+  "Sentinel Missile Launcher I": "Lance-missiles de Sentinel I",
+  "Sentinel Missile Launcher II": "Lance-missiles de Sentinel II",
+  "Sentinel Missile Launcher": "Lance-missiles de Sentinel",
+  "Full Gun Battery": "Batterie de pièces complète",
+  "Reinforced Kasrkin Squad": "Escouade de Kasrkin renforcée",
+  "Listening Post Mk II": "Poste d'écoute Mk II",
+  "Listening Post Mk III": "Poste d'écoute Mk III",
+  "Reinforced Squad": "Escouade renforcée",
+  "Vehicle Repair Crews": "Équipes de réparation de véhicules",
+  "Missile Launcher": "Lance-missiles",
+  "Second Gun Crew": "Seconde équipe de pièce",
+  "Full Platoon": "Peloton complet",
+  "Conscription": "Conscription",
+  "Veteran Regiments": "Régiments vétérans",
+  "Hydra": "Hydre",
+  "Hydra Autocannons": "Autocanons Hydre",
+  "Full Sentinel Squadron": "Escadron de Sentinels complet",
+  "Kasrkin Plasma Guns": "Fusils à plasma de Kasrkin",
+  "Full Rider Squadron": "Escadron de cavaliers complet",
+  "Reinforced Platoon": "Peloton renforcé",
+  "Repairs": "Réparations",
+  "Earthshaker Barrage": "Barrage Earthshaker",
+  "Expanded Sentinel Squadron": "Escadron de Sentinels agrandi",
+  "Reinforced Rider Squadron": "Escadron de cavaliers renforcé",
+  "Not One Step Back": "Pas un pas en arrière",
+  "Baneblade Deployment": "Déploiement de Baneblade",
+  "Plasma Cannon": "Canon à plasma",
+  "Grenade Launcher": "Lance-grenades",
+  "Cadian Marksmanship": "Adresse au tir cadienne",
+  "Spotter Accuracy": "Précision des observateurs",
+  "Munitorum Efficiency": "Efficacité du Munitorum",
+  "Flak Armour": "Armure pare-éclats",
+  "Vehicle Armour Plating": "Blindage des véhicules",
+  "Void Shield Recharge": "Recharge des Boucliers Void",
+  "Baneblade": "Baneblade",
+  "Hot-Shot Power Packs": "Batteries radiantes",
+  "Enginseer Detachment I": "Détachement d'Enginseers I",
+  "Enginseer Detachment II": "Détachement d'Enginseers II",
+  "Enginseer Detachment III": "Détachement d'Enginseers III",
+  "Vox Network Bonus": "Bonus du Réseau vox",
+  "Field Repair": "Réparation de campagne",
+  "Plasma Generator I": "Générateur à plasma I",
+  "Plasma Generator II": "Générateur à plasma II",
+  "Plasma Generator III": "Générateur à plasma III",
+  "Dug In": "Retranchés",
+  "Spotter Range": "Portée des observateurs",
+  "Rapid Mobilisation": "Mobilisation éclair",
+  "Vox Relay Plating": "Blindage des Relais vox",
+  "Efficient Logistics": "Logistique efficace",
+  "Ogryns": "Ogryns",
+  "Techpriest Enginseer": "Technoprêtre Enginseer",
+  "Plasma Generator": "Générateur à plasma",
+  "Headquarters Auspex": "Auspex du quartier général",
+  "Battle Hymns": "Hymnes de bataille",
+  "Listening Post": "Poste d'écoute",
+  "Smoke Barrage": "Barrage fumigène",
+  "Listening Posts": "Postes d'écoute",
+  "Cadian Shock Troops": "Troupes de Choc Cadiennes",
+  "Kasrkin": "Kasrkin",
+  "Scout Sentinel": "Sentinel Scout",
+  "Leman Russ": "Leman Russ",
+  "Valkyrie Transport": "Transport Valkyrie",
+  "Forward Observers": "Observateurs avancés",
+  "Heavy Weapons Team": "Équipe d'Armes Lourdes",
+  "Infantry Barracks": "Caserne d'infanterie",
+  "Tactica Control": "Contrôle Tactica",
+  "Motor Pool": "Parc de véhicules",
+  "Mars Pattern Command": "Commandement modèle Mars",
+  "Large Void Shield Generator": "Grand Générateur de Bouclier Void",
+  "Bayonet Drill": "Exercice à la baïonnette",
+  "Vox Relay Range": "Portée des Relais vox",
+  "Vehicle Weapon Calibration": "Calibrage des armes de véhicules",
+  "Weapon Emplacement": "Emplacement d'arme",
+  "Cadian Infantry Platoon": "Peloton d'Infanterie Cadienne",
+  "Headquarters Void Shield": "Bouclier Void du quartier général",
+  "Vox Relay Boost": "Amplification des Relais vox",
+  "Rough Riders": "Rough Riders",
+  "Armoured Sentinels": "Sentinels Blindés",
+  "Rogal Dorn Battle Tank": "Char de Combat Rogal Dorn",
+  "Power Node": "Nodule d'énergie",
+  "Vox Relay": "Relais vox",
+  "Regimental Command": "Commandement régimentaire",
+  "8th Cadian": "8e Cadien",
+  "101st Vendoland": "101e de Vendoland",
+  "110th Cadian": "110e Cadien",
+  "180th Cadian": "180e Cadien",
+  "31st Harakoni Warhawks": "31e Harakoni Warhawks",
+  "412th Cadian": "412e Cadien",
+  "51st Coronana Grenadiers": "51e Grenadiers de Coronana",
+  "252nd Kauravan Conservator": "252e Conservateurs de Kaurava",
+  "Rough Rider": "Rough Rider",
+  "Rough Rider Sergeant": "Sergent Rough Rider",
+  "Ogryn": "Ogryn",
+  "Kasrkin Plasma": "Kasrkin à plasma",
+  "Kasrkin Flamer": "Kasrkin à lance-flammes",
+  "Heavy Bolter Team": "Équipe de bolter lourd",
+  "Lascannon Team": "Équipe de canon laser",
+  "Enginseer": "Enginseer",
+  "General": "Général",
+  "Psyker": "Psyker",
+  "Headquarters": "Quartier général",
+  "Barracks": "Caserne",
+  "Tactica": "Tactica",
+  "Mars Pattern": "Modèle Mars",
+  "Shield": "Bouclier",
+  "Shield Large": "Grand bouclier",
+  "Delivery": "Largage",
+  "Listening Post 2": "Poste d'écoute 2",
+  "Listening Post 3": "Poste d'écoute 3",
+  "Generator": "Générateur",
+  "Turret": "Tourelle",
+  "Turret Lascannon": "Tourelle à canon laser",
+  "Turret Plasma": "Tourelle à plasma",
+  "Turret Flamer": "Tourelle à lance-flammes"
+ },
+ "borrowed": {
+  "abi_adm_datasmith_protocol_switch_attached_condition_failed": [
+   "b3b854bc",
+   "Requiert l'unité attachée : Sentinels Blindés"
+  ],
+  "bdg_adm_hq_s1_description": [
+   "c8fe020d",
+   "• <indent=3%>Produit de l'infanterie de base</indent>\n• <indent=3%>Produit des commandants</indent>\n• <indent=3%>Crée un Réseau vox</indent>"
+  ],
+  "bdg_adm_hq_s1_name": [
+   "44de8c6f",
+   "Commandement régimentaire"
+  ],
+  "bdg_adm_katadelivery_s1_name": [
+   "df5bc1a8",
+   "Équipes d'Armes Lourdes"
+  ],
+  "bdg_adm_listeningpost_s1_description": [
+   "a30d890b",
+   "• <indent=3%>Fournit de la réquisition</indent>\n• <indent=3%>Empêche la capture par l'ennemi</indent>\n• <indent=3%>Renforce le Réseau vox</indent>"
+  ],
+  "bdg_adm_listeningpost_s1_name": [
+   "b9b88332",
+   "Poste d'écoute I"
+  ],
+  "bdg_adm_listeningpost_s2_description": [
+   "546eaca4",
+   "• <indent=3%>Fournit de la réquisition</indent>\n• <indent=3%>Possède un bolter lourd</indent>\n• <indent=3%>Renforce le Réseau vox</indent>"
+  ],
+  "bdg_adm_listeningpost_s2_name": [
+   "3c6d5290",
+   "Poste d'écoute II"
+  ],
+  "bdg_adm_listeningpost_s3_description": [
+   "c30b4f27",
+   "• <indent=3%>Fournit de la réquisition</indent>\n• <indent=3%>Possède un bolter lourd jumelé</indent>\n• <indent=3%>Renforce le Réseau vox</indent>"
+  ],
+  "bdg_adm_listeningpost_s3_name": [
+   "ebc99ea5",
+   "Poste d'écoute III"
+  ],
+  "bdg_adm_powergenerator_s1_description": [
+   "a902b308",
+   "• <indent=3%>Fournit de l'énergie supplémentaire</indent>\n• <indent=3%>Faible durabilité</indent>\n• <indent=3%>Renforce le Réseau vox</indent>"
+  ],
+  "bdg_adm_powergenerator_s1_name": [
+   "817f4f12",
+   "Générateur à plasma"
+  ],
+  "bdg_adm_production1_s1_description": [
+   "36e48636",
+   "• <indent=3%>Produit des unités cadiennes</indent>\n• <indent=3%>Fournit des recherches</indent>\n• <indent=3%>Renforce le Réseau vox</indent>"
+  ],
+  "bdg_adm_production1_s1_name": [
+   "510f9f3d",
+   "Caserne d'infanterie"
+  ],
+  "bdg_adm_production2_s1_description": [
+   "b596c30f",
+   "• <indent=3%>Produit des unités de soutien du régiment</indent>\n• <indent=3%>Fournit des recherches</indent>\n• <indent=3%>Renforce le Réseau vox</indent>"
+  ],
+  "bdg_adm_production2_s1_name": [
+   "9205f05e",
+   "Contrôle Tactica"
+  ],
+  "bdg_adm_production3_s1_description": [
+   "4b1d60e6",
+   "• <indent=3%>Produit des véhicules</indent>\n• <indent=3%>Fournit des recherches</indent>\n• <indent=3%>Renforce le Réseau vox</indent>"
+  ],
+  "bdg_adm_production3_s1_name": [
+   "07154a22",
+   "Parc de véhicules"
+  ],
+  "bdg_adm_production4_s1_description": [
+   "017db054",
+   "• <indent=3%>Déploie un Baneblade</indent>\n• <indent=3%>Peut être déployé n'importe où dans le champ de vision</indent>\n• <indent=3%>Inflige des dégâts de zone avant le déploiement</indent>"
+  ],
+  "bdg_adm_production4_s1_name": [
+   "b5936e27",
+   "Commandement modèle Mars"
+  ],
+  "bdg_adm_pylon_s1_description": [
+   "6b4301ce",
+   "• <indent=3%>Étend la portée du Réseau vox</indent>\n• <indent=3%>Renforce le Réseau vox</indent>\n• <indent=3%>Faible durabilité</indent>"
+  ],
+  "bdg_adm_pylon_s1_name": [
+   "47e2ba72",
+   "Relais vox"
+  ],
+  "bdg_adm_pylon_s1_networked_name": [
+   "47e2ba72",
+   "Relais vox"
+  ],
+  "bdg_adm_shieldlarge_s1_description": [
+   "b166cc5a",
+   "• <indent=3%>Annule toutes les attaques à distance reçues</indent>\n• <indent=3%>Les attaques à distance réduisent la force du bouclier</indent>\n• <indent=3%>Renforce le Réseau vox</indent>"
+  ],
+  "bdg_adm_shieldlarge_s1_name": [
+   "e5e3dc36",
+   "Grand Générateur de Bouclier Void"
+  ],
+  "bdg_adm_shieldsmall_s1_description": [
+   "62912754",
+   "• <indent=3%>Réduit les dégâts à distance infligés aux occupants</indent>\n• <indent=3%>Absorbe les dégâts de combat au corps-à-corps infligés aux occupants</indent>\n• <indent=3%>Renforce le Réseau vox</indent>"
+  ],
+  "bdg_adm_shieldsmall_s1_name": [
+   "c135b458",
+   "Générateur de Bouclier Void"
+  ],
+  "bdg_adm_turretsmall_cognisflamer_s1_description": [
+   "38142433",
+   "• <indent=3%>Excelle contre les armures légères</indent>\n• <indent=3%>Inflige des dégâts de zone</indent>\n• <indent=3%>Renforce le Réseau vox</indent>"
+  ],
+  "bdg_adm_turretsmall_cognisflamer_s1_name": [
+   "cab73f24",
+   "Emplacement de bolter lourd"
+  ],
+  "bdg_adm_turretsmall_cognisflamer_strat_s1_description": [
+   "38142433",
+   "• <indent=3%>Excelle contre les armures légères</indent>\n• <indent=3%>Inflige des dégâts de zone</indent>\n• <indent=3%>Renforce le Réseau vox</indent>"
+  ],
+  "bdg_adm_turretsmall_cognisflamer_strat_s1_name": [
+   "cab73f24",
+   "Emplacement de bolter lourd"
+  ],
+  "bdg_adm_turretsmall_cognishvystubber_s1_description": [
+   "7ece3879",
+   "• <indent=3%>Efficace contre les armures légères</indent>\n• <indent=3%>Cadence de tir élevée</indent>\n• <indent=3%>Renforce le Réseau vox</indent>"
+  ],
+  "bdg_adm_turretsmall_cognishvystubber_s1_name": [
+   "cab73f24",
+   "Emplacement de bolter lourd"
+  ],
+  "bdg_adm_turretsmall_cognishvystubber_strat_s1_description": [
+   "7ece3879",
+   "• <indent=3%>Efficace contre les armures légères</indent>\n• <indent=3%>Cadence de tir élevée</indent>\n• <indent=3%>Renforce le Réseau vox</indent>"
+  ],
+  "bdg_adm_turretsmall_cognishvystubber_strat_s1_name": [
+   "cab73f24",
+   "Emplacement de bolter lourd"
+  ],
+  "bdg_adm_turretsmall_cognislascannon_s1_description": [
+   "9dfb9caa",
+   "• <indent=3%>Excelle contre les véhicules</indent>\n• <indent=3%>Cadence de tir faible</indent>\n• <indent=3%>Renforce le Réseau vox</indent>"
+  ],
+  "bdg_adm_turretsmall_cognislascannon_s1_name": [
+   "cab73f24",
+   "Emplacement de bolter lourd"
+  ],
+  "bdg_adm_turretsmall_cognislascannon_strat_s1_description": [
+   "9dfb9caa",
+   "• <indent=3%>Excelle contre les véhicules</indent>\n• <indent=3%>Cadence de tir faible</indent>\n• <indent=3%>Renforce le Réseau vox</indent>"
+  ],
+  "bdg_adm_turretsmall_cognislascannon_strat_s1_name": [
+   "cab73f24",
+   "Emplacement de bolter lourd"
+  ],
+  "bdg_adm_turretsmall_plasmaculverin_s1_description": [
+   "61351254",
+   "• <indent=3%>Efficace contre les armures lourdes</indent>\n• <indent=3%>Précision élevée</indent>\n• <indent=3%>Renforce le Réseau vox</indent>"
+  ],
+  "bdg_adm_turretsmall_plasmaculverin_s1_name": [
+   "cab73f24",
+   "Emplacement de bolter lourd"
+  ],
+  "bdg_adm_turretsmall_plasmaculverin_strat_s1_description": [
+   "61351254",
+   "• <indent=3%>Efficace contre les armures lourdes</indent>\n• <indent=3%>Précision élevée</indent>\n• <indent=3%>Renforce le Réseau vox</indent>"
+  ],
+  "bdg_adm_turretsmall_plasmaculverin_strat_s1_name": [
+   "cab73f24",
+   "Emplacement de bolter lourd"
+  ],
+  "noosphere_network_menu_title": [
+   "348cc07b",
+   "Force du Réseau vox"
+  ],
+  "rec_adm_build_production1": [
+   "fbf5b535",
+   "Construire une Caserne d'infanterie"
+  ],
+  "rec_adm_build_production1_plain": [
+   "fa76f050",
+   "Permet de produire des unités cadiennes"
+  ],
+  "rec_adm_build_production2": [
+   "f2012380",
+   "Construire un Contrôle Tactica"
+  ],
+  "rec_adm_build_production2_plain": [
+   "eb96ad8b",
+   "Permet de produire des unités de soutien du régiment"
+  ],
+  "rec_adm_build_production3": [
+   "99f1a16e",
+   "Construire un Parc de véhicules"
+  ],
+  "rec_adm_build_production4": [
+   "c15f4002",
+   "Commandement modèle Mars disponible"
+  ],
+  "rec_adm_build_production4_plain": [
+   "7e3129db",
+   "Déployez pour créer un Baneblade"
+  ],
+  "rec_adm_noosphere_network": [
+   "8380671c",
+   "Établir le Réseau vox"
+  ],
+  "rec_adm_noosphere_network_plain": [
+   "605b4de3",
+   "Bâtissez des structures près d'un Commandement régimentaire"
+  ],
+  "rec_adm_research_hq": [
+   "97a7b443",
+   "Recherche disponible : Commandement régimentaire"
+  ],
+  "rec_adm_research_production1": [
+   "09ba9508",
+   "Recherche disponible : Caserne d'infanterie"
+  ],
+  "rec_adm_research_production2": [
+   "676215c6",
+   "Recherche disponible : Contrôle Tactica"
+  ],
+  "rec_adm_research_production3": [
+   "8400c37c",
+   "Recherche disponible : Parc de véhicules"
+  ],
+  "res_adm_datasmith_free_1_description": [
+   "36eca93e",
+   "Les Technoprêtres Enginseers peuvent être produits rapidement et gratuitement tant qu'il y en a 2 ou moins sur le terrain."
+  ],
+  "res_adm_datasmith_free_2_description": [
+   "fb0bcfde",
+   "Les Technoprêtres Enginseers peuvent être produits rapidement et gratuitement tant qu'il y en a 4 ou moins sur le terrain."
+  ],
+  "res_adm_datasmith_free_3_description": [
+   "0d5a8cfe",
+   "Les Technoprêtres Enginseers peuvent être produits rapidement et gratuitement tant qu'il y en a 8 ou moins sur le terrain."
+  ],
+  "res_adm_fortification_price_reduction_description": [
+   "e5bc61e4",
+   "Réduit les coûts de production des structures suivantes :\n• <indent=3%>Relais vox</indent>\n• <indent=3%>Emplacement de bolter lourd</indent>\n• <indent=3%>Générateur de Bouclier Void</indent>\n• <indent=3%>Grand Générateur de Bouclier Void</indent>"
+  ],
+  "res_adm_hq_damage_cult_description": [
+   "958c0009",
+   "Augmente tous les dégâts infligés par les unités des Contrôles Tactica."
+  ],
+  "res_adm_hq_damage_skitarii_description": [
+   "3d7e40c2",
+   "Augmente tous les dégâts infligés par les unités des Casernes d'infanterie et des Parcs de véhicules."
+  ],
+  "res_adm_moremodels_electropriest_upgrade2_description": [
+   "948ded10",
+   "Déverrouille l'équipement de guerre <b>Augmentation d'effectif II</b> pour les Ogryns."
+  ],
+  "res_adm_moremodels_kastelan_upgrade1_description": [
+   "ae202b7c",
+   "Déverrouille l'équipement de guerre </b>Augmentation d'effectif I</b> pour les Sentinels Blindés."
+  ],
+  "res_adm_moremodels_kastelan_upgrade2_description": [
+   "1f7d93f6",
+   "Déverrouille l'équipement de guerre <b>Augmentation d'effectif II</b> pour les Sentinels Blindés."
+  ],
+  "res_adm_moremodels_sicarian_upgrade1_description": [
+   "4f7f77c1",
+   "Déverrouille l'équipement de guerre <b>Augmentation d'effectif I</b> pour les Rough Riders."
+  ],
+  "res_adm_moremodels_sicarian_upgrade1_name": [
+   "d642c940",
+   "Expansion de la cohorte des Rough Riders"
+  ],
+  "res_adm_moremodels_sicarian_upgrade2_description": [
+   "32fdf962",
+   "Déverrouille l'équipement de guerre <b>Augmentation d'effectif II</b> pour les Rough Riders."
+  ],
+  "res_adm_moremodels_sicarian_upgrade2_name": [
+   "d277c702",
+   "Expansion de la cohorte des Rough Riders supérieure"
+  ],
+  "res_adm_production1_ironstrider_buff_description": [
+   "ad9aed7f",
+   "Augmente les PV maximums des Sentinels Scouts."
+  ],
+  "res_adm_production1_moremodels_upgrade1_description": [
+   "0fce00d2",
+   "Déverrouille l'équipement de guerre <b>Augmentation d'effectif I</b> pour les unités suivantes :\n• <indent=3%>Peloton d'Infanterie Cadienne</indent>\n• <indent=3%>Troupes de Choc Cadiennes</indent>"
+  ],
+  "res_adm_production1_moremodels_upgrade2_description": [
+   "947065cf",
+   "Déverrouille l'équipement de guerre <b>Augmentation d'effectif II</b> pour les unités suivantes :\n• <indent=3%>Peloton d'Infanterie Cadienne</indent>\n• <indent=3%>Troupes de Choc Cadiennes</indent>"
+  ],
+  "res_adm_production2_electropriest_buff_description": [
+   "9c92bdb9",
+   "Augmente les PV maximums et déverrouille l'équipement de guerre <b>Augmentation d'effectif I</b> pour les Ogryns."
+  ],
+  "res_adm_production2_moremodels_upgrade1_description": [
+   "3842f0d8",
+   "Déverrouille l'équipement de guerre <b>Augmentation d'effectif I</b> pour les unités suivantes :\n• <indent=3%>Équipes d'Armes Lourdes</indent>\n• <indent=3%>Kasrkin</indent>"
+  ],
+  "res_adm_production2_moremodels_upgrade2_description": [
+   "c0fb6b3b",
+   "Déverrouille l'équipement de guerre <b>Augmentation d'effectif II</b> pour les unités suivantes :\n• <indent=3%>Équipes d'Armes Lourdes</indent>\n• <indent=3%>Kasrkin</indent>"
+  ],
+  "res_adm_selfrepair_basebuilding_description": [
+   "0567fb47",
+   "Augmente la vitesse de récupération des PV de toutes les structures.\n\nNe s'applique pas à :\n• <indent=3%>Poste d'écoute</indent>\n• <indent=3%>Générateur à plasma</indent>\n• <indent=3%>Générateur de Bouclier Void</indent>\n• <indent=3%>Grand Générateur de Bouclier Void</indent>"
+  ],
+  "res_adm_tank_damage_description": [
+   "59512024",
+   "Augmente les dégâts infligés par les unités suivantes :\n• <indent=3%>Leman Russ</indent>\n• <indent=3%>Chars de Combat Rogal Dorn</indent>"
+  ],
+  "res_adm_veterancy_production2_description": [
+   "5eb54a0b",
+   "Les Technoprêtres Enginseers débutent au rang de vétéran 3 une fois produits.\n\nToutes les autres unités produites par les Contrôles Tactica débutent au rang de vétéran 1."
+  ],
+  "tooltip_abi_adm_datasmith_attach_character_content": [
+   "5dfbdb2a",
+   "Les Technoprêtres Enginseers peuvent s'attacher aux Sentinels Blindés pour accroître leur efficacité."
+  ],
+  "tooltip_abi_adm_datasmith_protocol_switch_content": [
+   "aa9ba72c",
+   "Change le protocole de combat des Sentinels Blindés attachés."
+  ],
+  "tooltip_abi_adm_kastelan_protocol_aegis_content": [
+   "a9f5d5dc",
+   "Cette unité est mobile et ne bénéficie pas de <b>Tir de couverture</b>."
+  ],
+  "tooltip_abi_adm_kastelan_protocol_protector_title": [
+   "b1a7f735",
+   "Tir de couverture"
+  ],
+  "tooltip_abi_adm_skimarshaluniq_statboost_addcharges_content": [
+   "55d2bb30",
+   "Augmente le nombre maximum de charges de la capacité <b>Premier rang, feu !</b>"
+  ],
+  "tooltip_abi_adm_skimarshaluniq_statboost_title": [
+   "138da791",
+   "Premier rang, feu !"
+  ],
+  "tooltip_noosphere_network_buff_content": [
+   "ca4eb607",
+   "Les structures et les unités du Réseau vox bénéficient de divers avantages.\n\nConstruisez des structures au sein du réseau pour améliorer les avantages accordés."
+  ],
+  "tooltip_noosphere_network_buff_title": [
+   "7b0a7015",
+   "Réseau vox"
+  ],
+  "tooltip_noosphere_network_status_effect_level_0_content": [
+   "50d89b65",
+   "Cette structure n'est pas reliée au Réseau vox et ne bénéficie pas de ses avantages."
+  ],
+  "tooltip_overview_noosphere_network_buff_content": [
+   "7cac3521",
+   "Plus la Force du Réseau vox est élevée, plus les avantages accordés aux structures et aux unités qui s'y trouvent sont importants.\n\nConstruisez des structures à portée du réseau pour augmenter la Force de réseau."
+  ],
+  "tooltip_overview_noosphere_network_buff_level_10_content": [
+   "e55cf5e6",
+   "Procure davantage d'avantages aux structures du Réseau vox."
+  ],
+  "tooltip_overview_noosphere_network_buff_level_11_content": [
+   "e55cf5e6",
+   "Procure davantage d'avantages aux structures du Réseau vox."
+  ],
+  "tooltip_overview_noosphere_network_buff_level_12_content": [
+   "e55cf5e6",
+   "Procure davantage d'avantages aux structures du Réseau vox."
+  ],
+  "tooltip_overview_noosphere_network_buff_level_13_content": [
+   "e55cf5e6",
+   "Procure davantage d'avantages aux structures du Réseau vox."
+  ],
+  "tooltip_overview_noosphere_network_buff_level_14_content": [
+   "e55cf5e6",
+   "Procure davantage d'avantages aux structures du Réseau vox."
+  ],
+  "tooltip_overview_noosphere_network_buff_level_15_content": [
+   "e55cf5e6",
+   "Procure davantage d'avantages aux structures du Réseau vox."
+  ],
+  "tooltip_overview_noosphere_network_buff_level_1_content": [
+   "e55cf5e6",
+   "Procure davantage d'avantages aux structures du Réseau vox."
+  ],
+  "tooltip_overview_noosphere_network_buff_level_3_content": [
+   "e55cf5e6",
+   "Procure davantage d'avantages aux structures du Réseau vox."
+  ],
+  "tooltip_overview_noosphere_network_buff_level_5_content": [
+   "d1a494dc",
+   "Procure davantage d'avantages aux structures du Réseau vox.\n\nDébloque les unités :\n• <indent=3%>Sentinel Scout</indent>\n• <indent=3%>Sentinels Blindés</indent>\n\nDébloque les structures :\n• <indent=3%>Commandement régimentaire</indent>"
+  ],
+  "tooltip_overview_noosphere_network_buff_level_7_content": [
+   "f53d666d",
+   "Procure davantage d'avantages aux structures du Réseau vox.\n\nDébloque les unités :\n• <indent=3%>Char de Combat Rogal Dorn</indent>"
+  ],
+  "tooltip_overview_noosphere_network_buff_level_8_content": [
+   "e55cf5e6",
+   "Procure davantage d'avantages aux structures du Réseau vox."
+  ],
+  "tooltip_overview_noosphere_network_buff_level_9_content": [
+   "1164ec72",
+   "Procure davantage d'avantages aux structures du Réseau vox.\n\nDébloque les structures :\n• <indent=3%>Grand Générateur de Bouclier Void</indent>"
+  ],
+  "tooltip_overview_noosphere_network_buff_title": [
+   "348cc07b",
+   "Force du Réseau vox"
+  ],
+  "tooltip_strat_adm_knight_castellan_content": [
+   "8f458345",
+   "Déploie un Baneblade à l'emplacement ciblé et inflige des dégâts de zone avant l'atterrissage."
+  ],
+  "tooltip_strat_adm_reinforce_fortification_content": [
+   "85ff9ca8",
+   "Déploie un Emplacement de bolter lourd et une Équipe d'Armes Lourdes à l'emplacement ciblé."
+  ],
+  "unit_adm_datasmith_standard_default_description": [
+   "78c73efa",
+   "• <indent=3%>Construit des structures</indent>\n• <indent=3%>Peut effectuer des réparations</indent>\n• <indent=3%>Peut s'attacher aux Sentinels Blindés</indent>"
+  ],
+  "unit_adm_datasmith_standard_default_name": [
+   "42a2a318",
+   "Technoprêtre Enginseer"
+  ],
+  "unit_adm_dunecrawler_daedalus_name": [
+   "8f38aee6",
+   "Leman Russ"
+  ],
+  "unit_adm_dunecrawler_eradicbeamer_default_name": [
+   "8f38aee6",
+   "Leman Russ"
+  ],
+  "unit_adm_dunecrawler_neutronlaser_name": [
+   "8f38aee6",
+   "Leman Russ"
+  ],
+  "unit_adm_electropriest_gauntlets_default_name": [
+   "c573b27c",
+   "Ogryns"
+  ],
+  "unit_adm_ironstrider_cognisauto_default_name": [
+   "1f73498e",
+   "Sentinel Scout"
+  ],
+  "unit_adm_ironstrider_cognislas_name": [
+   "1f73498e",
+   "Sentinel Scout"
+  ],
+  "unit_adm_kastelan_hvyphosphor_name": [
+   "f313fa2d",
+   "Sentinels Blindés"
+  ],
+  "unit_adm_kastelan_incencomb_default_name": [
+   "f313fa2d",
+   "Sentinels Blindés"
+  ],
+  "unit_adm_katabreach_hvyarcrifle_default_name": [
+   "df5bc1a8",
+   "Équipes d'Armes Lourdes"
+  ],
+  "unit_adm_katadestroy_gravcannon_default_name": [
+   "89a37327",
+   "Kasrkin"
+  ],
+  "unit_adm_knightcastellan_standard_default_name": [
+   "17b1d4c0",
+   "Baneblade"
+  ],
+  "unit_adm_sicarian_blades_default_name": [
+   "2795191b",
+   "Rough Riders"
+  ],
+  "unit_adm_skimarshaluniq_default_description": [
+   "2d7d86db",
+   "• <indent=3%>Chef de front</indent>\n• <indent=3%>Renforce les unités alliées</indent>\n• <indent=3%>Accompagné de Cadiens</indent>"
+  ],
+  "unit_adm_skimarshaluniq_default_name": [
+   "bd2ea584",
+   "Seigneur Général"
+  ],
+  "unit_adm_skiranger_galvrifle_default_name": [
+   "84243261",
+   "Peloton d'Infanterie Cadienne"
+  ],
+  "unit_adm_skivanguard_radium_default_name": [
+   "445e9c1d",
+   "Troupes de Choc Cadiennes"
+  ],
+  "unit_adm_skorpius_belleroscannon_default_name": [
+   "105c22ac",
+   "Char de Combat Rogal Dorn"
+  ],
+  "unit_adm_skorpius_ferrumitecannon_name": [
+   "105c22ac",
+   "Char de Combat Rogal Dorn"
+  ],
+  "unit_adm_tchnoarchuniq_default_name": [
+   "68ae09a0",
+   "Psyker Primaris"
+  ],
+  "unit_adm_tchnoarchuniq_mechadendrites_name": [
+   "68ae09a0",
+   "Psyker Primaris"
+  ],
+  "unit_adm_tchnoarchuniq_phosphorblaster_name": [
+   "68ae09a0",
+   "Psyker Primaris"
+  ],
+  "unit_adm_tchnoarchuniq_plasmacaliv_name": [
+   "68ae09a0",
+   "Psyker Primaris"
+  ],
+  "unit_adm_tchpriestuniq_default_name": [
+   "42a2a318",
+   "Technoprêtre Enginseer"
+  ],
+  "upg_adm_datasmith_protocol_switch_description": [
+   "aa9ba72c",
+   "Change le protocole de combat des Sentinels Blindés attachés."
+  ],
+  "upg_adm_kastelan_hyvphosphor_3_name": [
+   "32b9ccd3",
+   "Bolter lourd jumelé"
+  ],
+  "upg_adm_listeningpost_description": [
+   "5e62e380",
+   "• <indent=3%>Empêche la capture par l'ennemi</indent>\n• <indent=3%>Augmente le gain de réquisitions</indent>\n• <indent=3%>Renforce le Réseau vox</indent>"
+  ],
+  "upg_adm_listeningpost_name": [
+   "b9b88332",
+   "Poste d'écoute I"
+  ],
+  "upg_adm_listeningpost_upgrade1_description": [
+   "b0194f11",
+   "• <indent=3%>Ajoute des armes à cette structure</indent>\n• <indent=3%>Augmente le gain de réquisitions</indent>\n• <indent=3%>Renforce le Réseau vox</indent>"
+  ],
+  "upg_adm_listeningpost_upgrade1_name": [
+   "3c6d5290",
+   "Poste d'écoute II"
+  ],
+  "upg_adm_listeningpost_upgrade2_description": [
+   "aecd3fe2",
+   "• <indent=3%>Améliore les armes de cette structure</indent>\n• <indent=3%>Augmente le gain de réquisitions</indent>\n• <indent=3%>Renforce le Réseau vox</indent>"
+  ],
+  "upg_adm_listeningpost_upgrade2_name": [
+   "ebc99ea5",
+   "Poste d'écoute III"
+  ],
+  "upg_adm_powergenerator1_description": [
+   "b7177210",
+   "• <indent=3%>Améliore le nodule d'énergie</indent>\n• <indent=3%>Augmente le gain d'énergie</indent>\n• <indent=3%>Renforce le Réseau vox</indent>"
+  ],
+  "upg_adm_powergenerator1_name": [
+   "817f4f12",
+   "Générateur à plasma"
+  ],
+  "upg_adm_powergenerator2_description": [
+   "b7177210",
+   "• <indent=3%>Améliore le nodule d'énergie</indent>\n• <indent=3%>Augmente le gain d'énergie</indent>\n• <indent=3%>Renforce le Réseau vox</indent>"
+  ],
+  "upg_adm_powergenerator2_name": [
+   "817f4f12",
+   "Générateur à plasma"
+  ],
+  "upg_adm_powergenerator3_description": [
+   "b7177210",
+   "• <indent=3%>Améliore le nodule d'énergie</indent>\n• <indent=3%>Augmente le gain d'énergie</indent>\n• <indent=3%>Renforce le Réseau vox</indent>"
+  ],
+  "upg_adm_powergenerator3_name": [
+   "817f4f12",
+   "Générateur à plasma"
+  ],
+  "upg_adm_skimarshaluniq_statboost_addcharges_description": [
+   "55d2bb30",
+   "Augmente le nombre maximum de charges de la capacité <b>Premier rang, feu !</b>"
+  ],
+  "upg_adm_skimarshaluniq_statboost_name": [
+   "138da791",
+   "Premier rang, feu !"
+  ],
+  "upg_adm_skimarshaluniq_weapon_default_name": [
+   "657c2e5c",
+   "Bolter de poignet"
+  ],
+  "upg_adm_skimarshaluniq_weapon_tasergoad_description": [
+   "9c4c7128",
+   "• <indent=3%>Efficace à toutes portées</indent>\n• <indent=3%>Efficace contre l'infanterie</indent>\n• <indent=3%>Dégâts accrus par rapport à <b>Bolter de poignet</b></indent>"
+  ],
+  "upg_adm_turretsmall_cognishvystubber_name": [
+   "a9e98bca",
+   "Bolters lourds Cognis"
+  ],
+  "upg_adm_unit_adddatasmith_description": [
+   "81bfc22c",
+   "Ajoute un Technoprêtre Enginseer pour chaque unité de ce type et augmente les PV maximums."
+  ]
+ }
+}

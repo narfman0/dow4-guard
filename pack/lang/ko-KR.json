@@ -1,0 +1,893 @@
+{
+ "_comment": "Translation into ko-KR, made by machine; corrections are welcome. See docs/pack-authoring.md of dow4-factions, \"Other languages\".",
+ "own": {
+  "Imperial Guard": "임페리얼 가드",
+  "Lord General": "로드 제너럴",
+  "Commander of the regiment, with a plasma gunner bodyguard.": "플라스마 사수 경호원을 거느린 연대의 지휘관.",
+  "Primaris Psyker": "프라이머리스 사이커",
+  "Sanctioned battle psyker who throws lightning.": "번개를 던지는 공인된 전투 사이커.",
+  "Command": "지휘력",
+  "Orders reach further with every Vox Relay and building the regiment holds.": "연대가 복스 중계소와 건물을 지킬수록 명령은 더 멀리 닿는다.",
+  "Cadian Castellan": "카디아 카스텔란",
+  "Regimental officer with a plasma pistol and chainsword. Joins a Cadian squad and spurs it on.": "플라스마 피스톨과 체인소드를 지닌 연대 장교. 카디아 분대에 합류하여 분대를 독려합니다.",
+  "Officer": "장교",
+  "Commissar": "커미사르",
+  "Political officer. Joins a Cadian squad and keeps it in the fight.": "정치 장교. 카디아 분대에 합류하여 전투를 이어 가게 합니다.",
+  "Chimera": "키메라",
+  "Tracked carrier with a multilaser. It carries one squad on foot, an officer with it included; nobody shoots from inside.": "멀티레이저를 장비한 궤도식 수송 차량. 합류한 장교를 포함해 보병 분대 하나를 태우며, 안에서는 사격할 수 없습니다.",
+  "Light vehicle": "경차량",
+  "Ten Cadians with lasguns. Cheap, steady line infantry; plasma guns deal with armour.": "라스건으로 무장한 카디아 병사 열 명. 값싸고 믿음직한 전열 보병이며, 플라스마 건으로 장갑에 대응합니다.",
+  "Twenty Cadians. Weak one by one, strong in a volley. Grenade launchers break up crowds.": "카디아 병사 스무 명. 한 명은 약하지만 일제사격은 강합니다. 유탄 발사기로 밀집한 적을 흩어 놓습니다.",
+  "Cavalry with hunting lances. Fast, hits hard in the charge, dies if it stays.": "헌팅 랜스로 무장한 기병. 빠르고 돌격이 강력하지만, 머무르면 죽습니다.",
+  "Huge abhumans who hold the line in close combat.": "근접전에서 전선을 지키는 거대한 아인종.",
+  "Raises the regiment's buildings and repairs vehicles.": "연대의 건물을 세우고 차량을 수리합니다.",
+  "Pair of Sentinels with plasma cannons.": "플라스마 캐논을 장비한 센티널 두 기.",
+  "Crew-served heavy bolters, or lascannons against tanks.": "여러 명이 운용하는 헤비 볼터, 또는 전차를 상대하는 라스캐논.",
+  "Elite storm troops with hot-shot weapons.": "핫샷 무기로 무장한 정예 강습병.",
+  "Light walker for scouting, with a multilaser or a missile launcher.": "멀티레이저 또는 미사일 발사기를 장비한 정찰용 경형 워커.",
+  "Main battle tank of the Guard. Can be refitted as a Vanquisher or a Hydra.": "가드의 주력 전차. 뱅퀴셔나 하이드라로 개장할 수 있습니다.",
+  "Heavy battle tank with the Oppressor cannon and a gatling cannon.": "오프레서 캐논과 개틀링 캐논을 장비한 중전차.",
+  "Self-propelled Earthshaker cannon. Long reach, helpless up close.": "어스셰이커 캐논 자주포. 사정거리가 길지만 근거리에서는 무력합니다.",
+  "Super-heavy tank with eleven barrels.": "포신이 열한 개인 초중전차.",
+  "Void Shield Generator": "보이드 실드 생성기",
+  "First Rank, Fire!": "첫 열, 사격!",
+  "Unlocks the <b>Full Ogryn Squad</b> Wargear for Ogryns.": "오그린의 <b>완편 오그린 분대</b> 워기어를 잠금 해제합니다.",
+  "Unlocks the <b>Expanded Sentinel Squadron</b> Wargear for Armoured Sentinels.": "아머드 센티널의 <b>확장 센티널 편대</b> 워기어를 잠금 해제합니다.",
+  "Unlocks the <b>Full Sentinel Squadron</b> Wargear for Armoured Sentinels.": "아머드 센티널의 <b>완편 센티널 편대</b> 워기어를 잠금 해제합니다.",
+  "Unlocks the <b>Reinforced Rider Squadron</b> Wargear for Rough Riders.": "러프 라이더의 <b>증강 라이더 편대</b> 워기어를 잠금 해제합니다.",
+  "Unlocks the <b>Full Rider Squadron</b> Wargear for Rough Riders.": "러프 라이더의 <b>완편 라이더 편대</b> 워기어를 잠금 해제합니다.",
+  "Increases maximum HP and unlocks the <b>Reinforced Ogryn Squad</b> Wargear for Ogryns.": "오그린의 최대 체력이 증가하고 <b>증강 오그린 분대</b> 워기어를 잠금 해제합니다.",
+  "Unlocks this Wargear:\n• <indent=3%><b>Reinforced Platoon</b> for Cadian Infantry Platoons</indent>\n• <indent=3%><b>Reinforced Squad</b> for Cadian Shock Troops</indent>": "다음 워기어를 잠금 해제합니다.\n• <indent=3%>카디아 보병 소대의 <b>증강 소대</b></indent>\n• <indent=3%>카디아 충격보병대의 <b>증강 분대</b></indent>",
+  "Unlocks this Wargear:\n• <indent=3%><b>Full Platoon</b> for Cadian Infantry Platoons</indent>\n• <indent=3%><b>Full Squad</b> for Cadian Shock Troops</indent>": "다음 워기어를 잠금 해제합니다.\n• <indent=3%>카디아 보병 소대의 <b>완편 소대</b></indent>\n• <indent=3%>카디아 충격보병대의 <b>완편 분대</b></indent>",
+  "Unlocks this Wargear:\n• <indent=3%><b>Second Gun Crew</b> for Heavy Weapons Teams</indent>\n• <indent=3%><b>Reinforced Kasrkin Squad</b> for Kasrkin</indent>": "다음 워기어를 잠금 해제합니다.\n• <indent=3%>중화기 팀의 <b>두 번째 포반</b></indent>\n• <indent=3%>카스르킨의 <b>증강 카스르킨 분대</b></indent>",
+  "Unlocks this Wargear:\n• <indent=3%><b>Full Gun Battery</b> for Heavy Weapons Teams</indent>\n• <indent=3%><b>Full Kasrkin Squad</b> for Kasrkin</indent>": "다음 워기어를 잠금 해제합니다.\n• <indent=3%>중화기 팀의 <b>완편 포대</b></indent>\n• <indent=3%>카스르킨의 <b>완편 카스르킨 분대</b></indent>",
+  "Utility Structure": "보조 건물",
+  "Commander": "지휘관",
+  "Provides greater benefits to structures within the Vox Network.\n\nUnlocks research:\n• <indent=3%>Forward Observers</indent>\n• <indent=3%>Enginseer Detachment I</indent>\n• <indent=3%>Reinforced Squads</indent>\n• <indent=3%>Reinforced Heavy Teams</indent>\n• <indent=3%>Veteran Regiments</indent>\n• <indent=3%>Prefabricated Defences</indent>": "복스 네트워크 안에 있는 구조물에 더 큰 혜택을 제공합니다.\n\n연구 잠금 해제:\n• <indent=3%>전방 관측병</indent>\n• <indent=3%>엔진시어 파견대 I</indent>\n• <indent=3%>증강 분대</indent>\n• <indent=3%>증강 중화기 팀</indent>\n• <indent=3%>베테랑 연대</indent>\n• <indent=3%>조립식 방어 시설</indent>",
+  "Provides greater benefits to structures within the Vox Network.\n\nUnlocks units:\n• <indent=3%>Ogryns</indent>\n\nUnlocks research:\n• <indent=3%>Efficient Logistics</indent>\n• <indent=3%>Enginseer Detachment II</indent>\n• <indent=3%>Dug In</indent>\n• <indent=3%>Ogryn Ration Bonus</indent>\n• <indent=3%>Full Squads</indent>\n• <indent=3%>Full Heavy Teams</indent>\n• <indent=3%>Full Ogryn Squads</indent>\n• <indent=3%>Reinforced Rider Squadrons</indent>": "복스 네트워크 안에 있는 구조물에 더 큰 혜택을 제공합니다.\n\n유닛 잠금 해제:\n• <indent=3%>오그린</indent>\n\n연구 잠금 해제:\n• <indent=3%>효율적인 병참</indent>\n• <indent=3%>엔진시어 파견대 II</indent>\n• <indent=3%>참호 구축</indent>\n• <indent=3%>오그린 특별 배급</indent>\n• <indent=3%>완편 분대</indent>\n• <indent=3%>완편 중화기 팀</indent>\n• <indent=3%>완편 오그린 분대</indent>\n• <indent=3%>증강 라이더 편대</indent>",
+  "Provides greater benefits to structures within the Vox Network.\n\nUnlocks structures:\n• <indent=3%>Motor Pool</indent>\n\nUnlocks research:\n• <indent=3%>Enginseer Detachment III</indent>\n• <indent=3%>Full Rider Squadrons</indent>\n• <indent=3%>Full Sentinel Squadrons</indent>\n• <indent=3%>Scout Sentinel Refit</indent>\n• <indent=3%>Expanded Sentinel Squadrons</indent>\n• <indent=3%>Munitorum Repair Crews</indent>": "복스 네트워크 안에 있는 구조물에 더 큰 혜택을 제공합니다.\n\n구조물 잠금 해제:\n• <indent=3%>차량 기지</indent>\n\n연구 잠금 해제:\n• <indent=3%>엔진시어 파견대 III</indent>\n• <indent=3%>완편 라이더 편대</indent>\n• <indent=3%>완편 센티널 편대</indent>\n• <indent=3%>스카웃 센티널 개장</indent>\n• <indent=3%>확장 센티널 편대</indent>\n• <indent=3%>뮤니토룸 수리반</indent>",
+  "Frag Grenades": "파편 수류탄",
+  "• <indent=3%>Throw a grenade at target enemy, dealing area damage</indent>\n• <indent=3%>Vehicles are hit with a krak grenade instead</indent>\n• <indent=3%>Negates cover</indent>": "• <indent=3%>적 대상에게 수류탄을 던져 광역 피해를 줍니다</indent>\n• <indent=3%>차량에는 대신 크랙 수류탄을 사용함</indent>\n• <indent=3%>엄폐물을 무시함</indent>",
+  "Fresh Recruits": "신병 보충",
+  "Lost members of this squad are replaced one by one over time, at no cost.": "이 분대가 잃은 분대원이 시간 경과에 따라 한 명씩 무료로 충원됩니다.",
+  "Suppressing Fire": "제압 사격",
+  "Enemies in range move slower and deal less damage for a duration.": "일정 시간 동안 범위 내에 있는 적의 이동 속도와 주는 피해량이 감소합니다.",
+  "Storm Assault": "폭풍 강습",
+  "Increases damage dealt and Armour Penetration for a duration.": "일정 시간 동안 주는 피해량과 장갑 관통이 증가합니다.",
+  "Thick Skulls": "단단한 머리통",
+  "Reduces all damage taken by this unit for a duration.": "일정 시간 동안 이 유닛이 받는 모든 피해량이 감소합니다.",
+  "Lance Charge": "랜스 돌격",
+  "Charge towards target location, dealing damage to enemies hit and knocking them down.": "대상 지점으로 돌격하여 부딪힌 적에게 피해를 주고 넘어뜨립니다.",
+  "Target Spotted": "표적 발견",
+  "Mark enemies in range, increasing all damage they take for a duration.\n\nSeveral Sentinels do not add up.": "범위 내에 있는 적을 표시하여 일정 시간 동안 받는 모든 피해량을 증가시킵니다.\n\n센티널이 여럿이어도 중첩되지 않습니다.",
+  "Overwatch": "감시 사격",
+  "Increases attack speed for a duration, but reduces movement speed.": "일정 시간 동안 공격 속도가 증가하지만 이동 속도가 감소합니다.",
+  "Smoke Launchers": "연막 발사기",
+  "Reduces all damage taken by this vehicle for a duration.": "일정 시간 동안 이 차량이 받는 모든 피해량이 감소합니다.",
+  "Earthshaker Salvo": "어스셰이커 일제사격",
+  "Fire a salvo of shells at target enemy, dealing area damage.": "적 대상에게 포탄을 일제히 발사하여 광역 피해를 줍니다.",
+  "For Cadia!": "카디아를 위하여!",
+  "Units in range move faster and deal more damage for a duration.": "일정 시간 동안 범위 내에 있는 유닛의 이동 속도와 주는 피해량이 증가합니다.",
+  "Lead by Example": "솔선수범",
+  "While attached, the squad deals more damage and takes less damage.": "합류한 동안 분대가 주는 피해량이 증가하고 받는 피해량이 감소합니다.",
+  "Stand Fast!": "자리를 지켜라!",
+  "Units in range take less damage for a duration.": "일정 시간 동안 범위 내에 있는 유닛이 받는 피해량이 감소합니다.",
+  "Iron Discipline": "강철 같은 규율",
+  "While attached, the squad resists psychic attacks and status effects.": "합류한 동안 분대가 사이킥 공격과 상태 효과에 저항합니다.",
+  "Overcharged Shot": "과충전 사격",
+  "Fire a supercharged shot at target enemy, dealing area damage.": "적 대상에게 과충전 사격을 가하여 광역 피해를 줍니다.",
+  "Psychic Storm": "사이킥 폭풍",
+  "Damage all enemies in range and stun vehicles for a duration.": "범위 내에 있는 모든 적에게 피해를 주고 일정 시간 동안 차량을 기절시킵니다.",
+  "Terrifying Visions": "끔찍한 환영",
+  "Enemies in range deal less damage for a duration.": "일정 시간 동안 범위 내에 있는 적이 주는 피해량이 감소합니다.",
+  "Open to the Warp": "워프에 열린 정신",
+  "Toggle to increase all damage dealt and taken by the Commander.": "전환하여 지휘관이 주고받는 모든 피해량을 증가시킵니다.",
+  "Hold the Line": "전선을 사수하라",
+  "Reduces all damage taken by this unit.": "이 유닛이 받는 모든 피해량이 감소합니다.",
+  "High-Explosive Shell": "고폭탄",
+  "Fire a high-explosive shell at target enemy, dealing area damage.": "적 대상에게 고폭탄을 발사하여 광역 피해를 줍니다.",
+  "Hunter-Killer Missiles": "헌터 킬러 미사일",
+  "Fire hunter-killer missiles at target enemy, dealing heavy damage.": "적 대상에게 헌터 킬러 미사일을 발사하여 막대한 피해를 줍니다.",
+  "Fire the Oppressor cannon at target enemy, dealing heavy damage.": "적 대상에게 오프레서 캐논을 발사하여 막대한 피해를 줍니다.",
+  "Outriders": "선발 기병",
+  "This unit is invisible to enemies until it attacks, captures, or moves within detection range of an enemy.\n\nTakes reduced ranged damage when detected.": "이 유닛은 공격하거나, 점령하거나, 적의 탐지 범위 안으로 이동하기 전까지 적에게 보이지 않습니다.\n\n발각되었을 때 받는 원거리 피해량이 감소합니다.",
+  "• <indent=3%>Sanctioned battle psyker</indent>\n• <indent=3%>Lengthens a squad's range</indent>\n• <indent=3%>Can reveal Fog of War</indent>": "• <indent=3%>공인된 전투 사이커</indent>\n• <indent=3%>분대의 사정거리를 늘림</indent>\n• <indent=3%>전장의 안개를 밝힐 수 있음</indent>",
+  "• <indent=3%>Sanctioned battle psyker</indent>\n• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Can reveal Fog of War</indent>": "• <indent=3%>공인된 전투 사이커</indent>\n• <indent=3%>모든 거리에서 효과적임</indent>\n• <indent=3%>전장의 안개를 밝힐 수 있음</indent>",
+  "Battle Tank": "주력 전차",
+  "Tank Hunter": "대전차 전차",
+  "Anti-Aircraft Tank": "대공 전차",
+  "Super-Heavy Tank": "초중전차",
+  "Heavy Walkers": "중형 워커",
+  "Artillery": "자주포",
+  "Increases the range of Spotter Vision.": "관측병 시야의 범위가 증가합니다.",
+  "Spotter Vision Range": "관측병 시야 범위",
+  "Vox Relay Production Costs": "복스 중계소 생산 비용",
+  "Witchfire": "위치파이어",
+  "First Rank, Fire!: Extra Charges": "첫 열, 사격!: 추가 충전",
+  "Wrist Plasma Gun": "손목 플라스마 건",
+  "Warp Lash": "워프 채찍",
+  "Warp Lance": "워프 랜스",
+  "Flamers and Plasma Guns": "플레이머와 플라스마 건",
+  "Plasma Guns and Flamers": "플라스마 건과 플레이머",
+  "Oppressor Cannon Shot": "오프레서 캐논 사격",
+  "Full Ogryn Squads": "완편 오그린 분대",
+  "Ride Through": "돌파 기동",
+  "Expanded Sentinel Squadron (Missiles)": "확장 센티널 편대(미사일)",
+  "Lightning Claw": "라이트닝 클로",
+  "Reinforced Squads": "증강 분대",
+  "Full Squads": "완편 분대",
+  "Reinforced Heavy Teams": "증강 중화기 팀",
+  "Full Heavy Teams": "완편 중화기 팀",
+  "Command Squad": "지휘 분대",
+  "Wrist Storm Bolter": "손목 스톰 볼터",
+  "Melta Cutter": "멜타 커터",
+  "Ogryn Ration Bonus": "오그린 특별 배급",
+  "Prescience": "예견",
+  "Wrist Bolter": "손목 볼터",
+  "Vox Booster": "복스 증폭기",
+  "Prefabricated Defences": "조립식 방어 시설",
+  "Barracks Mobilisation": "병영 동원령",
+  "Aimed Volleys": "조준 일제사격",
+  "Veteran Instructors": "베테랑 교관",
+  "Servo-Skull": "서보 스컬",
+  "Change Orders": "명령 변경",
+  "Force Staff": "포스 스태프",
+  "Laspistol": "라스피스톨",
+  "Heavy Bolter Emplacement": "헤비 볼터 포대",
+  "Expanded Sentinel Squadrons": "확장 센티널 편대",
+  "Full Sentinel Squadrons": "완편 센티널 편대",
+  "Reinforced Rider Squadrons": "증강 라이더 편대",
+  "Full Rider Squadrons": "완편 라이더 편대",
+  "Scout Sentinel Refit": "스카웃 센티널 개장",
+  "Penetrator Rounds": "관통탄",
+  "Larger Command Squad": "더 큰 지휘 분대",
+  "Lascannon Emplacement": "라스캐논 포대",
+  "Sentinel Deployment": "센티널 배치",
+  "Cadian Conditioning": "카디아식 훈련",
+  "Heavy Weapons Mobilisation": "중화기 동원령",
+  "Munitorum Repair Crews": "뮤니토룸 수리반",
+  "Plasma Emplacement": "플라스마 포대",
+  "Improved Repairs": "수리 개선",
+  "Kasrkin and Heavy Weapons Refit": "카스르킨 및 중화기 개장",
+  "Attach Enginseer": "엔진시어 합류",
+  "Void Shield": "보이드 실드",
+  "Warp Flame": "워프 불길",
+  "Gun Platform Drop": "포대 투하",
+  "Full Ogryn Squad": "완편 오그린 분대",
+  "Haywire Grenade": "헤이와이어 수류탄",
+  "Rough Rider Lances": "러프 라이더 랜스",
+  "Leman Russ Vanquisher": "리만 러스 뱅퀴셔",
+  "Heavy Flamer Emplacement": "헤비 플레이머 포대",
+  "Leman Russ Battle Cannon": "리만 러스 배틀 캐논",
+  "Vanquisher Cannon": "뱅퀴셔 캐논",
+  "Reinforced Ogryn Squad": "증강 오그린 분대",
+  "Lascannon": "라스캐논",
+  "Kasrkin Flamers": "카스르킨 플레이머",
+  "Command Vox": "지휘 복스",
+  "Oppressor Cannon": "오프레서 캐논",
+  "Iron Will": "강철 의지",
+  "Motor Pool Uplink": "차량 기지 업링크",
+  "Basilisk": "바실리스크",
+  "Voice of Command": "지휘관 명령",
+  "Leman Russ Reinforcements": "리만 러스 증원",
+  "Full Kasrkin Squad": "완편 카스르킨 분대",
+  "Listening Post Reinforcement": "청음 초소 보강",
+  "Full Squad": "완편 분대",
+  "Plasma Gun": "플라스마 건",
+  "Earthshaker Cannon": "어스셰이커 캐논",
+  "Warp-Charged Strikes": "워프 충전 타격",
+  "Multilaser": "멀티레이저",
+  "Sentinel Missile Launcher I": "센티널 미사일 발사기 I",
+  "Sentinel Missile Launcher II": "센티널 미사일 발사기 II",
+  "Sentinel Missile Launcher": "센티널 미사일 발사기",
+  "Full Gun Battery": "완편 포대",
+  "Reinforced Kasrkin Squad": "증강 카스르킨 분대",
+  "Listening Post Mk II": "청음 초소 개량형 II",
+  "Listening Post Mk III": "청음 초소 개량형 III",
+  "Reinforced Squad": "증강 분대",
+  "Vehicle Repair Crews": "차량 수리반",
+  "Missile Launcher": "미사일 발사기",
+  "Second Gun Crew": "두 번째 포반",
+  "Full Platoon": "완편 소대",
+  "Conscription": "징병",
+  "Veteran Regiments": "베테랑 연대",
+  "Hydra": "하이드라",
+  "Hydra Autocannons": "하이드라 오토캐논",
+  "Full Sentinel Squadron": "완편 센티널 편대",
+  "Kasrkin Plasma Guns": "카스르킨 플라스마 건",
+  "Full Rider Squadron": "완편 라이더 편대",
+  "Reinforced Platoon": "증강 소대",
+  "Repairs": "수리",
+  "Earthshaker Barrage": "어스셰이커 포격",
+  "Expanded Sentinel Squadron": "확장 센티널 편대",
+  "Reinforced Rider Squadron": "증강 라이더 편대",
+  "Not One Step Back": "한 걸음도 물러서지 마라",
+  "Baneblade Deployment": "베인블레이드 배치",
+  "Plasma Cannon": "플라스마 캐논",
+  "Grenade Launcher": "유탄 발사기",
+  "Cadian Marksmanship": "카디아식 사격술",
+  "Spotter Accuracy": "관측병 명중률",
+  "Munitorum Efficiency": "뮤니토룸 효율성",
+  "Flak Armour": "플랙 아머",
+  "Vehicle Armour Plating": "차량 장갑판",
+  "Void Shield Recharge": "보이드 실드 충전",
+  "Baneblade": "베인블레이드",
+  "Hot-Shot Power Packs": "핫샷 파워 팩",
+  "Enginseer Detachment I": "엔진시어 파견대 I",
+  "Enginseer Detachment II": "엔진시어 파견대 II",
+  "Enginseer Detachment III": "엔진시어 파견대 III",
+  "Vox Network Bonus": "복스 네트워크 보너스",
+  "Field Repair": "야전 수리",
+  "Plasma Generator I": "플라스마 발전기 I",
+  "Plasma Generator II": "플라스마 발전기 II",
+  "Plasma Generator III": "플라스마 발전기 III",
+  "Dug In": "참호 구축",
+  "Spotter Range": "관측병 범위",
+  "Rapid Mobilisation": "신속한 동원령",
+  "Vox Relay Plating": "복스 중계소 장갑판",
+  "Efficient Logistics": "효율적인 병참",
+  "Ogryns": "오그린",
+  "Techpriest Enginseer": "테크프리스트 엔진시어",
+  "Plasma Generator": "플라스마 발전기",
+  "Headquarters Auspex": "본부 오스펙스",
+  "Battle Hymns": "전투 찬가",
+  "Listening Post": "청음 초소",
+  "Smoke Barrage": "연막 포격",
+  "Listening Posts": "청음 초소",
+  "Cadian Shock Troops": "카디아 충격보병대",
+  "Kasrkin": "카스르킨",
+  "Scout Sentinel": "스카웃 센티널",
+  "Leman Russ": "리만 러스",
+  "Valkyrie Transport": "발키리 수송기",
+  "Forward Observers": "전방 관측병",
+  "Heavy Weapons Team": "중화기 팀",
+  "Infantry Barracks": "보병 병영",
+  "Tactica Control": "택티카 통제소",
+  "Motor Pool": "차량 기지",
+  "Mars Pattern Command": "화성형 지휘소",
+  "Large Void Shield Generator": "대형 보이드 실드 생성기",
+  "Bayonet Drill": "총검 훈련",
+  "Vox Relay Range": "복스 중계소 범위",
+  "Vehicle Weapon Calibration": "차량 무기 조정",
+  "Weapon Emplacement": "무기 포대",
+  "Cadian Infantry Platoon": "카디아 보병 소대",
+  "Headquarters Void Shield": "본부 보이드 실드",
+  "Vox Relay Boost": "복스 중계소 증폭",
+  "Rough Riders": "러프 라이더",
+  "Armoured Sentinels": "아머드 센티널",
+  "Rogal Dorn Battle Tank": "로갈 돈 전차",
+  "Power Node": "전력 노드",
+  "Vox Relay": "복스 중계소",
+  "Regimental Command": "연대 지휘소",
+  "8th Cadian": "카디아 제8연대",
+  "101st Vendoland": "벤돌란드 제101연대",
+  "110th Cadian": "카디아 제110연대",
+  "180th Cadian": "카디아 제180연대",
+  "31st Harakoni Warhawks": "하라코니 워호크 제31연대",
+  "412th Cadian": "카디아 제412연대",
+  "51st Coronana Grenadiers": "코로나나 척탄병 제51연대",
+  "252nd Kauravan Conservator": "카우라바 컨서베이터 제252연대",
+  "Rough Rider": "러프 라이더",
+  "Rough Rider Sergeant": "러프 라이더 서전트",
+  "Ogryn": "오그린",
+  "Kasrkin Plasma": "카스르킨 플라스마",
+  "Kasrkin Flamer": "카스르킨 플레이머",
+  "Heavy Bolter Team": "헤비 볼터 팀",
+  "Lascannon Team": "라스캐논 팀",
+  "Enginseer": "엔진시어",
+  "General": "제너럴",
+  "Psyker": "사이커",
+  "Headquarters": "본부",
+  "Barracks": "병영",
+  "Tactica": "택티카",
+  "Mars Pattern": "화성형",
+  "Shield": "실드",
+  "Shield Large": "실드 대형",
+  "Delivery": "수송기",
+  "Listening Post 2": "청음 초소 2",
+  "Listening Post 3": "청음 초소 3",
+  "Generator": "발전기",
+  "Turret": "터렛",
+  "Turret Lascannon": "터렛 라스캐논",
+  "Turret Plasma": "터렛 플라스마",
+  "Turret Flamer": "터렛 플레이머"
+ },
+ "borrowed": {
+  "abi_adm_datasmith_protocol_switch_attached_condition_failed": [
+   "b3b854bc",
+   "합류한 유닛 필요: 아머드 센티널"
+  ],
+  "bdg_adm_hq_s1_description": [
+   "c8fe020d",
+   "• <indent=3%>기본 보병을 생산함</indent>\n• <indent=3%>지휘관을 생산함</indent>\n• <indent=3%>복스 네트워크를 생성함</indent>"
+  ],
+  "bdg_adm_hq_s1_name": [
+   "44de8c6f",
+   "연대 지휘소"
+  ],
+  "bdg_adm_katadelivery_s1_name": [
+   "df5bc1a8",
+   "중화기 팀"
+  ],
+  "bdg_adm_listeningpost_s1_description": [
+   "a30d890b",
+   "• <indent=3%>징발 자원을 제공함</indent>\n• <indent=3%>적 점령을 방지함</indent>\n• <indent=3%>복스 네트워크를 강화함</indent>"
+  ],
+  "bdg_adm_listeningpost_s1_name": [
+   "b9b88332",
+   "청음 초소 I"
+  ],
+  "bdg_adm_listeningpost_s2_description": [
+   "546eaca4",
+   "• <indent=3%>징발 자원을 제공함</indent>\n• <indent=3%>헤비 볼터로 무장함</indent>\n• <indent=3%>복스 네트워크를 강화함</indent>"
+  ],
+  "bdg_adm_listeningpost_s2_name": [
+   "3c6d5290",
+   "청음 초소 II"
+  ],
+  "bdg_adm_listeningpost_s3_description": [
+   "c30b4f27",
+   "• <indent=3%>징발 자원을 제공함</indent>\n• <indent=3%>트윈 헤비 볼터로 무장함</indent>\n• <indent=3%>복스 네트워크를 강화함</indent>"
+  ],
+  "bdg_adm_listeningpost_s3_name": [
+   "ebc99ea5",
+   "청음 초소 III"
+  ],
+  "bdg_adm_powergenerator_s1_description": [
+   "a902b308",
+   "• <indent=3%>추가 전력을 제공함</indent>\n• <indent=3%>내구도 낮음</indent>\n• <indent=3%>복스 네트워크를 강화함</indent>"
+  ],
+  "bdg_adm_powergenerator_s1_name": [
+   "817f4f12",
+   "플라스마 발전기"
+  ],
+  "bdg_adm_production1_s1_description": [
+   "36e48636",
+   "• <indent=3%>카디아 유닛을 생산함</indent>\n• <indent=3%>연구를 제공함</indent>\n• <indent=3%>복스 네트워크를 강화함</indent>"
+  ],
+  "bdg_adm_production1_s1_name": [
+   "510f9f3d",
+   "보병 병영"
+  ],
+  "bdg_adm_production2_s1_description": [
+   "b596c30f",
+   "• <indent=3%>연대 지원 유닛을 생산함</indent>\n• <indent=3%>연구를 제공함</indent>\n• <indent=3%>복스 네트워크를 강화함</indent>"
+  ],
+  "bdg_adm_production2_s1_name": [
+   "9205f05e",
+   "택티카 통제소"
+  ],
+  "bdg_adm_production3_s1_description": [
+   "4b1d60e6",
+   "• <indent=3%>차량을 생산함</indent>\n• <indent=3%>연구를 제공함</indent>\n• <indent=3%>복스 네트워크를 강화함</indent>"
+  ],
+  "bdg_adm_production3_s1_name": [
+   "07154a22",
+   "차량 기지"
+  ],
+  "bdg_adm_production4_s1_description": [
+   "017db054",
+   "• <indent=3%>베인블레이드를 배치함</indent>\n• <indent=3%>시야가 밝혀진 장소라면 어디든 배치 가능</indent>\n• <indent=3%>배치 전에 광역 피해를 줌</indent>"
+  ],
+  "bdg_adm_production4_s1_name": [
+   "b5936e27",
+   "화성형 지휘소"
+  ],
+  "bdg_adm_pylon_s1_description": [
+   "6b4301ce",
+   "• <indent=3%>복스 네트워크를 확장함</indent>\n• <indent=3%>복스 네트워크를 강화함</indent>\n• <indent=3%>내구도 낮음</indent>"
+  ],
+  "bdg_adm_pylon_s1_name": [
+   "47e2ba72",
+   "복스 중계소"
+  ],
+  "bdg_adm_pylon_s1_networked_name": [
+   "47e2ba72",
+   "복스 중계소"
+  ],
+  "bdg_adm_shieldlarge_s1_description": [
+   "b166cc5a",
+   "• <indent=3%>모든 원거리 공격을 무시함</indent>\n• <indent=3%>원거리 피해를 받으면 보호막 강도가 감소함</indent>\n• <indent=3%>복스 네트워크를 강화함</indent>"
+  ],
+  "bdg_adm_shieldlarge_s1_name": [
+   "e5e3dc36",
+   "대형 보이드 실드 생성기"
+  ],
+  "bdg_adm_shieldsmall_s1_description": [
+   "62912754",
+   "• <indent=3%>주둔 병력이 받는 원거리 피해 감소</indent>\n• <indent=3%>주둔 병력이 받는 근접 피해를 흡수함</indent>\n• <indent=3%>복스 네트워크를 강화함</indent>"
+  ],
+  "bdg_adm_shieldsmall_s1_name": [
+   "c135b458",
+   "보이드 실드 생성기"
+  ],
+  "bdg_adm_turretsmall_cognisflamer_s1_description": [
+   "38142433",
+   "• <indent=3%>경장갑을 상대로 매우 좋음</indent>\n• <indent=3%>광역 피해를 줌</indent>\n• <indent=3%>복스 네트워크를 강화함</indent>"
+  ],
+  "bdg_adm_turretsmall_cognisflamer_s1_name": [
+   "cab73f24",
+   "헤비 볼터 포대"
+  ],
+  "bdg_adm_turretsmall_cognisflamer_strat_s1_description": [
+   "38142433",
+   "• <indent=3%>경장갑을 상대로 매우 좋음</indent>\n• <indent=3%>광역 피해를 줌</indent>\n• <indent=3%>복스 네트워크를 강화함</indent>"
+  ],
+  "bdg_adm_turretsmall_cognisflamer_strat_s1_name": [
+   "cab73f24",
+   "헤비 볼터 포대"
+  ],
+  "bdg_adm_turretsmall_cognishvystubber_s1_description": [
+   "7ece3879",
+   "• <indent=3%>경장갑을 상대로 좋음</indent>\n• <indent=3%>발사 속도 빠름</indent>\n• <indent=3%>복스 네트워크를 강화함</indent>"
+  ],
+  "bdg_adm_turretsmall_cognishvystubber_s1_name": [
+   "cab73f24",
+   "헤비 볼터 포대"
+  ],
+  "bdg_adm_turretsmall_cognishvystubber_strat_s1_description": [
+   "7ece3879",
+   "• <indent=3%>경장갑을 상대로 좋음</indent>\n• <indent=3%>발사 속도 빠름</indent>\n• <indent=3%>복스 네트워크를 강화함</indent>"
+  ],
+  "bdg_adm_turretsmall_cognishvystubber_strat_s1_name": [
+   "cab73f24",
+   "헤비 볼터 포대"
+  ],
+  "bdg_adm_turretsmall_cognislascannon_s1_description": [
+   "9dfb9caa",
+   "• <indent=3%>차량을 상대로 매우 좋음</indent>\n• <indent=3%>발사 속도 느림</indent>\n• <indent=3%>복스 네트워크를 강화함</indent>"
+  ],
+  "bdg_adm_turretsmall_cognislascannon_s1_name": [
+   "cab73f24",
+   "헤비 볼터 포대"
+  ],
+  "bdg_adm_turretsmall_cognislascannon_strat_s1_description": [
+   "9dfb9caa",
+   "• <indent=3%>차량을 상대로 매우 좋음</indent>\n• <indent=3%>발사 속도 느림</indent>\n• <indent=3%>복스 네트워크를 강화함</indent>"
+  ],
+  "bdg_adm_turretsmall_cognislascannon_strat_s1_name": [
+   "cab73f24",
+   "헤비 볼터 포대"
+  ],
+  "bdg_adm_turretsmall_plasmaculverin_s1_description": [
+   "61351254",
+   "• <indent=3%>중장갑을 상대로 좋음</indent>\n• <indent=3%>명중률 높음</indent>\n• <indent=3%>복스 네트워크를 강화함</indent>"
+  ],
+  "bdg_adm_turretsmall_plasmaculverin_s1_name": [
+   "cab73f24",
+   "헤비 볼터 포대"
+  ],
+  "bdg_adm_turretsmall_plasmaculverin_strat_s1_description": [
+   "61351254",
+   "• <indent=3%>중장갑을 상대로 좋음</indent>\n• <indent=3%>명중률 높음</indent>\n• <indent=3%>복스 네트워크를 강화함</indent>"
+  ],
+  "bdg_adm_turretsmall_plasmaculverin_strat_s1_name": [
+   "cab73f24",
+   "헤비 볼터 포대"
+  ],
+  "noosphere_network_menu_title": [
+   "348cc07b",
+   "복스 네트워크 강도"
+  ],
+  "rec_adm_build_production1": [
+   "fbf5b535",
+   "보병 병영 건설"
+  ],
+  "rec_adm_build_production1_plain": [
+   "fa76f050",
+   "건설 시 카디아 유닛을 생산할 수 있습니다"
+  ],
+  "rec_adm_build_production2": [
+   "f2012380",
+   "택티카 통제소 건설"
+  ],
+  "rec_adm_build_production2_plain": [
+   "eb96ad8b",
+   "건설 시 연대 지원 유닛을 생산할 수 있습니다"
+  ],
+  "rec_adm_build_production3": [
+   "99f1a16e",
+   "차량 기지 건설"
+  ],
+  "rec_adm_build_production4": [
+   "c15f4002",
+   "화성형 지휘소 사용 가능"
+  ],
+  "rec_adm_build_production4_plain": [
+   "7e3129db",
+   "배치하여 베인블레이드를 생산할 수 있습니다"
+  ],
+  "rec_adm_noosphere_network": [
+   "8380671c",
+   "복스 네트워크 형성"
+  ],
+  "rec_adm_noosphere_network_plain": [
+   "605b4de3",
+   "연대 지휘소 근처에 구조물을 건설하십시오"
+  ],
+  "rec_adm_research_hq": [
+   "97a7b443",
+   "연구 가능: 연대 지휘소"
+  ],
+  "rec_adm_research_production1": [
+   "09ba9508",
+   "연구 가능: 보병 병영"
+  ],
+  "rec_adm_research_production2": [
+   "676215c6",
+   "연구 가능: 택티카 통제소"
+  ],
+  "rec_adm_research_production3": [
+   "8400c37c",
+   "연구 가능: 차량 기지"
+  ],
+  "res_adm_datasmith_free_1_description": [
+   "36eca93e",
+   "전장에 있는 테크프리스트 엔진시어가 2기 이하면 무료로 빠르게 생산할 수 있습니다."
+  ],
+  "res_adm_datasmith_free_2_description": [
+   "fb0bcfde",
+   "전장에 있는 테크프리스트 엔진시어가 4기 이하면 무료로 빠르게 생산할 수 있습니다."
+  ],
+  "res_adm_datasmith_free_3_description": [
+   "0d5a8cfe",
+   "전장에 있는 테크프리스트 엔진시어가 8기 이하면 무료로 빠르게 생산할 수 있습니다."
+  ],
+  "res_adm_fortification_price_reduction_description": [
+   "e5bc61e4",
+   "다음 구조물의 생산 비용이 감소합니다.\n• <indent=3%>복스 중계소</indent>\n• <indent=3%>헤비 볼터 포대</indent>\n• <indent=3%>보이드 실드 생성기</indent>\n• <indent=3%>대형 보이드 실드 생성기</indent>"
+  ],
+  "res_adm_hq_damage_cult_description": [
+   "958c0009",
+   "택티카 통제소에서 생산되는 유닛이 주는 모든 피해량이 증가합니다."
+  ],
+  "res_adm_hq_damage_skitarii_description": [
+   "3d7e40c2",
+   "보병 병영과 차량 기지에서 생산되는 유닛이 주는 모든 피해량이 증가합니다."
+  ],
+  "res_adm_moremodels_electropriest_upgrade2_description": [
+   "948ded10",
+   "오그린의 <b>전력 증강 II</b> 워기어를 잠금 해제합니다."
+  ],
+  "res_adm_moremodels_kastelan_upgrade1_description": [
+   "ae202b7c",
+   "아머드 센티널의 </b>전력 증강 I</b> 워기어를 잠금 해제합니다."
+  ],
+  "res_adm_moremodels_kastelan_upgrade2_description": [
+   "1f7d93f6",
+   "아머드 센티널의 <b>전력 증강 II</b> 워기어를 잠금 해제합니다."
+  ],
+  "res_adm_moremodels_sicarian_upgrade1_description": [
+   "4f7f77c1",
+   "러프 라이더의 <b>전력 증강 I</b> 워기어를 잠금 해제합니다."
+  ],
+  "res_adm_moremodels_sicarian_upgrade1_name": [
+   "d642c940",
+   "러프 라이더 코호트 확장"
+  ],
+  "res_adm_moremodels_sicarian_upgrade2_description": [
+   "32fdf962",
+   "러프 라이더의 <b>전력 증강 II</b> 워기어를 잠금 해제합니다."
+  ],
+  "res_adm_moremodels_sicarian_upgrade2_name": [
+   "d277c702",
+   "대규모 러프 라이더 코호트 확장"
+  ],
+  "res_adm_production1_ironstrider_buff_description": [
+   "ad9aed7f",
+   "스카웃 센티널의 최대 체력이 증가합니다."
+  ],
+  "res_adm_production1_moremodels_upgrade1_description": [
+   "0fce00d2",
+   "다음 유닛의 <b>전력 증강 I</b> 워기어를 잠금 해제합니다.\n• <indent=3%>카디아 보병 소대</indent>\n• <indent=3%>카디아 충격보병대</indent>"
+  ],
+  "res_adm_production1_moremodels_upgrade2_description": [
+   "947065cf",
+   "다음 유닛의 <b>전력 증강 II</b> 워기어를 잠금 해제합니다.\n• <indent=3%>카디아 보병 소대</indent>\n• <indent=3%>카디아 충격보병대</indent>"
+  ],
+  "res_adm_production2_electropriest_buff_description": [
+   "9c92bdb9",
+   "오그린의 최대 체력이 증가하고 <b>전력 증강 I</b> 워기어를 잠금 해제합니다."
+  ],
+  "res_adm_production2_moremodels_upgrade1_description": [
+   "3842f0d8",
+   "다음 유닛의 <b>전력 증강 I</b> 워기어를 잠금 해제합니다.\n• <indent=3%>중화기 팀</indent>\n• <indent=3%>카스르킨</indent>"
+  ],
+  "res_adm_production2_moremodels_upgrade2_description": [
+   "c0fb6b3b",
+   "다음 유닛의 <b>전력 증강 II</b> 워기어를 잠금 해제합니다.\n• <indent=3%>중화기 팀</indent>\n• <indent=3%>카스르킨</indent>"
+  ],
+  "res_adm_selfrepair_basebuilding_description": [
+   "0567fb47",
+   "모든 구조물의 체력 회복 속도가 증가합니다.\n\n다음 유닛에는 적용되지 않습니다.\n• <indent=3%>청음 초소</indent>\n• <indent=3%>플라스마 발전기</indent>\n• <indent=3%>보이드 실드 생성기</indent>\n• <indent=3%>대형 보이드 실드 생성기</indent>"
+  ],
+  "res_adm_tank_damage_description": [
+   "59512024",
+   "다음 유닛이 주는 피해량이 증가합니다.\n• <indent=3%>리만 러스</indent>\n• <indent=3%>로갈 돈 전차</indent>"
+  ],
+  "res_adm_veterancy_production2_description": [
+   "5eb54a0b",
+   "테크프리스트 엔진시어가 생산될 때 숙련도 레벨 3으로 시작합니다.\n\n택티카 통제소에서 생산되는 다른 모든 유닛은 숙련도 레벨 1로 시작합니다."
+  ],
+  "tooltip_abi_adm_datasmith_attach_character_content": [
+   "5dfbdb2a",
+   "테크프리스트 엔진시어가 아머드 센티널에 합류하여 성능을 강화할 수 있습니다."
+  ],
+  "tooltip_abi_adm_datasmith_protocol_switch_content": [
+   "aa9ba72c",
+   "합류한 아머드 센티널의 전투 프로토콜을 전환합니다."
+  ],
+  "tooltip_abi_adm_kastelan_protocol_aegis_content": [
+   "a9f5d5dc",
+   "이 유닛은 이동할 수 있으며 <b>감시 사격</b>의 혜택을 받지 않습니다."
+  ],
+  "tooltip_abi_adm_kastelan_protocol_protector_title": [
+   "b1a7f735",
+   "감시 사격"
+  ],
+  "tooltip_abi_adm_skimarshaluniq_statboost_addcharges_content": [
+   "55d2bb30",
+   "<b>첫 열, 사격!</b> 능력의 최대 충전 횟수가 증가합니다."
+  ],
+  "tooltip_abi_adm_skimarshaluniq_statboost_title": [
+   "138da791",
+   "첫 열, 사격!"
+  ],
+  "tooltip_noosphere_network_buff_content": [
+   "ca4eb607",
+   "복스 네트워크 안에 있는 구조물과 유닛은 다양한 혜택을 받습니다.\n\n네트워크 안에 구조물을 건설하여 혜택을 강화하십시오."
+  ],
+  "tooltip_noosphere_network_buff_title": [
+   "7b0a7015",
+   "복스 네트워크"
+  ],
+  "tooltip_noosphere_network_status_effect_level_0_content": [
+   "50d89b65",
+   "이 구조물은 복스 네트워크에 연결되어 있지 않아 혜택을 받지 못합니다."
+  ],
+  "tooltip_overview_noosphere_network_buff_content": [
+   "7cac3521",
+   "복스 네트워크 강도가 높을수록 안에 있는 구조물과 유닛이 받는 혜택이 커집니다.\n\n네트워크 범위 안에 구조물을 건설하여 네트워크 강도를 높이십시오."
+  ],
+  "tooltip_overview_noosphere_network_buff_level_10_content": [
+   "e55cf5e6",
+   "복스 네트워크 안에 있는 구조물에 더 큰 혜택을 제공합니다."
+  ],
+  "tooltip_overview_noosphere_network_buff_level_11_content": [
+   "e55cf5e6",
+   "복스 네트워크 안에 있는 구조물에 더 큰 혜택을 제공합니다."
+  ],
+  "tooltip_overview_noosphere_network_buff_level_12_content": [
+   "e55cf5e6",
+   "복스 네트워크 안에 있는 구조물에 더 큰 혜택을 제공합니다."
+  ],
+  "tooltip_overview_noosphere_network_buff_level_13_content": [
+   "e55cf5e6",
+   "복스 네트워크 안에 있는 구조물에 더 큰 혜택을 제공합니다."
+  ],
+  "tooltip_overview_noosphere_network_buff_level_14_content": [
+   "e55cf5e6",
+   "복스 네트워크 안에 있는 구조물에 더 큰 혜택을 제공합니다."
+  ],
+  "tooltip_overview_noosphere_network_buff_level_15_content": [
+   "e55cf5e6",
+   "복스 네트워크 안에 있는 구조물에 더 큰 혜택을 제공합니다."
+  ],
+  "tooltip_overview_noosphere_network_buff_level_1_content": [
+   "e55cf5e6",
+   "복스 네트워크 안에 있는 구조물에 더 큰 혜택을 제공합니다."
+  ],
+  "tooltip_overview_noosphere_network_buff_level_3_content": [
+   "e55cf5e6",
+   "복스 네트워크 안에 있는 구조물에 더 큰 혜택을 제공합니다."
+  ],
+  "tooltip_overview_noosphere_network_buff_level_5_content": [
+   "d1a494dc",
+   "복스 네트워크 안에 있는 구조물에 더 큰 혜택을 제공합니다.\n\n유닛 잠금 해제:\n• <indent=3%>스카웃 센티널</indent>\n• <indent=3%>아머드 센티널</indent>\n\n구조물 잠금 해제:\n• <indent=3%>연대 지휘소</indent>"
+  ],
+  "tooltip_overview_noosphere_network_buff_level_7_content": [
+   "f53d666d",
+   "복스 네트워크 안에 있는 구조물에 더 큰 혜택을 제공합니다.\n\n유닛 잠금 해제:\n• <indent=3%>로갈 돈 전차</indent>"
+  ],
+  "tooltip_overview_noosphere_network_buff_level_8_content": [
+   "e55cf5e6",
+   "복스 네트워크 안에 있는 구조물에 더 큰 혜택을 제공합니다."
+  ],
+  "tooltip_overview_noosphere_network_buff_level_9_content": [
+   "1164ec72",
+   "복스 네트워크 안에 있는 구조물에 더 큰 혜택을 제공합니다.\n\n구조물 잠금 해제:\n• <indent=3%>대형 보이드 실드 생성기</indent>"
+  ],
+  "tooltip_overview_noosphere_network_buff_title": [
+   "348cc07b",
+   "복스 네트워크 강도"
+  ],
+  "tooltip_strat_adm_knight_castellan_content": [
+   "8f458345",
+   "대상 지점에 베인블레이드를 배치하며, 착륙하기 전에 광역 피해를 줍니다."
+  ],
+  "tooltip_strat_adm_reinforce_fortification_content": [
+   "85ff9ca8",
+   "대상 지점에 헤비 볼터 포대와 중화기 팀 유닛을 배치합니다."
+  ],
+  "unit_adm_datasmith_standard_default_description": [
+   "78c73efa",
+   "• <indent=3%>구조물을 건설함</indent>\n• <indent=3%>수리 능력 사용 가능</indent>\n• <indent=3%>아머드 센티널에 합류 가능</indent>"
+  ],
+  "unit_adm_datasmith_standard_default_name": [
+   "42a2a318",
+   "테크프리스트 엔진시어"
+  ],
+  "unit_adm_dunecrawler_daedalus_name": [
+   "8f38aee6",
+   "리만 러스"
+  ],
+  "unit_adm_dunecrawler_eradicbeamer_default_name": [
+   "8f38aee6",
+   "리만 러스"
+  ],
+  "unit_adm_dunecrawler_neutronlaser_name": [
+   "8f38aee6",
+   "리만 러스"
+  ],
+  "unit_adm_electropriest_gauntlets_default_name": [
+   "c573b27c",
+   "오그린"
+  ],
+  "unit_adm_ironstrider_cognisauto_default_name": [
+   "1f73498e",
+   "스카웃 센티널"
+  ],
+  "unit_adm_ironstrider_cognislas_name": [
+   "1f73498e",
+   "스카웃 센티널"
+  ],
+  "unit_adm_kastelan_hvyphosphor_name": [
+   "f313fa2d",
+   "아머드 센티널"
+  ],
+  "unit_adm_kastelan_incencomb_default_name": [
+   "f313fa2d",
+   "아머드 센티널"
+  ],
+  "unit_adm_katabreach_hvyarcrifle_default_name": [
+   "df5bc1a8",
+   "중화기 팀"
+  ],
+  "unit_adm_katadestroy_gravcannon_default_name": [
+   "89a37327",
+   "카스르킨"
+  ],
+  "unit_adm_knightcastellan_standard_default_name": [
+   "17b1d4c0",
+   "베인블레이드"
+  ],
+  "unit_adm_sicarian_blades_default_name": [
+   "2795191b",
+   "러프 라이더"
+  ],
+  "unit_adm_skimarshaluniq_default_description": [
+   "2d7d86db",
+   "• <indent=3%>전방 지휘관</indent>\n• <indent=3%>동맹 유닛을 강화함</indent>\n• <indent=3%>카디아 병사의 호위를 받음</indent>"
+  ],
+  "unit_adm_skimarshaluniq_default_name": [
+   "bd2ea584",
+   "로드 제너럴"
+  ],
+  "unit_adm_skiranger_galvrifle_default_name": [
+   "84243261",
+   "카디아 보병 소대"
+  ],
+  "unit_adm_skivanguard_radium_default_name": [
+   "445e9c1d",
+   "카디아 충격보병대"
+  ],
+  "unit_adm_skorpius_belleroscannon_default_name": [
+   "105c22ac",
+   "로갈 돈 전차"
+  ],
+  "unit_adm_skorpius_ferrumitecannon_name": [
+   "105c22ac",
+   "로갈 돈 전차"
+  ],
+  "unit_adm_tchnoarchuniq_default_name": [
+   "68ae09a0",
+   "프라이머리스 사이커"
+  ],
+  "unit_adm_tchnoarchuniq_mechadendrites_name": [
+   "68ae09a0",
+   "프라이머리스 사이커"
+  ],
+  "unit_adm_tchnoarchuniq_phosphorblaster_name": [
+   "68ae09a0",
+   "프라이머리스 사이커"
+  ],
+  "unit_adm_tchnoarchuniq_plasmacaliv_name": [
+   "68ae09a0",
+   "프라이머리스 사이커"
+  ],
+  "unit_adm_tchpriestuniq_default_name": [
+   "42a2a318",
+   "테크프리스트 엔진시어"
+  ],
+  "upg_adm_datasmith_protocol_switch_description": [
+   "aa9ba72c",
+   "합류한 아머드 센티널의 전투 프로토콜을 전환합니다."
+  ],
+  "upg_adm_kastelan_hyvphosphor_3_name": [
+   "32b9ccd3",
+   "트윈 헤비 볼터"
+  ],
+  "upg_adm_listeningpost_description": [
+   "5e62e380",
+   "• <indent=3%>적 점령을 방지함</indent>\n• <indent=3%>징발 자원 획득량이 증가함</indent>\n• <indent=3%>복스 네트워크를 강화함</indent>"
+  ],
+  "upg_adm_listeningpost_name": [
+   "b9b88332",
+   "청음 초소 I"
+  ],
+  "upg_adm_listeningpost_upgrade1_description": [
+   "b0194f11",
+   "• <indent=3%>해당 구조물에 무장을 추가함</indent>\n• <indent=3%>징발 자원 획득량이 증가함</indent>\n• <indent=3%>복스 네트워크를 강화함</indent>"
+  ],
+  "upg_adm_listeningpost_upgrade1_name": [
+   "3c6d5290",
+   "청음 초소 II"
+  ],
+  "upg_adm_listeningpost_upgrade2_description": [
+   "aecd3fe2",
+   "• <indent=3%>해당 구조물의 무장을 업그레이드함</indent>\n• <indent=3%>징발 자원 획득량이 증가함</indent>\n• <indent=3%>복스 네트워크를 강화함</indent>"
+  ],
+  "upg_adm_listeningpost_upgrade2_name": [
+   "ebc99ea5",
+   "청음 초소 III"
+  ],
+  "upg_adm_powergenerator1_description": [
+   "b7177210",
+   "• <indent=3%>전력 노드를 업그레이드함</indent>\n• <indent=3%>전력 획득량이 증가함</indent>\n• <indent=3%>복스 네트워크를 강화함</indent>"
+  ],
+  "upg_adm_powergenerator1_name": [
+   "817f4f12",
+   "플라스마 발전기"
+  ],
+  "upg_adm_powergenerator2_description": [
+   "b7177210",
+   "• <indent=3%>전력 노드를 업그레이드함</indent>\n• <indent=3%>전력 획득량이 증가함</indent>\n• <indent=3%>복스 네트워크를 강화함</indent>"
+  ],
+  "upg_adm_powergenerator2_name": [
+   "817f4f12",
+   "플라스마 발전기"
+  ],
+  "upg_adm_powergenerator3_description": [
+   "b7177210",
+   "• <indent=3%>전력 노드를 업그레이드함</indent>\n• <indent=3%>전력 획득량이 증가함</indent>\n• <indent=3%>복스 네트워크를 강화함</indent>"
+  ],
+  "upg_adm_powergenerator3_name": [
+   "817f4f12",
+   "플라스마 발전기"
+  ],
+  "upg_adm_skimarshaluniq_statboost_addcharges_description": [
+   "55d2bb30",
+   "<b>첫 열, 사격!</b> 능력의 최대 충전 횟수가 증가합니다."
+  ],
+  "upg_adm_skimarshaluniq_statboost_name": [
+   "138da791",
+   "첫 열, 사격!"
+  ],
+  "upg_adm_skimarshaluniq_weapon_default_name": [
+   "657c2e5c",
+   "손목 볼터"
+  ],
+  "upg_adm_skimarshaluniq_weapon_tasergoad_description": [
+   "9c4c7128",
+   "• <indent=3%>모든 거리에서 효과적임</indent>\n• <indent=3%>보병을 상대로 좋음</indent>\n• <indent=3%><b>손목 볼터</b>에 비해 피해량이 높음</indent>"
+  ],
+  "upg_adm_turretsmall_cognishvystubber_name": [
+   "a9e98bca",
+   "코그니스 헤비 볼터"
+  ],
+  "upg_adm_unit_adddatasmith_description": [
+   "81bfc22c",
+   "이 종류의 유닛마다 테크프리스트 엔진시어를 추가하여 최대 체력이 증가합니다."
+  ]
+ }
+}

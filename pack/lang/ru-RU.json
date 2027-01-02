@@ -1,0 +1,893 @@
+{
+ "_comment": "Translation into ru-RU, made by machine; corrections are welcome. See docs/pack-authoring.md of dow4-factions, \"Other languages\".",
+ "own": {
+  "Imperial Guard": "Имперская Гвардия",
+  "Lord General": "Лорд-генерал",
+  "Commander of the regiment, with a plasma gunner bodyguard.": "Командующий полком с телохранителем-плазмомётчиком.",
+  "Primaris Psyker": "Псайкер-примарис",
+  "Sanctioned battle psyker who throws lightning.": "Санкционированный боевой псайкер, мечущий молнии.",
+  "Command": "Командование",
+  "Orders reach further with every Vox Relay and building the regiment holds.": "Каждый вокс-ретранслятор и каждое строение полка позволяют приказам доходить дальше.",
+  "Cadian Castellan": "Кадианский кастелян",
+  "Regimental officer with a plasma pistol and chainsword. Joins a Cadian squad and spurs it on.": "Полковой офицер с плазменным пистолетом и цепным мечом. Присоединяется к отделению кадианцев и ведет его вперед.",
+  "Officer": "Офицер",
+  "Commissar": "Комиссар",
+  "Political officer. Joins a Cadian squad and keeps it in the fight.": "Политический офицер. Присоединяется к отделению кадианцев и не дает ему дрогнуть.",
+  "Chimera": "«Химера»",
+  "Tracked carrier with a multilaser. It carries one squad on foot, an officer with it included; nobody shoots from inside.": "Гусеничный транспорт с мультилазером. Перевозит одно пешее отделение вместе с прикрепленным офицером; стрелять изнутри нельзя.",
+  "Light vehicle": "Легкая техника",
+  "Ten Cadians with lasguns. Cheap, steady line infantry; plasma guns deal with armour.": "Десять кадианцев с лазружьями. Дешевая и надежная линейная пехота; с броней справляются плазмомёты.",
+  "Twenty Cadians. Weak one by one, strong in a volley. Grenade launchers break up crowds.": "Двадцать кадианцев. Слабы поодиночке, сильны в залпе. Гранатометы рассеивают толпы.",
+  "Cavalry with hunting lances. Fast, hits hard in the charge, dies if it stays.": "Кавалерия с охотничьими копьями. Быстра, сильно бьет в натиске, гибнет, если задержится.",
+  "Huge abhumans who hold the line in close combat.": "Огромные недолюди, удерживающие строй в ближнем бою.",
+  "Raises the regiment's buildings and repairs vehicles.": "Возводит строения полка и ремонтирует технику.",
+  "Pair of Sentinels with plasma cannons.": "Пара «Часовых» с плазменными пушками.",
+  "Crew-served heavy bolters, or lascannons against tanks.": "Расчеты с тяжелыми болтерами или с лазпушками против танков.",
+  "Elite storm troops with hot-shot weapons.": "Элитные штурмовые войска с усиленным лазерным оружием.",
+  "Light walker for scouting, with a multilaser or a missile launcher.": "Легкий шагоход для разведки с мультилазером или ракетной установкой.",
+  "Main battle tank of the Guard. Can be refitted as a Vanquisher or a Hydra.": "Основной боевой танк Гвардии. Можно переоснастить в «Покоритель» или «Гидру».",
+  "Heavy battle tank with the Oppressor cannon and a gatling cannon.": "Тяжелый боевой танк с пушкой «Угнетатель» и роторной пушкой.",
+  "Self-propelled Earthshaker cannon. Long reach, helpless up close.": "Самоходная пушка «Сотрясатель». Бьет далеко, беспомощна вблизи.",
+  "Super-heavy tank with eleven barrels.": "Сверхтяжелый танк с одиннадцатью стволами.",
+  "Void Shield Generator": "Генератор пустотного щита",
+  "First Rank, Fire!": "Первая шеренга, огонь!",
+  "Unlocks the <b>Full Ogryn Squad</b> Wargear for Ogryns.": "Открывает снаряжение <b>«Полное отделение огринов»</b> для огринов.",
+  "Unlocks the <b>Expanded Sentinel Squadron</b> Wargear for Armoured Sentinels.": "Открывает снаряжение <b>«Расширенный эскадрон „Часовых“»</b> для бронированных «Часовых».",
+  "Unlocks the <b>Full Sentinel Squadron</b> Wargear for Armoured Sentinels.": "Открывает снаряжение <b>«Полный эскадрон „Часовых“»</b> для бронированных «Часовых».",
+  "Unlocks the <b>Reinforced Rider Squadron</b> Wargear for Rough Riders.": "Открывает снаряжение <b>«Усиленный эскадрон всадников»</b> для лихих всадников.",
+  "Unlocks the <b>Full Rider Squadron</b> Wargear for Rough Riders.": "Открывает снаряжение <b>«Полный эскадрон всадников»</b> для лихих всадников.",
+  "Increases maximum HP and unlocks the <b>Reinforced Ogryn Squad</b> Wargear for Ogryns.": "Увеличивает максимальное здоровье и открывает снаряжение <b>«Усиленное отделение огринов»</b> для огринов.",
+  "Unlocks this Wargear:\n• <indent=3%><b>Reinforced Platoon</b> for Cadian Infantry Platoons</indent>\n• <indent=3%><b>Reinforced Squad</b> for Cadian Shock Troops</indent>": "Открывает снаряжение:\n• <indent=3%><b>«Усиленный взвод»</b> для кадианских пехотных взводов</indent>\n• <indent=3%><b>«Усиленное отделение»</b> для кадианских ударных частей</indent>",
+  "Unlocks this Wargear:\n• <indent=3%><b>Full Platoon</b> for Cadian Infantry Platoons</indent>\n• <indent=3%><b>Full Squad</b> for Cadian Shock Troops</indent>": "Открывает снаряжение:\n• <indent=3%><b>«Полный взвод»</b> для кадианских пехотных взводов</indent>\n• <indent=3%><b>«Полное отделение»</b> для кадианских ударных частей</indent>",
+  "Unlocks this Wargear:\n• <indent=3%><b>Second Gun Crew</b> for Heavy Weapons Teams</indent>\n• <indent=3%><b>Reinforced Kasrkin Squad</b> for Kasrkin</indent>": "Открывает снаряжение:\n• <indent=3%><b>«Второй расчет»</b> для расчетов тяжелого оружия</indent>\n• <indent=3%><b>«Усиленное отделение касркинов»</b> для касркинов</indent>",
+  "Unlocks this Wargear:\n• <indent=3%><b>Full Gun Battery</b> for Heavy Weapons Teams</indent>\n• <indent=3%><b>Full Kasrkin Squad</b> for Kasrkin</indent>": "Открывает снаряжение:\n• <indent=3%><b>«Полная батарея»</b> для расчетов тяжелого оружия</indent>\n• <indent=3%><b>«Полное отделение касркинов»</b> для касркинов</indent>",
+  "Utility Structure": "Вспомогательное строение",
+  "Commander": "Командир",
+  "Provides greater benefits to structures within the Vox Network.\n\nUnlocks research:\n• <indent=3%>Forward Observers</indent>\n• <indent=3%>Enginseer Detachment I</indent>\n• <indent=3%>Reinforced Squads</indent>\n• <indent=3%>Reinforced Heavy Teams</indent>\n• <indent=3%>Veteran Regiments</indent>\n• <indent=3%>Prefabricated Defences</indent>": "Дает дополнительные преимущества строениям в вокс-сети.\n\nОткрывает исследования:\n• <indent=3%>Передовые наблюдатели</indent>\n• <indent=3%>Отряд технопровидцев I</indent>\n• <indent=3%>Усиленные отделения</indent>\n• <indent=3%>Усиленные тяжелые расчеты</indent>\n• <indent=3%>Полки ветеранов</indent>\n• <indent=3%>Сборные укрепления</indent>",
+  "Provides greater benefits to structures within the Vox Network.\n\nUnlocks units:\n• <indent=3%>Ogryns</indent>\n\nUnlocks research:\n• <indent=3%>Efficient Logistics</indent>\n• <indent=3%>Enginseer Detachment II</indent>\n• <indent=3%>Dug In</indent>\n• <indent=3%>Ogryn Ration Bonus</indent>\n• <indent=3%>Full Squads</indent>\n• <indent=3%>Full Heavy Teams</indent>\n• <indent=3%>Full Ogryn Squads</indent>\n• <indent=3%>Reinforced Rider Squadrons</indent>": "Дает дополнительные преимущества строениям в вокс-сети.\n\nОткрывает боевые единицы:\n• <indent=3%>Огрины</indent>\n\nОткрывает исследования:\n• <indent=3%>Эффективная логистика</indent>\n• <indent=3%>Отряд технопровидцев II</indent>\n• <indent=3%>В окопах</indent>\n• <indent=3%>Дополнительный паек огринов</indent>\n• <indent=3%>Полные отделения</indent>\n• <indent=3%>Полные тяжелые расчеты</indent>\n• <indent=3%>Полные отделения огринов</indent>\n• <indent=3%>Усиленные эскадроны всадников</indent>",
+  "Provides greater benefits to structures within the Vox Network.\n\nUnlocks structures:\n• <indent=3%>Motor Pool</indent>\n\nUnlocks research:\n• <indent=3%>Enginseer Detachment III</indent>\n• <indent=3%>Full Rider Squadrons</indent>\n• <indent=3%>Full Sentinel Squadrons</indent>\n• <indent=3%>Scout Sentinel Refit</indent>\n• <indent=3%>Expanded Sentinel Squadrons</indent>\n• <indent=3%>Munitorum Repair Crews</indent>": "Дает дополнительные преимущества строениям в вокс-сети.\n\nОткрывает строение:\n• <indent=3%>Автопарк</indent>\n\nОткрывает исследования:\n• <indent=3%>Отряд технопровидцев III</indent>\n• <indent=3%>Полные эскадроны всадников</indent>\n• <indent=3%>Полные эскадроны «Часовых»</indent>\n• <indent=3%>Переоснащение разведывательного «Часового»</indent>\n• <indent=3%>Расширенные эскадроны «Часовых»</indent>\n• <indent=3%>Ремонтные бригады Муниторума</indent>",
+  "Frag Grenades": "Осколочные гранаты",
+  "• <indent=3%>Throw a grenade at target enemy, dealing area damage</indent>\n• <indent=3%>Vehicles are hit with a krak grenade instead</indent>\n• <indent=3%>Negates cover</indent>": "• <indent=3%>Бросает в указанного врага гранату, нанося урон по области.</indent>\n• <indent=3%>В технику вместо этого летит крак-граната.</indent>\n• <indent=3%>Игнорирует укрытия.</indent>",
+  "Fresh Recruits": "Новобранцы",
+  "Lost members of this squad are replaced one by one over time, at no cost.": "Потерянные бойцы этого отделения постепенно и бесплатно заменяются один за другим.",
+  "Suppressing Fire": "Огонь на подавление",
+  "Enemies in range move slower and deal less damage for a duration.": "Враги в области действия на время замедляются и наносят меньше урона.",
+  "Storm Assault": "Штурмовой натиск",
+  "Increases damage dealt and Armour Penetration for a duration.": "На время увеличивает наносимый урон и бронебойность.",
+  "Thick Skulls": "Толстые черепа",
+  "Reduces all damage taken by this unit for a duration.": "На время снижает весь получаемый этой боевой единицей урон.",
+  "Lance Charge": "Копейный натиск",
+  "Charge towards target location, dealing damage to enemies hit and knocking them down.": "Совершает рывок в указанное место, нанося урон врагам на пути и сбивая их с ног.",
+  "Target Spotted": "Цель обнаружена",
+  "Mark enemies in range, increasing all damage they take for a duration.\n\nSeveral Sentinels do not add up.": "Отмечает врагов в области действия, на время увеличивая весь получаемый ими урон.\n\nЭффект нескольких «Часовых» не складывается.",
+  "Overwatch": "Прикрывающий огонь",
+  "Increases attack speed for a duration, but reduces movement speed.": "На время увеличивает скорость атаки, но снижает скорость передвижения.",
+  "Smoke Launchers": "Дымовые гранатометы",
+  "Reduces all damage taken by this vehicle for a duration.": "На время снижает весь получаемый этой машиной урон.",
+  "Earthshaker Salvo": "Залп «Сотрясателя»",
+  "Fire a salvo of shells at target enemy, dealing area damage.": "Выпускает в указанного врага залп снарядов, нанося урон по области.",
+  "For Cadia!": "За Кадию!",
+  "Units in range move faster and deal more damage for a duration.": "Боевые единицы в области действия на время быстрее передвигаются и наносят больше урона.",
+  "Lead by Example": "Личный пример",
+  "While attached, the squad deals more damage and takes less damage.": "Пока офицер прикреплен, отделение наносит больше урона и получает меньше урона.",
+  "Stand Fast!": "Стоять насмерть!",
+  "Units in range take less damage for a duration.": "Боевые единицы в области действия на время получают меньше урона.",
+  "Iron Discipline": "Железная дисциплина",
+  "While attached, the squad resists psychic attacks and status effects.": "Пока офицер прикреплен, отделение сопротивляется психическим атакам и негативным эффектам.",
+  "Overcharged Shot": "Перегруженный выстрел",
+  "Fire a supercharged shot at target enemy, dealing area damage.": "Производит перегруженный выстрел по указанному врагу, нанося урон по области.",
+  "Psychic Storm": "Психический шторм",
+  "Damage all enemies in range and stun vehicles for a duration.": "Наносит урон всем врагам в области действия и на время оглушает технику.",
+  "Terrifying Visions": "Ужасающие видения",
+  "Enemies in range deal less damage for a duration.": "Враги в области действия на время наносят меньше урона.",
+  "Open to the Warp": "Открытый варпу",
+  "Toggle to increase all damage dealt and taken by the Commander.": "При включении увеличивает весь наносимый и получаемый командиром урон.",
+  "Hold the Line": "Держать строй",
+  "Reduces all damage taken by this unit.": "Снижает весь получаемый этой боевой единицей урон.",
+  "High-Explosive Shell": "Фугасный снаряд",
+  "Fire a high-explosive shell at target enemy, dealing area damage.": "Выпускает в указанного врага фугасный снаряд, нанося урон по области.",
+  "Hunter-Killer Missiles": "Ракеты «Охотник-убийца»",
+  "Fire hunter-killer missiles at target enemy, dealing heavy damage.": "Выпускает в указанного врага ракеты «Охотник-убийца», нанося большой урон.",
+  "Fire the Oppressor cannon at target enemy, dealing heavy damage.": "Стреляет в указанного врага из пушки «Угнетатель», нанося большой урон.",
+  "Outriders": "Разведчики",
+  "This unit is invisible to enemies until it attacks, captures, or moves within detection range of an enemy.\n\nTakes reduced ranged damage when detected.": "Боевая единица невидима для врагов, пока не атакует, не захватывает точку и не входит в зону обнаружения врага.\n\nПолучает пониженный стрелковый урон при обнаружении.",
+  "• <indent=3%>Sanctioned battle psyker</indent>\n• <indent=3%>Lengthens a squad's range</indent>\n• <indent=3%>Can reveal Fog of War</indent>": "• <indent=3%>Санкционированный боевой псайкер.</indent>\n• <indent=3%>Увеличивает дальность стрельбы отделения.</indent>\n• <indent=3%>Может рассеять туман войны.</indent>",
+  "• <indent=3%>Sanctioned battle psyker</indent>\n• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Can reveal Fog of War</indent>": "• <indent=3%>Санкционированный боевой псайкер.</indent>\n• <indent=3%>Хорошо показывает себя на любой дальности.</indent>\n• <indent=3%>Может рассеять туман войны.</indent>",
+  "Battle Tank": "Боевой танк",
+  "Tank Hunter": "Истребитель танков",
+  "Anti-Aircraft Tank": "Зенитный танк",
+  "Super-Heavy Tank": "Сверхтяжелый танк",
+  "Heavy Walkers": "Тяжелые шагоходы",
+  "Artillery": "Артиллерия",
+  "Increases the range of Spotter Vision.": "Увеличивает дальность обзора наблюдателей.",
+  "Spotter Vision Range": "Дальность обзора наблюдателей",
+  "Vox Relay Production Costs": "Стоимость производства вокс-ретрансляторов",
+  "Witchfire": "Колдовской огонь",
+  "First Rank, Fire!: Extra Charges": "Первая шеренга, огонь!: доп. заряды",
+  "Wrist Plasma Gun": "Наручный плазмомёт",
+  "Warp Lash": "Плеть варпа",
+  "Warp Lance": "Копье варпа",
+  "Flamers and Plasma Guns": "Огнемёты и плазмомёты",
+  "Plasma Guns and Flamers": "Плазмомёты и огнемёты",
+  "Oppressor Cannon Shot": "Выстрел из пушки «Угнетатель»",
+  "Full Ogryn Squads": "Полные отделения огринов",
+  "Ride Through": "Прорыв сквозь строй",
+  "Expanded Sentinel Squadron (Missiles)": "Расширенный эскадрон «Часовых» (ракеты)",
+  "Lightning Claw": "Молниевый коготь",
+  "Reinforced Squads": "Усиленные отделения",
+  "Full Squads": "Полные отделения",
+  "Reinforced Heavy Teams": "Усиленные тяжелые расчеты",
+  "Full Heavy Teams": "Полные тяжелые расчеты",
+  "Command Squad": "Командное отделение",
+  "Wrist Storm Bolter": "Наручный штормовой болтер",
+  "Melta Cutter": "Мельта-резак",
+  "Ogryn Ration Bonus": "Дополнительный паек огринов",
+  "Prescience": "Предвидение",
+  "Wrist Bolter": "Наручный болтер",
+  "Vox Booster": "Вокс-усилитель",
+  "Prefabricated Defences": "Сборные укрепления",
+  "Barracks Mobilisation": "Мобилизация казарм",
+  "Aimed Volleys": "Прицельные залпы",
+  "Veteran Instructors": "Инструкторы-ветераны",
+  "Servo-Skull": "Сервочереп",
+  "Change Orders": "Сменить приказы",
+  "Force Staff": "Психосиловой посох",
+  "Laspistol": "Лазпистолет",
+  "Heavy Bolter Emplacement": "Огневая точка с тяжелым болтером",
+  "Expanded Sentinel Squadrons": "Расширенные эскадроны «Часовых»",
+  "Full Sentinel Squadrons": "Полные эскадроны «Часовых»",
+  "Reinforced Rider Squadrons": "Усиленные эскадроны всадников",
+  "Full Rider Squadrons": "Полные эскадроны всадников",
+  "Scout Sentinel Refit": "Переоснащение разведывательного «Часового»",
+  "Penetrator Rounds": "Бронебойные снаряды",
+  "Larger Command Squad": "Большое командное отделение",
+  "Lascannon Emplacement": "Огневая точка с лазпушкой",
+  "Sentinel Deployment": "Развертывание «Часовых»",
+  "Cadian Conditioning": "Кадианская подготовка",
+  "Heavy Weapons Mobilisation": "Мобилизация тяжелого оружия",
+  "Munitorum Repair Crews": "Ремонтные бригады Муниторума",
+  "Plasma Emplacement": "Огневая точка с плазменной пушкой",
+  "Improved Repairs": "Улучшенный ремонт",
+  "Kasrkin and Heavy Weapons Refit": "Переоснащение касркинов и тяж. оружия",
+  "Attach Enginseer": "Прикрепить технопровидца",
+  "Void Shield": "Пустотный щит",
+  "Warp Flame": "Пламя варпа",
+  "Gun Platform Drop": "Сброс орудийной платформы",
+  "Full Ogryn Squad": "Полное отделение огринов",
+  "Haywire Grenade": "Электромагнитная граната",
+  "Rough Rider Lances": "Копья лихих всадников",
+  "Leman Russ Vanquisher": "«Леман Русс — Покоритель»",
+  "Heavy Flamer Emplacement": "Огневая точка с тяжелым огнемётом",
+  "Leman Russ Battle Cannon": "Боевая пушка «Леман Русса»",
+  "Vanquisher Cannon": "Пушка «Покоритель»",
+  "Reinforced Ogryn Squad": "Усиленное отделение огринов",
+  "Lascannon": "Лазпушка",
+  "Kasrkin Flamers": "Огнемёты касркинов",
+  "Command Vox": "Командный вокс",
+  "Oppressor Cannon": "Пушка «Угнетатель»",
+  "Iron Will": "Железная воля",
+  "Motor Pool Uplink": "Канал связи с автопарком",
+  "Basilisk": "«Василиск»",
+  "Voice of Command": "Командный голос",
+  "Leman Russ Reinforcements": "Подкрепление: «Леман Русс»",
+  "Full Kasrkin Squad": "Полное отделение касркинов",
+  "Listening Post Reinforcement": "Укрепление поста прослушивания",
+  "Full Squad": "Полное отделение",
+  "Plasma Gun": "Плазмомёт",
+  "Earthshaker Cannon": "Пушка «Сотрясатель»",
+  "Warp-Charged Strikes": "Заряженные варпом удары",
+  "Multilaser": "Мультилазер",
+  "Sentinel Missile Launcher I": "Ракетная установка «Часового» I",
+  "Sentinel Missile Launcher II": "Ракетная установка «Часового» II",
+  "Sentinel Missile Launcher": "Ракетная установка «Часового»",
+  "Full Gun Battery": "Полная батарея",
+  "Reinforced Kasrkin Squad": "Усиленное отделение касркинов",
+  "Listening Post Mk II": "Пост прослушивания, модель II",
+  "Listening Post Mk III": "Пост прослушивания, модель III",
+  "Reinforced Squad": "Усиленное отделение",
+  "Vehicle Repair Crews": "Бригады ремонта техники",
+  "Missile Launcher": "Ракетная установка",
+  "Second Gun Crew": "Второй расчет",
+  "Full Platoon": "Полный взвод",
+  "Conscription": "Призыв на службу",
+  "Veteran Regiments": "Полки ветеранов",
+  "Hydra": "«Гидра»",
+  "Hydra Autocannons": "Автопушки «Гидра»",
+  "Full Sentinel Squadron": "Полный эскадрон «Часовых»",
+  "Kasrkin Plasma Guns": "Плазмомёты касркинов",
+  "Full Rider Squadron": "Полный эскадрон всадников",
+  "Reinforced Platoon": "Усиленный взвод",
+  "Repairs": "Ремонтные работы",
+  "Earthshaker Barrage": "Обстрел из «Сотрясателей»",
+  "Expanded Sentinel Squadron": "Расширенный эскадрон «Часовых»",
+  "Reinforced Rider Squadron": "Усиленный эскадрон всадников",
+  "Not One Step Back": "Ни шагу назад",
+  "Baneblade Deployment": "Развертывание «Гибельного клинка»",
+  "Plasma Cannon": "Плазменная пушка",
+  "Grenade Launcher": "Гранатомет",
+  "Cadian Marksmanship": "Кадианская меткость",
+  "Spotter Accuracy": "Точность наблюдателей",
+  "Munitorum Efficiency": "Эффективность Муниторума",
+  "Flak Armour": "Противоосколочная броня",
+  "Vehicle Armour Plating": "Бронеобшивка техники",
+  "Void Shield Recharge": "Перезарядка пустотного щита",
+  "Baneblade": "«Гибельный клинок»",
+  "Hot-Shot Power Packs": "Усиленные энергоячейки",
+  "Enginseer Detachment I": "Отряд технопровидцев I",
+  "Enginseer Detachment II": "Отряд технопровидцев II",
+  "Enginseer Detachment III": "Отряд технопровидцев III",
+  "Vox Network Bonus": "Бонус вокс-сети",
+  "Field Repair": "Полевой ремонт",
+  "Plasma Generator I": "Плазменный генератор I",
+  "Plasma Generator II": "Плазменный генератор II",
+  "Plasma Generator III": "Плазменный генератор III",
+  "Dug In": "В окопах",
+  "Spotter Range": "Дальность наблюдателей",
+  "Rapid Mobilisation": "Быстрая мобилизация",
+  "Vox Relay Plating": "Обшивка вокс-ретрансляторов",
+  "Efficient Logistics": "Эффективная логистика",
+  "Ogryns": "Огрины",
+  "Techpriest Enginseer": "Технопровидец",
+  "Plasma Generator": "Плазменный генератор",
+  "Headquarters Auspex": "Ауспекс штаба",
+  "Battle Hymns": "Боевые гимны",
+  "Listening Post": "Пост прослушивания",
+  "Smoke Barrage": "Дымовая завеса",
+  "Listening Posts": "Посты прослушивания",
+  "Cadian Shock Troops": "Кадианские ударные части",
+  "Kasrkin": "Касркины",
+  "Scout Sentinel": "Разведывательный «Часовой»",
+  "Leman Russ": "«Леман Русс»",
+  "Valkyrie Transport": "Транспорт «Валькирия»",
+  "Forward Observers": "Передовые наблюдатели",
+  "Heavy Weapons Team": "Расчет тяжелого оружия",
+  "Infantry Barracks": "Пехотная казарма",
+  "Tactica Control": "Тактический центр",
+  "Motor Pool": "Автопарк",
+  "Mars Pattern Command": "Командный пункт типа «Марс»",
+  "Large Void Shield Generator": "Большой генератор пустотного щита",
+  "Bayonet Drill": "Штыковая подготовка",
+  "Vox Relay Range": "Дальность вокс-ретрансляторов",
+  "Vehicle Weapon Calibration": "Калибровка орудий техники",
+  "Weapon Emplacement": "Орудийная точка",
+  "Cadian Infantry Platoon": "Кадианский пехотный взвод",
+  "Headquarters Void Shield": "Пустотный щит штаба",
+  "Vox Relay Boost": "Усиление вокс-ретрансляторов",
+  "Rough Riders": "Лихие всадники",
+  "Armoured Sentinels": "Бронированные «Часовые»",
+  "Rogal Dorn Battle Tank": "Боевой танк «Рогал Дорн»",
+  "Power Node": "Энергетический узел",
+  "Vox Relay": "Вокс-ретранслятор",
+  "Regimental Command": "Полковой штаб",
+  "8th Cadian": "8-й Кадианский",
+  "101st Vendoland": "101-й Вендоландский",
+  "110th Cadian": "110-й Кадианский",
+  "180th Cadian": "180-й Кадианский",
+  "31st Harakoni Warhawks": "31-й «Боевые ястребы» Харакони",
+  "412th Cadian": "412-й Кадианский",
+  "51st Coronana Grenadiers": "51-й Коронанский гренадерский",
+  "252nd Kauravan Conservator": "252-й Кауравский «Консерватор»",
+  "Rough Rider": "Лихой всадник",
+  "Rough Rider Sergeant": "Сержант лихих всадников",
+  "Ogryn": "Огрин",
+  "Kasrkin Plasma": "Касркин с плазмомётом",
+  "Kasrkin Flamer": "Касркин с огнемётом",
+  "Heavy Bolter Team": "Расчет тяжелого болтера",
+  "Lascannon Team": "Расчет лазпушки",
+  "Enginseer": "Технопровидец",
+  "General": "Генерал",
+  "Psyker": "Псайкер",
+  "Headquarters": "Штаб",
+  "Barracks": "Казарма",
+  "Tactica": "Тактический центр",
+  "Mars Pattern": "Командный пункт типа «Марс»",
+  "Shield": "Щит",
+  "Shield Large": "Большой щит",
+  "Delivery": "Доставка",
+  "Listening Post 2": "Пост прослушивания 2",
+  "Listening Post 3": "Пост прослушивания 3",
+  "Generator": "Генератор",
+  "Turret": "Турель",
+  "Turret Lascannon": "Турель с лазпушкой",
+  "Turret Plasma": "Турель с плазменной пушкой",
+  "Turret Flamer": "Турель с огнемётом"
+ },
+ "borrowed": {
+  "abi_adm_datasmith_protocol_switch_attached_condition_failed": [
+   "b3b854bc",
+   "Требуется прикрепленная боевая единица: Бронированные «Часовые»"
+  ],
+  "bdg_adm_hq_s1_description": [
+   "c8fe020d",
+   "• <indent=3%>Производит базовую пехоту.</indent>\n• <indent=3%>Производит командиров.</indent>\n• <indent=3%>Создает вокс-сеть.</indent>"
+  ],
+  "bdg_adm_hq_s1_name": [
+   "44de8c6f",
+   "Полковой штаб"
+  ],
+  "bdg_adm_katadelivery_s1_name": [
+   "df5bc1a8",
+   "Расчеты тяжелого оружия"
+  ],
+  "bdg_adm_listeningpost_s1_description": [
+   "a30d890b",
+   "• <indent=3%>Производит снабжение.</indent>\n• <indent=3%>Защищает от захвата врагом.</indent>\n• <indent=3%>Усиливает вокс-сеть.</indent>"
+  ],
+  "bdg_adm_listeningpost_s1_name": [
+   "b9b88332",
+   "Пост прослушивания I"
+  ],
+  "bdg_adm_listeningpost_s2_description": [
+   "546eaca4",
+   "• <indent=3%>Производит снабжение.</indent>\n• <indent=3%>Имеет тяжелый болтер.</indent>\n• <indent=3%>Усиливает вокс-сеть.</indent>"
+  ],
+  "bdg_adm_listeningpost_s2_name": [
+   "3c6d5290",
+   "Пост прослушивания II"
+  ],
+  "bdg_adm_listeningpost_s3_description": [
+   "c30b4f27",
+   "• <indent=3%>Производит снабжение.</indent>\n• <indent=3%>Имеет спаренный тяжелый болтер.</indent>\n• <indent=3%>Усиливает вокс-сеть.</indent>"
+  ],
+  "bdg_adm_listeningpost_s3_name": [
+   "ebc99ea5",
+   "Пост прослушивания III"
+  ],
+  "bdg_adm_powergenerator_s1_description": [
+   "a902b308",
+   "• <indent=3%>Производит дополнительную энергию.</indent>\n• <indent=3%>Низкая прочность.</indent>\n• <indent=3%>Усиливает вокс-сеть.</indent>"
+  ],
+  "bdg_adm_powergenerator_s1_name": [
+   "817f4f12",
+   "Плазменный генератор"
+  ],
+  "bdg_adm_production1_s1_description": [
+   "36e48636",
+   "• <indent=3%>Производит боевые единицы кадианцев.</indent>\n• <indent=3%>Позволяет проводить исследования.</indent>\n• <indent=3%>Усиливает вокс-сеть.</indent>"
+  ],
+  "bdg_adm_production1_s1_name": [
+   "510f9f3d",
+   "Пехотная казарма"
+  ],
+  "bdg_adm_production2_s1_description": [
+   "b596c30f",
+   "• <indent=3%>Производит боевые единицы поддержки полка.</indent>\n• <indent=3%>Позволяет проводить исследования.</indent>\n• <indent=3%>Усиливает вокс-сеть.</indent>"
+  ],
+  "bdg_adm_production2_s1_name": [
+   "9205f05e",
+   "Тактический центр"
+  ],
+  "bdg_adm_production3_s1_description": [
+   "4b1d60e6",
+   "• <indent=3%>Производит технику.</indent>\n• <indent=3%>Позволяет проводить исследования.</indent>\n• <indent=3%>Усиливает вокс-сеть.</indent>"
+  ],
+  "bdg_adm_production3_s1_name": [
+   "07154a22",
+   "Автопарк"
+  ],
+  "bdg_adm_production4_s1_description": [
+   "017db054",
+   "• <indent=3%>Разворачивает «Гибельный клинок».</indent>\n• <indent=3%>Можно развернуть в любом месте в поле зрения.</indent>\n• <indent=3%>Наносит урон по области перед развертыванием.</indent>"
+  ],
+  "bdg_adm_production4_s1_name": [
+   "b5936e27",
+   "Командный пункт типа «Марс»"
+  ],
+  "bdg_adm_pylon_s1_description": [
+   "6b4301ce",
+   "• <indent=3%>Расширяет вокс-сеть.</indent>\n• <indent=3%>Усиливает вокс-сеть.</indent>\n• <indent=3%>Низкая прочность.</indent>"
+  ],
+  "bdg_adm_pylon_s1_name": [
+   "47e2ba72",
+   "Вокс-ретранслятор"
+  ],
+  "bdg_adm_pylon_s1_networked_name": [
+   "47e2ba72",
+   "Вокс-ретранслятор"
+  ],
+  "bdg_adm_shieldlarge_s1_description": [
+   "b166cc5a",
+   "• <indent=3%>Отражает все входящие стрелковые атаки.</indent>\n• <indent=3%>Стрелковые атаки снижают прочность щита.</indent>\n• <indent=3%>Усиливает вокс-сеть.</indent>"
+  ],
+  "bdg_adm_shieldlarge_s1_name": [
+   "e5e3dc36",
+   "Большой генератор пустотного щита"
+  ],
+  "bdg_adm_shieldsmall_s1_description": [
+   "62912754",
+   "• <indent=3%>Снижает стрелковый урон, получаемый находящимися внутри бойцами.</indent>\n• <indent=3%>Поглощает урон в ближнем бою, получаемый находящимися внутри бойцами.</indent>\n• <indent=3%>Усиливает вокс-сеть.</indent>"
+  ],
+  "bdg_adm_shieldsmall_s1_name": [
+   "c135b458",
+   "Генератор пустотного щита"
+  ],
+  "bdg_adm_turretsmall_cognisflamer_s1_description": [
+   "38142433",
+   "• <indent=3%>Очень эффективны против легкой брони.</indent>\n• <indent=3%>Наносит урон по области.</indent>\n• <indent=3%>Усиливает вокс-сеть.</indent>"
+  ],
+  "bdg_adm_turretsmall_cognisflamer_s1_name": [
+   "cab73f24",
+   "Огневая точка с тяжелым болтером"
+  ],
+  "bdg_adm_turretsmall_cognisflamer_strat_s1_description": [
+   "38142433",
+   "• <indent=3%>Очень эффективны против легкой брони.</indent>\n• <indent=3%>Наносит урон по области.</indent>\n• <indent=3%>Усиливает вокс-сеть.</indent>"
+  ],
+  "bdg_adm_turretsmall_cognisflamer_strat_s1_name": [
+   "cab73f24",
+   "Огневая точка с тяжелым болтером"
+  ],
+  "bdg_adm_turretsmall_cognishvystubber_s1_description": [
+   "7ece3879",
+   "• <indent=3%>Эффективен против легкой брони.</indent>\n• <indent=3%>Высокая скорострельность.</indent>\n• <indent=3%>Усиливает вокс-сеть.</indent>"
+  ],
+  "bdg_adm_turretsmall_cognishvystubber_s1_name": [
+   "cab73f24",
+   "Огневая точка с тяжелым болтером"
+  ],
+  "bdg_adm_turretsmall_cognishvystubber_strat_s1_description": [
+   "7ece3879",
+   "• <indent=3%>Эффективен против легкой брони.</indent>\n• <indent=3%>Высокая скорострельность.</indent>\n• <indent=3%>Усиливает вокс-сеть.</indent>"
+  ],
+  "bdg_adm_turretsmall_cognishvystubber_strat_s1_name": [
+   "cab73f24",
+   "Огневая точка с тяжелым болтером"
+  ],
+  "bdg_adm_turretsmall_cognislascannon_s1_description": [
+   "9dfb9caa",
+   "• <indent=3%>Очень эффективен против техники.</indent>\n• <indent=3%>Низкая скорострельность.</indent>\n• <indent=3%>Усиливает вокс-сеть.</indent>"
+  ],
+  "bdg_adm_turretsmall_cognislascannon_s1_name": [
+   "cab73f24",
+   "Огневая точка с тяжелым болтером"
+  ],
+  "bdg_adm_turretsmall_cognislascannon_strat_s1_description": [
+   "9dfb9caa",
+   "• <indent=3%>Очень эффективен против техники.</indent>\n• <indent=3%>Низкая скорострельность.</indent>\n• <indent=3%>Усиливает вокс-сеть.</indent>"
+  ],
+  "bdg_adm_turretsmall_cognislascannon_strat_s1_name": [
+   "cab73f24",
+   "Огневая точка с тяжелым болтером"
+  ],
+  "bdg_adm_turretsmall_plasmaculverin_s1_description": [
+   "61351254",
+   "• <indent=3%>Эффективен против тяжелой брони.</indent>\n• <indent=3%>Высокая точность.</indent>\n• <indent=3%>Усиливает вокс-сеть.</indent>"
+  ],
+  "bdg_adm_turretsmall_plasmaculverin_s1_name": [
+   "cab73f24",
+   "Огневая точка с тяжелым болтером"
+  ],
+  "bdg_adm_turretsmall_plasmaculverin_strat_s1_description": [
+   "61351254",
+   "• <indent=3%>Эффективен против тяжелой брони.</indent>\n• <indent=3%>Высокая точность.</indent>\n• <indent=3%>Усиливает вокс-сеть.</indent>"
+  ],
+  "bdg_adm_turretsmall_plasmaculverin_strat_s1_name": [
+   "cab73f24",
+   "Огневая точка с тяжелым болтером"
+  ],
+  "noosphere_network_menu_title": [
+   "348cc07b",
+   "Сила вокс-сети"
+  ],
+  "rec_adm_build_production1": [
+   "fbf5b535",
+   "Постройте пехотную казарму"
+  ],
+  "rec_adm_build_production1_plain": [
+   "fa76f050",
+   "Здесь можно производить боевые единицы кадианцев"
+  ],
+  "rec_adm_build_production2": [
+   "f2012380",
+   "Постройте тактический центр"
+  ],
+  "rec_adm_build_production2_plain": [
+   "eb96ad8b",
+   "Здесь можно производить боевые единицы поддержки полка"
+  ],
+  "rec_adm_build_production3": [
+   "99f1a16e",
+   "Постройте автопарк"
+  ],
+  "rec_adm_build_production4": [
+   "c15f4002",
+   "Доступен командный пункт типа «Марс»"
+  ],
+  "rec_adm_build_production4_plain": [
+   "7e3129db",
+   "Разверните, чтобы произвести «Гибельный клинок»"
+  ],
+  "rec_adm_noosphere_network": [
+   "8380671c",
+   "Создайте вокс-сеть"
+  ],
+  "rec_adm_noosphere_network_plain": [
+   "605b4de3",
+   "Окружите полковой штаб строениями"
+  ],
+  "rec_adm_research_hq": [
+   "97a7b443",
+   "Доступно исследование: Полковой штаб"
+  ],
+  "rec_adm_research_production1": [
+   "09ba9508",
+   "Доступно исследование: Пехотная казарма"
+  ],
+  "rec_adm_research_production2": [
+   "676215c6",
+   "Доступно исследование: Тактический центр"
+  ],
+  "rec_adm_research_production3": [
+   "8400c37c",
+   "Доступно исследование: Автопарк"
+  ],
+  "res_adm_datasmith_free_1_description": [
+   "36eca93e",
+   "Технопровидцев можно быстро и бесплатно производить, пока на поле боя их не больше 2."
+  ],
+  "res_adm_datasmith_free_2_description": [
+   "fb0bcfde",
+   "Технопровидцев можно быстро и бесплатно производить, пока на поле боя их не больше 4."
+  ],
+  "res_adm_datasmith_free_3_description": [
+   "0d5a8cfe",
+   "Технопровидцев можно быстро и бесплатно производить, пока на поле боя их не больше 8."
+  ],
+  "res_adm_fortification_price_reduction_description": [
+   "e5bc61e4",
+   "Снижает стоимость производства строений:\n• <indent=3%>Вокс-ретранслятор</indent>\n• <indent=3%>Огневая точка с тяжелым болтером</indent>\n• <indent=3%>Генератор пустотного щита</indent>\n• <indent=3%>Большой генератор пустотного щита</indent>"
+  ],
+  "res_adm_hq_damage_cult_description": [
+   "958c0009",
+   "Увеличивает весь урон, наносимый боевыми единицами из тактических центров."
+  ],
+  "res_adm_hq_damage_skitarii_description": [
+   "3d7e40c2",
+   "Увеличивает весь урон, наносимый боевыми единицами из пехотных казарм и автопарков."
+  ],
+  "res_adm_moremodels_electropriest_upgrade2_description": [
+   "948ded10",
+   "Открывает снаряжение <b>«Аугментация войск II»</b> для огринов."
+  ],
+  "res_adm_moremodels_kastelan_upgrade1_description": [
+   "ae202b7c",
+   "Открывает снаряжение </b>«Аугментация войск I»</b> для бронированных «Часовых»."
+  ],
+  "res_adm_moremodels_kastelan_upgrade2_description": [
+   "1f7d93f6",
+   "Открывает снаряжение <b>«Аугментация войск II»</b> для бронированных «Часовых»."
+  ],
+  "res_adm_moremodels_sicarian_upgrade1_description": [
+   "4f7f77c1",
+   "Открывает снаряжение <b>«Аугментация войск I»</b> для лихих всадников."
+  ],
+  "res_adm_moremodels_sicarian_upgrade1_name": [
+   "d642c940",
+   "Расширение когорты лихих всадников"
+  ],
+  "res_adm_moremodels_sicarian_upgrade2_description": [
+   "32fdf962",
+   "Открывает снаряжение <b>«Аугментация войск II»</b> для лихих всадников."
+  ],
+  "res_adm_moremodels_sicarian_upgrade2_name": [
+   "d277c702",
+   "Большое расширение когорты лихих всадников"
+  ],
+  "res_adm_production1_ironstrider_buff_description": [
+   "ad9aed7f",
+   "Увеличивает максимальное здоровье разведывательных «Часовых»."
+  ],
+  "res_adm_production1_moremodels_upgrade1_description": [
+   "0fce00d2",
+   "Открывает снаряжение <b>«Аугментация войск I»</b> для боевых единиц:\n• <indent=3%>Кадианский пехотный взвод</indent>\n• <indent=3%>Кадианские ударные части</indent>"
+  ],
+  "res_adm_production1_moremodels_upgrade2_description": [
+   "947065cf",
+   "Открывает снаряжение <b>«Аугментация войск II»</b> для боевых единиц:\n• <indent=3%>Кадианский пехотный взвод</indent>\n• <indent=3%>Кадианские ударные части</indent>"
+  ],
+  "res_adm_production2_electropriest_buff_description": [
+   "9c92bdb9",
+   "Увеличивает максимальное здоровье и открывает снаряжение <b>«Аугментация войск I»</b> для огринов."
+  ],
+  "res_adm_production2_moremodels_upgrade1_description": [
+   "3842f0d8",
+   "Открывает снаряжение <b>«Аугментация войск I»</b> для боевых единиц:\n• <indent=3%>Расчеты тяжелого оружия</indent>\n• <indent=3%>Касркины</indent>"
+  ],
+  "res_adm_production2_moremodels_upgrade2_description": [
+   "c0fb6b3b",
+   "Открывает снаряжение <b>«Аугментация войск II»</b> для боевых единиц:\n• <indent=3%>Расчеты тяжелого оружия</indent>\n• <indent=3%>Касркины</indent>"
+  ],
+  "res_adm_selfrepair_basebuilding_description": [
+   "0567fb47",
+   "Увеличивает скорость восстановления здоровья всех строений.\n\nНе распространяется на:\n• <indent=3%>Пост прослушивания</indent>\n• <indent=3%>Плазменный генератор</indent>\n• <indent=3%>Генератор пустотного щита</indent>\n• <indent=3%>Большой генератор пустотного щита</indent>"
+  ],
+  "res_adm_tank_damage_description": [
+   "59512024",
+   "Увеличивает урон, наносимый боевыми единицами:\n• <indent=3%>Танки «Леман Русс»</indent>\n• <indent=3%>Боевые танки «Рогал Дорн»</indent>"
+  ],
+  "res_adm_veterancy_production2_description": [
+   "5eb54a0b",
+   "Технопровидцы производятся с 3 уровнем ветеранства.\n\nВсе остальные боевые единицы из тактических центров начинают с 1 уровнем ветеранства."
+  ],
+  "tooltip_abi_adm_datasmith_attach_character_content": [
+   "5dfbdb2a",
+   "Технопровидцев можно прикреплять к бронированным «Часовым», чтобы повысить их эффективность."
+  ],
+  "tooltip_abi_adm_datasmith_protocol_switch_content": [
+   "aa9ba72c",
+   "Переключает боевой протокол прикрепленных бронированных «Часовых»."
+  ],
+  "tooltip_abi_adm_kastelan_protocol_aegis_content": [
+   "a9f5d5dc",
+   "Эта боевая единица мобильна, и способность <b>«Прикрывающий огонь»</b> на нее не действует."
+  ],
+  "tooltip_abi_adm_kastelan_protocol_protector_title": [
+   "b1a7f735",
+   "Прикрывающий огонь"
+  ],
+  "tooltip_abi_adm_skimarshaluniq_statboost_addcharges_content": [
+   "55d2bb30",
+   "Увеличивает максимальное количество зарядов способности <b>«Первая шеренга, огонь!»</b>."
+  ],
+  "tooltip_abi_adm_skimarshaluniq_statboost_title": [
+   "138da791",
+   "Первая шеренга, огонь!"
+  ],
+  "tooltip_noosphere_network_buff_content": [
+   "ca4eb607",
+   "Строения и боевые единицы в вокс-сети получают различные преимущества.\n\nВозводите строения внутри сети, чтобы усилить получаемые преимущества."
+  ],
+  "tooltip_noosphere_network_buff_title": [
+   "7b0a7015",
+   "Вокс-сеть"
+  ],
+  "tooltip_noosphere_network_status_effect_level_0_content": [
+   "50d89b65",
+   "Это строение не подключено к вокс-сети и не получает ее преимуществ."
+  ],
+  "tooltip_overview_noosphere_network_buff_content": [
+   "7cac3521",
+   "Чем выше сила вокс-сети, тем больше преимуществ получают строения и боевые единицы внутри нее.\n\nВозводите строения в области действия сети, чтобы увеличить ее силу."
+  ],
+  "tooltip_overview_noosphere_network_buff_level_10_content": [
+   "e55cf5e6",
+   "Дает дополнительные преимущества строениям в вокс-сети."
+  ],
+  "tooltip_overview_noosphere_network_buff_level_11_content": [
+   "e55cf5e6",
+   "Дает дополнительные преимущества строениям в вокс-сети."
+  ],
+  "tooltip_overview_noosphere_network_buff_level_12_content": [
+   "e55cf5e6",
+   "Дает дополнительные преимущества строениям в вокс-сети."
+  ],
+  "tooltip_overview_noosphere_network_buff_level_13_content": [
+   "e55cf5e6",
+   "Дает дополнительные преимущества строениям в вокс-сети."
+  ],
+  "tooltip_overview_noosphere_network_buff_level_14_content": [
+   "e55cf5e6",
+   "Дает дополнительные преимущества строениям в вокс-сети."
+  ],
+  "tooltip_overview_noosphere_network_buff_level_15_content": [
+   "e55cf5e6",
+   "Дает дополнительные преимущества строениям в вокс-сети."
+  ],
+  "tooltip_overview_noosphere_network_buff_level_1_content": [
+   "e55cf5e6",
+   "Дает дополнительные преимущества строениям в вокс-сети."
+  ],
+  "tooltip_overview_noosphere_network_buff_level_3_content": [
+   "e55cf5e6",
+   "Дает дополнительные преимущества строениям в вокс-сети."
+  ],
+  "tooltip_overview_noosphere_network_buff_level_5_content": [
+   "d1a494dc",
+   "Дает дополнительные преимущества строениям в вокс-сети.\n\nОткрывает боевые единицы:\n• <indent=3%>Разведывательный «Часовой»</indent>\n• <indent=3%>Бронированные «Часовые»</indent>\n\nОткрывает строение:\n• <indent=3%>Полковой штаб</indent>"
+  ],
+  "tooltip_overview_noosphere_network_buff_level_7_content": [
+   "f53d666d",
+   "Дает дополнительные преимущества строениям в вокс-сети.\n\nОткрывает боевые единицы:\n• <indent=3%>Боевой танк «Рогал Дорн»</indent>"
+  ],
+  "tooltip_overview_noosphere_network_buff_level_8_content": [
+   "e55cf5e6",
+   "Дает дополнительные преимущества строениям в вокс-сети."
+  ],
+  "tooltip_overview_noosphere_network_buff_level_9_content": [
+   "1164ec72",
+   "Дает дополнительные преимущества строениям в вокс-сети.\n\nОткрывает строение:\n• <indent=3%>Большой генератор пустотного щита</indent>"
+  ],
+  "tooltip_overview_noosphere_network_buff_title": [
+   "348cc07b",
+   "Сила вокс-сети"
+  ],
+  "tooltip_strat_adm_knight_castellan_content": [
+   "8f458345",
+   "Разворачивает «Гибельный клинок» в указанном месте, нанося урон по области перед приземлением."
+  ],
+  "tooltip_strat_adm_reinforce_fortification_content": [
+   "85ff9ca8",
+   "Разворачивает в указанном месте огневую точку с тяжелым болтером и расчет тяжелого оружия."
+  ],
+  "unit_adm_datasmith_standard_default_description": [
+   "78c73efa",
+   "• <indent=3%>Возводит строения.</indent>\n• <indent=3%>Может проводить ремонт.</indent>\n• <indent=3%>Может быть прикреплен к бронированным «Часовым».</indent>"
+  ],
+  "unit_adm_datasmith_standard_default_name": [
+   "42a2a318",
+   "Технопровидец"
+  ],
+  "unit_adm_dunecrawler_daedalus_name": [
+   "8f38aee6",
+   "«Леман Русс»"
+  ],
+  "unit_adm_dunecrawler_eradicbeamer_default_name": [
+   "8f38aee6",
+   "«Леман Русс»"
+  ],
+  "unit_adm_dunecrawler_neutronlaser_name": [
+   "8f38aee6",
+   "«Леман Русс»"
+  ],
+  "unit_adm_electropriest_gauntlets_default_name": [
+   "c573b27c",
+   "Огрины"
+  ],
+  "unit_adm_ironstrider_cognisauto_default_name": [
+   "1f73498e",
+   "Разведывательный «Часовой»"
+  ],
+  "unit_adm_ironstrider_cognislas_name": [
+   "1f73498e",
+   "Разведывательный «Часовой»"
+  ],
+  "unit_adm_kastelan_hvyphosphor_name": [
+   "f313fa2d",
+   "Бронированные «Часовые»"
+  ],
+  "unit_adm_kastelan_incencomb_default_name": [
+   "f313fa2d",
+   "Бронированные «Часовые»"
+  ],
+  "unit_adm_katabreach_hvyarcrifle_default_name": [
+   "df5bc1a8",
+   "Расчеты тяжелого оружия"
+  ],
+  "unit_adm_katadestroy_gravcannon_default_name": [
+   "89a37327",
+   "Касркины"
+  ],
+  "unit_adm_knightcastellan_standard_default_name": [
+   "17b1d4c0",
+   "«Гибельный клинок»"
+  ],
+  "unit_adm_sicarian_blades_default_name": [
+   "2795191b",
+   "Лихие всадники"
+  ],
+  "unit_adm_skimarshaluniq_default_description": [
+   "2d7d86db",
+   "• <indent=3%>Командир первой линии.</indent>\n• <indent=3%>Усиливает союзные боевые единицы.</indent>\n• <indent=3%>Имеет свиту кадианцев.</indent>"
+  ],
+  "unit_adm_skimarshaluniq_default_name": [
+   "bd2ea584",
+   "Лорд-генерал"
+  ],
+  "unit_adm_skiranger_galvrifle_default_name": [
+   "84243261",
+   "Кадианский пехотный взвод"
+  ],
+  "unit_adm_skivanguard_radium_default_name": [
+   "445e9c1d",
+   "Кадианские ударные части"
+  ],
+  "unit_adm_skorpius_belleroscannon_default_name": [
+   "105c22ac",
+   "Боевой танк «Рогал Дорн»"
+  ],
+  "unit_adm_skorpius_ferrumitecannon_name": [
+   "105c22ac",
+   "Боевой танк «Рогал Дорн»"
+  ],
+  "unit_adm_tchnoarchuniq_default_name": [
+   "68ae09a0",
+   "Псайкер-примарис"
+  ],
+  "unit_adm_tchnoarchuniq_mechadendrites_name": [
+   "68ae09a0",
+   "Псайкер-примарис"
+  ],
+  "unit_adm_tchnoarchuniq_phosphorblaster_name": [
+   "68ae09a0",
+   "Псайкер-примарис"
+  ],
+  "unit_adm_tchnoarchuniq_plasmacaliv_name": [
+   "68ae09a0",
+   "Псайкер-примарис"
+  ],
+  "unit_adm_tchpriestuniq_default_name": [
+   "42a2a318",
+   "Технопровидец"
+  ],
+  "upg_adm_datasmith_protocol_switch_description": [
+   "aa9ba72c",
+   "Переключает боевой протокол прикрепленных бронированных «Часовых»."
+  ],
+  "upg_adm_kastelan_hyvphosphor_3_name": [
+   "32b9ccd3",
+   "Спаренный тяжелый болтер"
+  ],
+  "upg_adm_listeningpost_description": [
+   "5e62e380",
+   "• <indent=3%>Защищает от захвата врагом.</indent>\n• <indent=3%>Увеличивает производство снабжения.</indent>\n• <indent=3%>Усиливает вокс-сеть.</indent>"
+  ],
+  "upg_adm_listeningpost_name": [
+   "b9b88332",
+   "Пост прослушивания I"
+  ],
+  "upg_adm_listeningpost_upgrade1_description": [
+   "b0194f11",
+   "• <indent=3%>Устанавливает на строение оружие.</indent>\n• <indent=3%>Увеличивает производство снабжения.</indent>\n• <indent=3%>Усиливает вокс-сеть.</indent>"
+  ],
+  "upg_adm_listeningpost_upgrade1_name": [
+   "3c6d5290",
+   "Пост прослушивания II"
+  ],
+  "upg_adm_listeningpost_upgrade2_description": [
+   "aecd3fe2",
+   "• <indent=3%>Улучшает оружие строения.</indent>\n• <indent=3%>Увеличивает производство снабжения.</indent>\n• <indent=3%>Усиливает вокс-сеть.</indent>"
+  ],
+  "upg_adm_listeningpost_upgrade2_name": [
+   "ebc99ea5",
+   "Пост прослушивания III"
+  ],
+  "upg_adm_powergenerator1_description": [
+   "b7177210",
+   "• <indent=3%>Улучшает энергетический узел.</indent>\n• <indent=3%>Увеличивает производство энергии.</indent>\n• <indent=3%>Усиливает вокс-сеть.</indent>"
+  ],
+  "upg_adm_powergenerator1_name": [
+   "817f4f12",
+   "Плазменный генератор"
+  ],
+  "upg_adm_powergenerator2_description": [
+   "b7177210",
+   "• <indent=3%>Улучшает энергетический узел.</indent>\n• <indent=3%>Увеличивает производство энергии.</indent>\n• <indent=3%>Усиливает вокс-сеть.</indent>"
+  ],
+  "upg_adm_powergenerator2_name": [
+   "817f4f12",
+   "Плазменный генератор"
+  ],
+  "upg_adm_powergenerator3_description": [
+   "b7177210",
+   "• <indent=3%>Улучшает энергетический узел.</indent>\n• <indent=3%>Увеличивает производство энергии.</indent>\n• <indent=3%>Усиливает вокс-сеть.</indent>"
+  ],
+  "upg_adm_powergenerator3_name": [
+   "817f4f12",
+   "Плазменный генератор"
+  ],
+  "upg_adm_skimarshaluniq_statboost_addcharges_description": [
+   "55d2bb30",
+   "Увеличивает максимальное количество зарядов способности <b>«Первая шеренга, огонь!»</b>."
+  ],
+  "upg_adm_skimarshaluniq_statboost_name": [
+   "138da791",
+   "Первая шеренга, огонь!"
+  ],
+  "upg_adm_skimarshaluniq_weapon_default_name": [
+   "657c2e5c",
+   "Наручный болтер"
+  ],
+  "upg_adm_skimarshaluniq_weapon_tasergoad_description": [
+   "9c4c7128",
+   "• <indent=3%>Хорошо показывает себя на любой дальности.</indent>\n• <indent=3%>Эффективны против пехоты.</indent>\n• <indent=3%>Увеличенный урон по сравнению с <b>наручным болтером</b>.</indent>"
+  ],
+  "upg_adm_turretsmall_cognishvystubber_name": [
+   "a9e98bca",
+   "Тяжелые когнис-болтеры"
+  ],
+  "upg_adm_unit_adddatasmith_description": [
+   "81bfc22c",
+   "Добавляет по технопровидцу к каждой боевой единице этого типа, увеличивая максимальное здоровье."
+  ]
+ }
+}
