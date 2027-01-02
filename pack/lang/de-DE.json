@@ -93,6 +93,9 @@
   "This unit is invisible to enemies until it attacks, captures, or moves within detection range of an enemy.\n\nTakes reduced ranged damage when detected.": "Diese Einheit ist für Feinde unsichtbar, bis sie angreift, etwas einnimmt oder in die Entdeckungsreichweite eines Feindes gerät.\n\nErleidet weniger Fernkampfschaden, wenn sie entdeckt wird.",
   "• <indent=3%>Sanctioned battle psyker</indent>\n• <indent=3%>Lengthens a squad's range</indent>\n• <indent=3%>Can reveal Fog of War</indent>": "• <indent=3%>Sanktionierter Psioniker</indent>\n• <indent=3%>Erhöht Truppreichweite</indent>\n• <indent=3%>Lichtet Nebel des Krieges</indent>",
   "• <indent=3%>Sanctioned battle psyker</indent>\n• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Can reveal Fog of War</indent>": "• <indent=3%>Sanktionierter Psioniker</indent>\n• <indent=3%>Auf jede Distanz gut</indent>\n• <indent=3%>Lichtet Nebel des Krieges</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Cannot fight in melee</indent>": "• <indent=3%>Effektiv auf Distanz</indent>\n• <indent=3%>Gut gegen alle Ziele</indent>\n• <indent=3%>Kein Nahkampf</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus vehicles</indent>\n• <indent=3%>Cannot fight in melee</indent>": "• <indent=3%>Effektiv auf Distanz</indent>\n• <indent=3%>Gut gegen Fahrzeuge</indent>\n• <indent=3%>Kein Nahkampf</indent>",
+  "• <indent=3%>Excels versus vehicles</indent>\n• <indent=3%>Very high durability</indent>\n• <indent=3%>Cannot fight in melee</indent>": "• <indent=3%>Stark gegen Panzer</indent>\n• <indent=3%>Hält sehr viel aus</indent>\n• <indent=3%>Kein Nahkampf</indent>",
   "Battle Tank": "Kampfpanzer",
   "Tank Hunter": "Panzerjäger",
   "Anti-Aircraft Tank": "Flugabwehrpanzer",
@@ -717,10 +720,6 @@
    "42a2a318",
    "Maschinenseher-Techpriester"
   ],
-  "unit_adm_dunecrawler_daedalus_description": [
-   "73ff8547",
-   "• <indent=3%>Effektiv auf Distanz</indent>\n• <indent=3%>Gut gegen alle Ziele</indent>\n• <indent=3%>Kein Nahkampf</indent>"
-  ],
   "unit_adm_dunecrawler_daedalus_name": [
    "8f38aee6",
    "Leman Russ"
@@ -728,10 +727,6 @@
   "unit_adm_dunecrawler_eradicbeamer_default_name": [
    "8f38aee6",
    "Leman Russ"
-  ],
-  "unit_adm_dunecrawler_neutronlaser_description": [
-   "5ef7a247",
-   "• <indent=3%>Effektiv auf Distanz</indent>\n• <indent=3%>Gut gegen Fahrzeuge</indent>\n• <indent=3%>Kein Nahkampf</indent>"
   ],
   "unit_adm_dunecrawler_neutronlaser_name": [
    "8f38aee6",
@@ -760,10 +755,6 @@
   "unit_adm_ironstrider_cognislas_role": [
    "3f96fde6",
    "Anti-Panzer-Läufer"
-  ],
-  "unit_adm_kastelan_hvyphosphor_description": [
-   "f81178b5",
-   "• <indent=3%>Stark gegen Panzer</indent>\n• <indent=3%>Hält sehr viel aus</indent>\n• <indent=3%>Kein Nahkampf</indent>"
   ],
   "unit_adm_kastelan_hvyphosphor_name": [
    "f313fa2d",

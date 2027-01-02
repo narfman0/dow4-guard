@@ -93,6 +93,9 @@
   "This unit is invisible to enemies until it attacks, captures, or moves within detection range of an enemy.\n\nTakes reduced ranged damage when detected.": "Боевая единица невидима для врагов, пока не атакует, не захватывает точку и не входит в зону обнаружения врага.\n\nПолучает пониженный стрелковый урон при обнаружении.",
   "• <indent=3%>Sanctioned battle psyker</indent>\n• <indent=3%>Lengthens a squad's range</indent>\n• <indent=3%>Can reveal Fog of War</indent>": "• <indent=3%>Санкционированный псайкер.</indent>\n• <indent=3%>Повышает дальность отряда.</indent>\n• <indent=3%>Рассеивает туман войны.</indent>",
   "• <indent=3%>Sanctioned battle psyker</indent>\n• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Can reveal Fog of War</indent>": "• <indent=3%>Санкционированный псайкер.</indent>\n• <indent=3%>Любая дистанция.</indent>\n• <indent=3%>Рассеивает туман войны.</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Cannot fight in melee</indent>": "• <indent=3%>Дальний бой.</indent>\n• <indent=3%>Против любых целей.</indent>\n• <indent=3%>Без ближнего боя.</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus vehicles</indent>\n• <indent=3%>Cannot fight in melee</indent>": "• <indent=3%>Дальний бой.</indent>\n• <indent=3%>Против техники.</indent>\n• <indent=3%>Без ближнего боя.</indent>",
+  "• <indent=3%>Excels versus vehicles</indent>\n• <indent=3%>Very high durability</indent>\n• <indent=3%>Cannot fight in melee</indent>": "• <indent=3%>Гроза техники.</indent>\n• <indent=3%>Огромная прочность.</indent>\n• <indent=3%>Без ближнего боя.</indent>",
   "Battle Tank": "Боевой танк",
   "Tank Hunter": "Истребитель танков",
   "Anti-Aircraft Tank": "Зенитный танк",
@@ -721,10 +724,6 @@
    "f1da28f5",
    "Инженерная пехота"
   ],
-  "unit_adm_dunecrawler_daedalus_description": [
-   "73ff8547",
-   "• <indent=3%>Дальний бой.</indent>\n• <indent=3%>Против любых целей.</indent>\n• <indent=3%>Без ближнего боя.</indent>"
-  ],
   "unit_adm_dunecrawler_daedalus_name": [
    "8f38aee6",
    "«Леман Русс»"
@@ -732,10 +731,6 @@
   "unit_adm_dunecrawler_eradicbeamer_default_name": [
    "8f38aee6",
    "«Леман Русс»"
-  ],
-  "unit_adm_dunecrawler_neutronlaser_description": [
-   "5ef7a247",
-   "• <indent=3%>Дальний бой.</indent>\n• <indent=3%>Против техники.</indent>\n• <indent=3%>Без ближнего боя.</indent>"
   ],
   "unit_adm_dunecrawler_neutronlaser_name": [
    "8f38aee6",
@@ -768,10 +763,6 @@
   "unit_adm_ironstrider_cognislas_role": [
    "3f96fde6",
    "Против техники"
-  ],
-  "unit_adm_kastelan_hvyphosphor_description": [
-   "f81178b5",
-   "• <indent=3%>Гроза техники.</indent>\n• <indent=3%>Огромная прочность.</indent>\n• <indent=3%>Без ближнего боя.</indent>"
   ],
   "unit_adm_kastelan_hvyphosphor_name": [
    "f313fa2d",

@@ -93,6 +93,9 @@
   "This unit is invisible to enemies until it attacks, captures, or moves within detection range of an enemy.\n\nTakes reduced ranged damage when detected.": "이 유닛은 공격하거나, 점령하거나, 적의 탐지 범위 안으로 이동하기 전까지 적에게 보이지 않습니다.\n\n발각되었을 때 받는 원거리 피해량이 감소합니다.",
   "• <indent=3%>Sanctioned battle psyker</indent>\n• <indent=3%>Lengthens a squad's range</indent>\n• <indent=3%>Can reveal Fog of War</indent>": "• <indent=3%>공인된 전투 사이커</indent>\n• <indent=3%>분대의 사정거리를 늘림</indent>\n• <indent=3%>전장의 안개를 밝힐 수 있음</indent>",
   "• <indent=3%>Sanctioned battle psyker</indent>\n• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Can reveal Fog of War</indent>": "• <indent=3%>공인된 전투 사이커</indent>\n• <indent=3%>모든 거리에 효과적</indent>\n• <indent=3%>전장의 안개를 밝힐 수 있음</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Cannot fight in melee</indent>": "• <indent=3%>원거리에서 효과적임</indent>\n• <indent=3%>모든 대상에 강함</indent>\n• <indent=3%>근접 전투 불가능</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus vehicles</indent>\n• <indent=3%>Cannot fight in melee</indent>": "• <indent=3%>원거리에서 효과적임</indent>\n• <indent=3%>차량을 상대로 좋음</indent>\n• <indent=3%>근접 전투 불가능</indent>",
+  "• <indent=3%>Excels versus vehicles</indent>\n• <indent=3%>Very high durability</indent>\n• <indent=3%>Cannot fight in melee</indent>": "• <indent=3%>차량에 매우 강함</indent>\n• <indent=3%>내구도 매우 높음</indent>\n• <indent=3%>근접 전투 불가능</indent>",
   "Battle Tank": "주력 전차",
   "Tank Hunter": "대전차 전차",
   "Anti-Aircraft Tank": "대공 전차",
@@ -717,10 +720,6 @@
    "42a2a318",
    "테크프리스트 엔진시어"
   ],
-  "unit_adm_dunecrawler_daedalus_description": [
-   "73ff8547",
-   "• <indent=3%>원거리에서 효과적임</indent>\n• <indent=3%>모든 대상에 강함</indent>\n• <indent=3%>근접 전투 불가능</indent>"
-  ],
   "unit_adm_dunecrawler_daedalus_name": [
    "8f38aee6",
    "리만 러스"
@@ -744,10 +743,6 @@
   "unit_adm_ironstrider_cognislas_name": [
    "1f73498e",
    "스카웃 센티널"
-  ],
-  "unit_adm_kastelan_hvyphosphor_description": [
-   "f81178b5",
-   "• <indent=3%>차량에 매우 강함</indent>\n• <indent=3%>내구도 매우 높음</indent>\n• <indent=3%>근접 전투 불가능</indent>"
   ],
   "unit_adm_kastelan_hvyphosphor_name": [
    "f313fa2d",

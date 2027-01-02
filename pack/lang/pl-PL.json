@@ -93,6 +93,9 @@
   "This unit is invisible to enemies until it attacks, captures, or moves within detection range of an enemy.\n\nTakes reduced ranged damage when detected.": "Ta jednostka jest niewidzialna dla wrogów, dopóki nie zaatakuje, nie zacznie przejmować punktu lub nie znajdzie się w zasięgu wykrywania wroga.\n\nPo wykryciu odnosi mniejsze obrażenia dystansowe.",
   "• <indent=3%>Sanctioned battle psyker</indent>\n• <indent=3%>Lengthens a squad's range</indent>\n• <indent=3%>Can reveal Fog of War</indent>": "• <indent=3%>Sankcjonowany psionik</indent>\n• <indent=3%>Zwiększa zasięg oddziału</indent>\n• <indent=3%>Może usuwać mgłę wojny</indent>",
   "• <indent=3%>Sanctioned battle psyker</indent>\n• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Can reveal Fog of War</indent>": "• <indent=3%>Sankcjonowany psionik</indent>\n• <indent=3%>Na każdy dystans</indent>\n• <indent=3%>Może usuwać mgłę wojny</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Cannot fight in melee</indent>": "• <indent=3%>Dobre na dystans</indent>\n• <indent=3%>Dobre na każdy cel</indent>\n• <indent=3%>Nie walczy wręcz</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus vehicles</indent>\n• <indent=3%>Cannot fight in melee</indent>": "• <indent=3%>Dobre na dystans</indent>\n• <indent=3%>Dobre na pojazdy</indent>\n• <indent=3%>Nie walczy wręcz</indent>",
+  "• <indent=3%>Excels versus vehicles</indent>\n• <indent=3%>Very high durability</indent>\n• <indent=3%>Cannot fight in melee</indent>": "• <indent=3%>Świetne na pojazdy</indent>\n• <indent=3%>Wielka wytrzymałość</indent>\n• <indent=3%>Nie walczy wręcz</indent>",
   "Battle Tank": "Czołg Bitewny",
   "Tank Hunter": "Łowca Czołgów",
   "Anti-Aircraft Tank": "Czołg Plot.",
@@ -721,10 +724,6 @@
    "f1da28f5",
    "Technicy"
   ],
-  "unit_adm_dunecrawler_daedalus_description": [
-   "73ff8547",
-   "• <indent=3%>Dobre na dystans</indent>\n• <indent=3%>Dobre na każdy cel</indent>\n• <indent=3%>Nie walczy wręcz</indent>"
-  ],
   "unit_adm_dunecrawler_daedalus_name": [
    "8f38aee6",
    "Leman Russ"
@@ -732,10 +731,6 @@
   "unit_adm_dunecrawler_eradicbeamer_default_name": [
    "8f38aee6",
    "Leman Russ"
-  ],
-  "unit_adm_dunecrawler_neutronlaser_description": [
-   "5ef7a247",
-   "• <indent=3%>Dobre na dystans</indent>\n• <indent=3%>Dobre na pojazdy</indent>\n• <indent=3%>Nie walczy wręcz</indent>"
   ],
   "unit_adm_dunecrawler_neutronlaser_name": [
    "8f38aee6",
@@ -764,10 +759,6 @@
   "unit_adm_ironstrider_cognislas_role": [
    "3f96fde6",
    "Kroczący na pancerz"
-  ],
-  "unit_adm_kastelan_hvyphosphor_description": [
-   "f81178b5",
-   "• <indent=3%>Świetne na pojazdy</indent>\n• <indent=3%>Wielka wytrzymałość</indent>\n• <indent=3%>Nie walczy wręcz</indent>"
   ],
   "unit_adm_kastelan_hvyphosphor_name": [
    "f313fa2d",

@@ -93,6 +93,9 @@
   "This unit is invisible to enemies until it attacks, captures, or moves within detection range of an enemy.\n\nTakes reduced ranged damage when detected.": "Esta unidad es invisible para los enemigos hasta que ataca, captura o entra en el alcance de detección de un enemigo.\n\nSufre menos daño a distancia cuando es detectada.",
   "• <indent=3%>Sanctioned battle psyker</indent>\n• <indent=3%>Lengthens a squad's range</indent>\n• <indent=3%>Can reveal Fog of War</indent>": "• <indent=3%>Psíquico de batalla autorizado</indent>\n• <indent=3%>Más alcance a una escuadra</indent>\n• <indent=3%>Revela la niebla de guerra</indent>",
   "• <indent=3%>Sanctioned battle psyker</indent>\n• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Can reveal Fog of War</indent>": "• <indent=3%>Psíquico de batalla autorizado</indent>\n• <indent=3%>Eficaz a todo alcance</indent>\n• <indent=3%>Revela la niebla de guerra</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Cannot fight in melee</indent>": "• <indent=3%>Eficaz a distancia</indent>\n• <indent=3%>Bueno contra todo</indent>\n• <indent=3%>Sin cuerpo a cuerpo</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus vehicles</indent>\n• <indent=3%>Cannot fight in melee</indent>": "• <indent=3%>Eficaz a distancia</indent>\n• <indent=3%>Bueno: vehículos</indent>\n• <indent=3%>Sin cuerpo a cuerpo</indent>",
+  "• <indent=3%>Excels versus vehicles</indent>\n• <indent=3%>Very high durability</indent>\n• <indent=3%>Cannot fight in melee</indent>": "• <indent=3%>Demoledor: vehículos</indent>\n• <indent=3%>Resistencia muy alta</indent>\n• <indent=3%>Sin cuerpo a cuerpo</indent>",
   "Battle Tank": "Tanque de batalla",
   "Tank Hunter": "Cazatanques",
   "Anti-Aircraft Tank": "Tanque antiaéreo",
@@ -717,10 +720,6 @@
    "42a2a318",
    "Tecnosacerdote Visioingeniero"
   ],
-  "unit_adm_dunecrawler_daedalus_description": [
-   "73ff8547",
-   "• <indent=3%>Eficaz a distancia</indent>\n• <indent=3%>Bueno contra todo</indent>\n• <indent=3%>Sin cuerpo a cuerpo</indent>"
-  ],
   "unit_adm_dunecrawler_daedalus_name": [
    "8f38aee6",
    "Leman Russ"
@@ -728,10 +727,6 @@
   "unit_adm_dunecrawler_eradicbeamer_default_name": [
    "8f38aee6",
    "Leman Russ"
-  ],
-  "unit_adm_dunecrawler_neutronlaser_description": [
-   "5ef7a247",
-   "• <indent=3%>Eficaz a distancia</indent>\n• <indent=3%>Bueno: vehículos</indent>\n• <indent=3%>Sin cuerpo a cuerpo</indent>"
   ],
   "unit_adm_dunecrawler_neutronlaser_name": [
    "8f38aee6",
@@ -756,10 +751,6 @@
   "unit_adm_ironstrider_cognislas_name": [
    "1f73498e",
    "Centinela Explorador"
-  ],
-  "unit_adm_kastelan_hvyphosphor_description": [
-   "f81178b5",
-   "• <indent=3%>Demoledor: vehículos</indent>\n• <indent=3%>Resistencia muy alta</indent>\n• <indent=3%>Sin cuerpo a cuerpo</indent>"
   ],
   "unit_adm_kastelan_hvyphosphor_name": [
    "f313fa2d",

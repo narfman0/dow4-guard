@@ -93,6 +93,9 @@
   "This unit is invisible to enemies until it attacks, captures, or moves within detection range of an enemy.\n\nTakes reduced ranged damage when detected.": "このユニットは、攻撃や制圧を行うか、敵の探知範囲に入るまで、敵から見えない\n\n探知されると、遠隔攻撃の被ダメージが減少する",
   "• <indent=3%>Sanctioned battle psyker</indent>\n• <indent=3%>Lengthens a squad's range</indent>\n• <indent=3%>Can reveal Fog of War</indent>": "• <indent=3%>公認戦闘サイカー</indent>\n• <indent=3%>分隊の射程を伸ばす</indent>\n• <indent=3%>戦場の霧を晴らせる</indent>",
   "• <indent=3%>Sanctioned battle psyker</indent>\n• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Can reveal Fog of War</indent>": "• <indent=3%>公認戦闘サイカー</indent>\n• <indent=3%>どの距離でも有効</indent>\n• <indent=3%>戦場の霧を晴らせる</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Cannot fight in melee</indent>": "• <indent=3%>遠隔攻撃を得意とする</indent>\n• <indent=3%>すべての対象に有効</indent>\n• <indent=3%>近接攻撃ができない</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus vehicles</indent>\n• <indent=3%>Cannot fight in melee</indent>": "• <indent=3%>遠隔攻撃を得意とする</indent>\n• <indent=3%>ビークルに有効</indent>\n• <indent=3%>近接攻撃ができない</indent>",
+  "• <indent=3%>Excels versus vehicles</indent>\n• <indent=3%>Very high durability</indent>\n• <indent=3%>Cannot fight in melee</indent>": "• <indent=3%>車両にきわめて有効</indent>\n• <indent=3%>耐久力が非常に高い</indent>\n• <indent=3%>近接攻撃ができない</indent>",
   "Battle Tank": "バトルタンク",
   "Tank Hunter": "対戦車ビークル",
   "Anti-Aircraft Tank": "対空戦車",
@@ -740,10 +743,6 @@
   "unit_adm_ironstrider_cognislas_name": [
    "1f73498e",
    "スカウト・センチネル"
-  ],
-  "unit_adm_kastelan_hvyphosphor_description": [
-   "f81178b5",
-   "• <indent=3%>車両にきわめて有効</indent>\n• <indent=3%>耐久力が非常に高い</indent>\n• <indent=3%>近接攻撃ができない</indent>"
   ],
   "unit_adm_kastelan_hvyphosphor_name": [
    "f313fa2d",
